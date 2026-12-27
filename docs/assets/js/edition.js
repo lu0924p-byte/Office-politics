@@ -1,0 +1,96 @@
+(() => {
+'use strict';
+const page=document.body.dataset.page;
+const modal=document.querySelector('#modal');
+const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>[...root.querySelectorAll(s)];
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lines=t=>E(t).replace(/\n/g,'<br>'),paras=t=>String(t||'').split(/\n+/).filter(Boolean).map(x=>'<p>'+E(x)+'</p>').join('');
+const num=n=>String(n).padStart(2,'0'), safeURL=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?E(u.href):''}catch{return ''}};
+const primaryTabs={home:'首頁',about:'關於本書',media:'媒體專區',posts:'專欄',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
+const bookTabs=['about','author','recommendations','readers'];
+const tabs={...primaryTabs,author:'作者介紹',recommendations:'專文推薦',readers:'讀者回響'};
+const vis=k=>D[k].filter(x=>!x.hide);
+const byPublication=(a,b)=>(b.date||'').localeCompare(a.date||'');
+const isVocus=x=>/^https:\/\/vocus\.cc\/article\//.test(x.link||'');
+const go=(p,t,cl='')=>'<a class="'+cl+'" href="'+(p==="home"?"index":p)+'.html">'+t+'</a>';
+const out=(url,t,c='')=>safeURL(url)?'<a class="'+c+'" href="'+safeURL(url)+'" target="_blank" rel="noopener noreferrer">'+t+' ↗</a>':'';
+function card(x,i){
+ return '<button type="button" class="volume v'+i%6+'" data-detail="books/'+i+'"><span class="sleeve">'+('<span class="series">職場政治學　 /　'+num(i+1)+'</span><strong>'+E(x.title)+'</strong><span class="sub">'+E(x.sub)+'</span><img class="piece" src="'+PICS['gold-king-transparent.png']+'" alt=""><em>盧世安　著</em>')+'</span><span class="booknote">'+E(x.tag)+' <b>看練習 ↗</b></span></button>'
+}
+function pressDate(x){
+ return [x.tag==='廣播專訪'?'已播出':'',x.precision,x.date,x.clock].filter(Boolean).join(' ')
+}
+function relatedMedia(x){
+ const links=[];
+ if(x.alt)links.push(out(x.alt,'Apple Podcasts 單集介紹與日期'));
+ if(x.articleA)links.push(out(x.articleA,'人物誌｜2026.11.04　EP61 節目介紹'));
+ if(x.articleB)links.push(out(x.articleB,'JW 智緯｜張敏敏談職場政治與日常察覺'));
+ if(safeURL(x.link)&&x.link.includes('TlR6baziBr8')){
+  for(const [s,label] of [[424,'07:04　銷量成長與利潤落差'],[794,'13:14　幫忙怎麼變成固定接手'],[1049,'17:29　設計平台專屬組合']]){
+   const url=new URL(x.link);url.searchParams.set('t',s+'s');links.push(out(url.href,label))
+  }
+ }
+ return links.length?'<section class="presslinks"><strong>'+(x.link.includes('TlR6baziBr8')?'影片章節':'同集資料與延伸閱讀')+'</strong>'+links.join('')+'</section>':''
+}
+function pressNotes(x){
+ return (x.duration?'<div class="presscount">片長　'+E(x.duration)+'</div>':'')+(x.scope?'<div class="pressnote">'+lines(x.scope)+'</div>':'')+out(x.link, x.link==='https://www.pbs.gov.tw/live/hls.html'?'警廣即時收聽（非回放）':x.tag==='廣播專訪'?'收聽本集':x.link.includes('ddHyjAen8OE')?'觀看完整訪談':x.tag==='讀書筆記'?'閱讀 Facebook 貼文':x.tag==='影音說書'?'觀看完整影片':x.tag==='作者專訪'||x.tag==='Podcast 討論'?'收聽原節目':'閱讀原文','cta')+relatedMedia(x)
+}
+function outlet(x){return x.source.split(/[｜・]/)[0].trim()}
+function row(k,x,i){
+ const meta=[(k==='media'?pressDate(x):x.date)?.replaceAll('-','.'),x.tag,k==='posts'?x.series:x.source,x.label].filter(Boolean).map(E).join('　·　');
+ return '<button class="story" data-detail="'+k+'/'+i+'">'+('<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span></span><b>↗</b></button>'
+}
+function detail(k,i){
+ let x=vis(k)[i];if(!x)return;
+ modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(k==='posts'&&isVocus(x)?'<span class="proof">方格子選文　／　本站導讀</span>':x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+('')+paras(x.body).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?'開啟電子書':k==='events'?'前往報名':k==='posts'?(isVocus(x)?'到方格子閱讀全文':'延伸閱讀'):'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+ const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
+ const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
+ const total=track.length,j=track.indexOf(Number(i));
+ if(total>1) $('.dtext',modal).insertAdjacentHTML('beforeend','<div class="dfoot"><button data-detail="'+k+'/'+track[(j+total-1)%total]+'">← 上一則</button><small>'+num(j+1)+' / '+num(total)+'</small><button data-detail="'+k+'/'+track[(j+1)%total]+'">下一則 →</button></div>');
+ if(!modal.open)modal.showModal();modal.scrollTop=0;$('#close').onclick=()=>modal.close();
+}
+function findItems(){
+ let q=$('#search').value.trim().toLowerCase(),tag=$('.pill.active').dataset.tag;
+ const source=$('#outlet')?.value,year=$('#postYear')?.value,group=$('#postGroup')?.value;
+ const html=vis(page).map((x,i)=>(!source||outlet(x)===source)&&(!year||x.date?.startsWith(year))&&(!group||x.series===group)&&(!tag||x.tag===tag)?[x.title,x.byline,x.series,x.sub,x.body,x.source,x.tag,x.date,x.scope,x.clock,x.tag==='廣播專訪'?'已播出':'',x.articleA?'人物誌 2026-11-04':'',x.articleB?'張敏敏 JW 智緯':'',x.link?.includes('TlR6baziBr8')?'折讓 運費 利潤 平台專屬組合':''].join(' ').toLowerCase().replace(/\s+/g,'').includes(q.replace(/\s+/g,''))?(page==='books'?card(x,i):row(page,x,i)):'':'').join('');
+ if(page==='posts'){
+ let info=$('#postCount');
+ if(!info){info=document.createElement('div');info.id='postCount';info.className='presscount';info.setAttribute('role','status');$('#found').before(info)}
+ info.textContent='顯示 '+(html.match(/data-detail=/g)||[]).length+' ／ '+vis('posts').length+' 篇　·　依原始上架日，由新到舊'
+}
+ if(page==='media'){
+ let count=$('.presscount');
+ if(!count){count=document.createElement('div');count.className='presscount';count.setAttribute('role','status');$('#found').before(count)}
+ count.textContent='顯示 '+(html.match(/data-detail=/g)||[]).length+' ／ '+vis('media').length+' 則　·　推估日期另標「約」，未提供日期的節目列於最後。同集延伸閱讀合併列示。'
+}
+ $('#found').innerHTML=html?'<div class="'+(page==='books'?'shelf':'')+'">'+html+'</div>':'<p>目前沒有符合的內容。請改用其他關鍵字或類別。</p>'
+}
+const practiceChoices=[
+ ['業務主管','先問哪位客戶願意試用','「有兩家感興趣，但只願意借我們半天。」','把導入拆成兩個階段。先請業務約出半天，讓客戶完成一項最在意的操作，確認下次會議能帶回什麼證據。','一位試用客戶、一個測試情境、一次回覆期限。'],
+ ['研發主管','先問試作會擠掉哪個排程','「開發可以做，但已答應客戶的版本要晚兩週。」','如果只是驗證需求，先討論能不能用操作樣稿取代完整開發。若必須動到排程，請兩位產品負責人帶著交期和影響一起決定。','一個縮小版的試驗，或一項必須由上級決定的取捨。'],
+ ['會議主持人','先問這次能決定到哪一步','「今天只審查需求，預算要到下個月才排。」','把「請支持這個產品」改寫成「請同意本週找兩家客戶做需求訪談，下週帶回結果」。確認誰負責邀約，誰能允許團隊投入時間。','一項當場可以答應的行動，及下次討論的日期。']
+];
+function answerCase(n){
+ const [who,q,say,thought,take]=practiceChoices[n];
+ $$('[data-choice]').forEach((el,i)=>el.setAttribute('aria-pressed',i===n?'true':'false'));
+ $('#response').innerHTML='<article><small>'+who+'的回應</small><h3>'+say+'</h3><p>'+thought+'</p><strong>這十分鐘，爭取什麼？</strong><p>'+take+'</p></article>';
+}
+const D=window.OP_CATALOG;
+const PICS={'gold-king-transparent.png':'assets/images/gold-king-transparent.png'};
+ $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+ if($('#search')){$('#search').oninput=findItems;for(const el of $$('.filters select'))el.onchange=findItems;findItems()}
+document.addEventListener('click',e=>{
+ let choice=e.target.closest('[data-choice]');if(choice){answerCase(Number(choice.dataset.choice));return}
+ let t=e.target.closest('[data-detail],[data-tag]');
+ if(!e.target.closest('.dropdown')&&$('.dropdown'))$('.dropdown').open=false;
+ if(!t)return;
+ if(t.hasAttribute('data-tag')){$$('.pill').forEach(b=>b.classList.toggle('active',b===t));findItems();return}
+ if(t.dataset.detail){detail(...t.dataset.detail.split('/'));return}
+});
+modal.onclick=e=>{if(e.target===modal){let r=modal.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()}};
+
+if(page==='plan'&&new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'})>D.plan.deadline){
+ const aside=$('.program aside');
+ aside.innerHTML='<div class="label">年度研習費用</div><h2>NT$ '+E(D.plan.price)+'</h2>'+out(D.plan.link,'前往報名','cta');
+}
+})();

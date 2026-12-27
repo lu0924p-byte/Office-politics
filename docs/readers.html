@@ -10,9 +10,12 @@
   <script src="assets/js/content-data.js" defer></script>
   <script src="assets/js/site.js" defer></script>
   <script src="assets/js/readers.js" defer></script>
+  <link rel="stylesheet" href="assets/css/edition.css">
+  <script src="assets/js/edition.js" defer></script>
 </head>
 <body data-page="readers">
-  <div data-site-header></div>
+  <a class="skip-link" href="#main-content">跳到主要內容</a>
+  <header class="mast"><div class="wrap"><a class="wordmark" href="index.html"><span class="op-badge"><img width="1254" height="1254" alt="OP · Office Politics" src="assets/images/op.webp"></span><span>職場政治學</span></a><button id="menu" aria-expanded="false" aria-controls="nav">選單 ☰</button><nav id="nav" aria-label="主選單"><a class="" href="index.html">首頁</a><details class="dropdown"><summary class="here">關於本書</summary><div><a class="" href="about.html">關於本書</a><a class="" href="author.html">作者介紹</a><a class="" href="recommendations.html">專文推薦</a><a class="here" href="readers.html">讀者回響</a></div></details><a class="" href="media.html">媒體專區</a><a class="" href="posts.html">專欄</a><a class="" href="books.html">電子書</a><a class="" href="plan.html">2027賦能</a><a class="" href="quiz.html">PQ量表</a><a class="cta small" href="https://www.books.com.tw/products/0011061745?sloc=main" target="_blank" rel="noopener noreferrer">立即購書 ↗</a></nav></div></header>
   <main id="main-content">
     <header class="page-hero">
       <div class="container page-hero-grid page-hero-grid--single">
@@ -42,22 +45,22 @@
             <div class="form-grid">
               <div class="field field--wide">
                 <label for="voice-text">你的心得 <span data-character-count>0 / 500</span></label>
-                <textarea id="voice-text" name="text" minlength="30" maxlength="500" required placeholder="哪一段打中你？當時你正在面對什麼？"></textarea>
+                <textarea disabled id="voice-text" name="text" minlength="30" maxlength="500" required placeholder="哪一段打中你？當時你正在面對什麼？"></textarea>
                 <div class="field-note">三十字以上，五百字以內。</div>
               </div>
               <div class="field">
                 <label for="voice-who">想怎麼署名 <span>選填</span></label>
-                <input id="voice-who" name="who" type="text" maxlength="40" placeholder="例：竹科／專案經理 W">
+                <input disabled id="voice-who" name="who" type="text" maxlength="40" placeholder="例：竹科／專案經理 W">
                 <div class="field-note">留空就以「匿名讀者」刊出。</div>
               </div>
               <div class="field">
                 <label for="voice-email">聯絡信箱 <span>選填</span></label>
-                <input id="voice-email" name="email" type="email" maxlength="80" placeholder="your@email.com">
+                <input disabled id="voice-email" name="email" type="email" maxlength="80" placeholder="your@email.com">
                 <div class="field-note">只用於刊登前確認，不會公開。</div>
               </div>
             </div>
-            <label class="consent"><input name="consent" type="checkbox" required><span>我同意這段文字經作者編輯與確認後，公開刊登於本站。</span></label>
-            <button class="button" type="submit">送出心得</button>
+            <label class="consent"><input disabled name="consent" type="checkbox" required><span>我同意這段文字經作者編輯與確認後，公開刊登於本站。</span></label>
+            <button disabled class="button" type="submit">心得投稿即將開放</button>
             <p class="form-message" data-form-message role="status"></p>
           </form>
           <div class="form-success" data-form-success tabindex="-1">
@@ -69,6 +72,7 @@
       </div>
     </section>
   </main>
-  <div data-site-footer></div>
+  <footer class="end"><div class="wrap"><a class="wordmark" href="index.html"><span class="op-badge"><img width="1254" height="1254" alt="OP · Office Politics" src="assets/images/op.webp"></span><span>職場政治學</span></a><nav aria-label="頁尾選單"><a class="" href="index.html">首頁</a><a class="" href="about.html">關於本書</a><a class="" href="media.html">媒體專區</a><a class="" href="posts.html">專欄</a><a class="" href="books.html">電子書</a><a class="" href="plan.html">2027賦能</a><a class="" href="quiz.html">PQ量表</a></nav></div><div class="wrap base"><span>盧世安　·　人資小週末 HRFRIDAY</span><span><a href="https://hrlearning.com.tw" target="_blank" rel="noopener">人資小週末 ↗</a>　<a href="mailto:hrfriday123@gmail.com">聯絡作者</a></span></div></footer>
+  <dialog id="modal"></dialog>
 </body>
 </html>
