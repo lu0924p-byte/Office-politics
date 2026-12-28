@@ -85,7 +85,9 @@ window.V1_CONTENT = {
   "endorsers": [
     {
       "name": "王文足",
-      "role": "Global Coaching Café™\n創辦人"
+      "role": "Global Coaching Café™\n創辦人",
+      "shortNoteTitle": "LinkedIn 社群心得・編輯摘要",
+      "shortNote": "同樣努力，為什麼有人能推動合作，有人連提案都很難讓同事聽進去？王文足從教練工作談起。她最認同書中對領導者的期待，除了理解各方顧慮，還要讓團隊知道規則怎麼訂、決定怎麼做。"
     },
     {
       "name": "王怡淳",
@@ -189,7 +191,10 @@ window.V1_CONTENT = {
     },
     {
       "name": "鄭智維",
-      "role": "AI HR先行者／人資主管"
+      "role": "AI HR先行者／人資主管",
+      "shortNoteTitle": "LinkedIn 社群心得・編輯摘要",
+      "shortNote": "同仁以為兩位主管都反對提案。鄭智維追問下去，才聽出一位擔心人手不夠，另一位想知道誰來追蹤成效。從《職場政治學》談的「識局」回看這場會議，兩個疑問，剛好指向下一版提案要補的兩件事。",
+      "shortNoteLink": "https://vocus.cc/article/6ac2427dfd89780001b91584"
     },
     {
       "name": "賴俊銘",
