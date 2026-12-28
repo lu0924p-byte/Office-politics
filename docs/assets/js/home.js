@@ -1,4 +1,9 @@
 (() => {
+  function readerExtras(voice){
+       const photo=voice.photo?'<a class="voice-image" href="'+voice.photo+'" target="_blank" rel="noopener noreferrer" aria-label="開啟回響照片"><img src="'+voice.photo+'" loading="lazy" alt="讀者回響照片"></a>':'';
+       const link=voice.link?'<a class="voice-source" href="'+voice.link+'" target="_blank" rel="noopener noreferrer">查看原文</a>':'';
+       return photo+link;
+     }
   const setupRecommendationCarousel = () => {
     const carousel = document.querySelector('[data-home-carousel]');
     const recommendations = window.V1_CONTENT?.featuredRecommendations?.slice(0, 3) || [];
@@ -60,7 +65,7 @@
 
     const render = () => {
       const voice = voices[current];
-      stage.innerHTML = `<article class="home-reader-voice"><blockquote>${voice.text}</blockquote><cite>${voice.who || '匿名讀者'}${voice.when ? `　${voice.when}` : ''}</cite></article>`;
+      stage.innerHTML = `<article class="home-reader-voice">${voice.editorial?'<div class="social-summary"><small>社群心得・編輯摘要</small><p>'+voice.text+'</p></div>':'<blockquote>'+voice.text+'</blockquote>'}<cite>${voice.who || '匿名讀者'}${voice.when ? `　${voice.when}` : ''}</cite>${readerExtras(voice)}</article>`;
       count.textContent = `${String(current + 1).padStart(2, '0')} / ${String(voices.length).padStart(2, '0')}`;
     };
     const move = (offset) => {

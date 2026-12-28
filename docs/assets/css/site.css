@@ -648,3 +648,13 @@ body[data-page='readers'] .reader-empty__mark, body[data-page='readers'] .reader
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+.social-summary small{display:block;color:#765c2c;font:600 14px/1.6 var(--sans);letter-spacing:.08em;margin:0 0 10px}.social-summary p{margin:0;line-height:1.85;font-size:clamp(18px,1.6vw,22px)}.home-reader-voice .social-summary p{font-size:clamp(19px,2vw,26px);line-height:1.65}
+
+.reader-quote,.home-reader-voice{overflow-wrap:anywhere}
+.voice-image{display:block;width:fit-content;max-width:100%;margin:18px 0 5px}
+.voice-image img{display:block;width:auto;max-width:100%;max-height:360px;object-fit:contain;border-radius:8px}
+.home-reader-voice .voice-image img{max-height:260px}
+.home-reader-voice:has(.voice-image,.voice-source){padding-block:24px}
+.reader-quote .voice-source,.home-reader-voice .voice-source{display:inline-block;margin:12px 0 4px;color:#285c4a;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
+.voice-source:hover{color:#705427}

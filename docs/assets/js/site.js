@@ -1,4 +1,9 @@
 (() => {
+  function readerExtras(voice){
+       const photo=voice.photo?'<a class="voice-image" href="'+voice.photo+'" target="_blank" rel="noopener noreferrer" aria-label="開啟回響照片"><img src="'+voice.photo+'" loading="lazy" alt="讀者回響照片"></a>':'';
+       const link=voice.link?'<a class="voice-source" href="'+voice.link+'" target="_blank" rel="noopener noreferrer">查看原文</a>':'';
+       return photo+link;
+     }
   const BOOK_URL = 'https://www.books.com.tw/products/0011061745?sloc=main';
   const page = document.body.dataset.page || 'home';
   const navItems = [
@@ -79,8 +84,8 @@
     }
     target.innerHTML = `<div class="reader-flow">${voices.map((voice) => `
       <article class="reader-quote">
-        <blockquote>${voice.text}</blockquote>
-        <cite>${voice.who || '匿名讀者'}${voice.when ? `　${voice.when}` : ''}</cite>
+        ${voice.editorial?'<div class="social-summary"><small>社群心得・編輯摘要</small><p>'+voice.text+'</p></div>':'<blockquote>'+voice.text+'</blockquote>'}
+        <cite>${voice.who || '匿名讀者'}${voice.when ? `　${voice.when}` : ''}</cite>${readerExtras(voice)}
       </article>`).join('')}</div>`;
   };
   document.querySelectorAll('[data-reader-voices]').forEach((target) => renderVoices(target, content?.readerVoices || []));
