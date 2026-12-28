@@ -659,15 +659,17 @@ body[data-page='readers'] .reader-empty__mark, body[data-page='readers'] .reader
 .reader-quote .voice-source,.home-reader-voice .voice-source{display:inline-block;margin:12px 0 4px;color:#285c4a;font-size:16px;font-weight:600;text-decoration:underline;text-underline-offset:5px}
 .voice-source:hover{color:#705427}
 
-.endorser-entry{display:flex;flex-direction:column;overflow-wrap:anywhere}
-.endorser-entry span{white-space:pre-line;font-size:clamp(14px,1vw,16px)}
-.endorser-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:16px}
-.endorser-actions button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 15px;border:1px solid var(--gold-light);border-radius:24px;background:transparent;color:var(--gold-light);font:600 15px/1.4 var(--sans);cursor:pointer}
-.endorser-actions button:enabled::after{content:'↗';font-size:13px;margin-left:5px}
-.endorser-actions button:enabled:hover,.endorser-actions button:focus-visible{background:var(--gold-light);color:#19392f}
-.endorser-actions button:disabled{color:#bac6be;border-color:#73877c;cursor:default}
+.endorser-index{grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr))}
+.endorser-entry{overflow-wrap:anywhere}
+.endorser-entry span{white-space:pre-line;font-size:clamp(14px,1.1vw,16px);margin-top:9px}
+.endorser-heading{display:flex;align-items:center;gap:12px}
+.endorser-heading strong{min-width:0;line-height:1.35}
+.endorser-heading button{flex:none;display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:5px 11px;border:1px solid var(--gold-light);border-radius:22px;background:transparent;color:var(--gold-light);font:600 14px/1.4 var(--sans);white-space:nowrap;cursor:pointer}
+.endorser-heading button:enabled::after{content:'↗';font-size:13px;margin-left:5px}
+.endorser-heading button:enabled:hover,.endorser-heading button:focus-visible{background:var(--gold-light);color:#19392f}
+.endorser-heading button:disabled{color:#b5c2ba;border-color:#73877c;cursor:default}
 .endorser-reading{overflow-wrap:anywhere}
 .endorser-reading h2{font-size:clamp(24px,4vw,34px);line-height:1.45;margin:0 0 10px}
 .endorser-reading p{white-space:pre-wrap;font-size:18px;text-align:left}
-@container (max-width:180px){.endorser-actions button{padding-inline:9px}}
-@media(max-width:780px){.endorser-actions button{min-height:44px}}
+.endorser-reading a{display:inline-block;color:#245641;font-weight:600;text-decoration:underline;text-underline-offset:5px;padding:8px 0}
+@media(max-width:780px){.endorser-heading button{min-height:40px}}
