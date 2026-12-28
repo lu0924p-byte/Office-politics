@@ -11,7 +11,7 @@ const bookTabs=['about','author','recommendations','readers'];
 const tabs={...primaryTabs,author:'作者介紹',recommendations:'專文推薦',readers:'讀者回響'};
 const vis=k=>D[k].filter(x=>!x.hide);
 const byPublication=(a,b)=>(b.date||'').localeCompare(a.date||'');
-const isVocus=x=>/^https:\/\/vocus\.cc\/article\//.test(x.link||'');
+
 const go=(p,t,cl='')=>'<a class="'+cl+'" href="'+(p==="home"?"index":p)+'.html">'+t+'</a>';
 const out=(url,t,c='')=>safeURL(url)?'<a class="'+c+'" href="'+safeURL(url)+'" target="_blank" rel="noopener noreferrer">'+t+' ↗</a>':'';
 function card(x,i){
@@ -39,7 +39,61 @@ function pressNotes(x){
 function outlet(x){return x.source.split(/[｜・]/)[0].trim()}
 function row(k,x,i){
  const meta=[(k==='media'?pressDate(x):x.date)?.replaceAll('-','.'),x.tag,k==='posts'?x.series:x.source,x.label].filter(Boolean).map(E).join('　·　');
- return '<button class="story" data-detail="'+k+'/'+i+'">'+(k==='posts'&&x.photo?'<img class="insightCover" src="'+E(x.photo)+'" loading="lazy" alt="">':'<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span></span><b>↗</b></button>'
+ return '<button class="story" data-detail="'+k+'/'+i+'">'+(k==='posts'&&x.photo?'<img class="insightCover" src="'+E(x.photo)+'" loading="lazy" alt="">':'<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span>'+(k==='posts'?stats(x):'')+'</span><b>↗</b></button>'
+}
+
+const articleCounts=new Map();
+const readingEndpoint='https://office-politics-visits-27.lu0924p.chatgpt.site/reads';
+const readOptions={credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'};
+function stats(x){
+ const n=i=>i.toLocaleString('zh-TW');
+ const total=x.initialViews+(articleCounts.get(x.readId)||0);
+ return '<span class="readingStats"><span>'+n(x.words)+' 字</span><span>約 '+n(x.minutes)+' 分鐘</span><span>累積閱讀 <span data-read="'+E(x.readId)+'" data-base="'+x.initialViews+'">'+n(total)+'</span> 次</span></span>';
+}
+function displayReads(){
+ for(const el of document.querySelectorAll('[data-read]')){
+   const n=articleCounts.get(el.dataset.read)||0;
+   el.textContent=(Number(el.dataset.base)+n).toLocaleString('zh-TW');
+ }
+}
+function noteReads(id,n){
+ if(Number.isSafeInteger(n)&&n>=0)articleCounts.set(id,Math.max(n,articleCounts.get(id)||0));
+}
+async function getReads(){
+ try{
+  const r=await fetch(readingEndpoint,readOptions);
+  if(!r.ok)return;
+  const {counts}=await r.json();
+  for(const [id,n] of Object.entries(counts))noteReads(id,n);
+  displayReads();
+ }catch{}
+}
+function recordReading(x,el){
+ if(!x.readId||location.origin!=='https://officepolitics.com.tw'||window.top!==window.self||
+    navigator.webdriver||/bot|crawler|spider|headless|preview/i.test(navigator.userAgent))return;
+ const key='op.read.'+x.readId;
+ async function register(){
+  if(!el.isConnected||!modal.open||document.visibilityState!=='visible')return;
+  let last=0;
+  try{last=Number(localStorage.getItem(key))||0}catch{}
+  const time=Date.now();
+  if(time-last<1800000&&last<=time)return;
+  try{localStorage.setItem(key,String(time))}catch{}
+  try{
+    const r=await fetch(readingEndpoint+'/'+x.readId,{...readOptions,method:'POST',keepalive:true});
+    if(!r.ok){try{localStorage.removeItem(key)}catch{}return}
+    const result=await r.json();
+    if(result.id===x.readId){noteReads(result.id,result.reads);displayReads()}
+  }catch{}
+ }
+ function visible(){
+   if(document.hidden)return;
+   document.removeEventListener('visibilitychange',visible);
+   if(navigator.locks)navigator.locks.request(key,register).catch(()=>{});
+   else register();
+ }
+ if(document.hidden)document.addEventListener('visibilitychange',visible);
+ else visible();
 }
 function readFull(x){
  if(!x.story)return;
@@ -84,17 +138,20 @@ function readFull(x){
      if(el.tagName==='A'){el.target='_blank';el.rel='noopener noreferrer'}
      if(el.tagName==='IMG')el.loading='lazy';
    }
-   article.replaceChildren(template.content);
+   article.replaceChildren(template.content);recordReading(x,article);
    if(x.photo&&!Array.from(article.querySelectorAll('img')).some(el=>el.getAttribute('src')===x.photo)){
      const img=document.createElement('img');img.src=x.photo;img.alt=x.title;article.prepend(img);
    }
- }).catch(()=>{article.textContent='全文暫時無法載入，請稍後重試或前往原文。'});
+ }).catch(()=>{article.textContent='全文暫時無法載入，請稍後再試。'});
 }
 
 function detail(k,i){
  let x=vis(k)[i];if(!x)return;
- modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(k==='posts'&&isVocus(x)?'<span class="proof">方格子　／　全文</span>':x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?(isVocus(x)?'查看方格子原文':'延伸閱讀'):'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
- if(k==='posts')readFull(x);
+ modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?'延伸閱讀':'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+ if(k==='posts'){
+    $('.dtext .meta',modal).insertAdjacentHTML('afterend',stats(x));
+    if(x.story)readFull(x);else queueMicrotask(()=>recordReading(x,modal.querySelector('.readingStats')));
+  }
  const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
  const total=track.length,j=track.indexOf(Number(i));
@@ -145,6 +202,7 @@ const PICS={'gold-king-transparent.png':'assets/images/gold-king-transparent.png
    });
    window.addEventListener('popstate',()=>{readTopic();findItems()});
  }
+ if(page==='posts'||page==='home')getReads();
  if($('#search')){$('#search').oninput=findItems;for(const el of $$('.filters select'))el.onchange=findItems;findItems()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const menu of document.querySelectorAll('.dropdown[open]')){menu.open=false;menu.querySelector('summary').focus()}});
 document.addEventListener('click',e=>{

@@ -277,21 +277,27 @@ window.OP_CATALOG = {
       "body": "本文針對知識工作者與人資夥伴，深入解析如何跳脫單一職能框架，培養跨領域的商業思維與商業敏銳度。透過六個實用的商業個案研討步驟，協助HR夥伴從企業經營策略出發，反向推導組織與人才發展需求，在充滿不確定性的環境中做出精準的商業判斷。",
       "date": "2026-12-24",
       "story": "6b2d1d2ffd89780001131020",
-      "link": "https://vocus.cc/article/6b2d1d2ffd89780001131020",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b2d1d2ffd89780001131020.webp"
+      "photo": "assets/insight-photos/6b2d1d2ffd89780001131020.webp",
+      "readId": "6b2d1d2ffd89780001131020",
+      "words": 2222,
+      "minutes": 8,
+      "initialViews": 45
     },
     {
       "title": "失去理智的『權威』，比『無知』更可怕：以波音航空為例",
       "date": "2026-12-23",
-      "link": "https://vocus.cc/article/69626af3fd897800019b3645",
       "tag": "職場政治學",
       "body": "當工程師提出警訊，管理團隊聽見的是技術風險，還是有人在挑戰既定決策？\n作者借波音航空的案例討論權威與專業判斷的衝突。讀到管理層如何處理不同意見時，想想自己公司裡，一位資淺同事若掌握關鍵反證，有沒有機會讓已經拍板的方案暫停？",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/69626af3fd897800019b3645.webp",
-      "story": "69626af3fd897800019b3645"
+      "story": "69626af3fd897800019b3645",
+      "readId": "69626af3fd897800019b3645",
+      "words": 2715,
+      "minutes": 10,
+      "initialViews": 16
     },
     {
       "title": "努力工作之後，誰來認定你的價值？ 【世安哥的新書推薦】讀柳朗道《成果思維》",
@@ -299,21 +305,27 @@ window.OP_CATALOG = {
       "body": "最近收到天下雜誌新出版的一本韓國商管書《成果思維》，作者是韓國績效管理專家柳朗道（류랑도）。坦白說，光是看完目錄與序言，我就有一股想找作者好好辯論一番的衝動。而這恰巧也是我想推薦這本書給您的原因。",
       "date": "2026-12-23",
       "story": "6b2b91dafd89780001b21d1b",
-      "link": "https://vocus.cc/article/6b2b91dafd89780001b21d1b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b2b91dafd89780001b21d1b.webp"
+      "photo": "assets/insight-photos/6b2b91dafd89780001b21d1b.webp",
+      "readId": "6b2b91dafd89780001b21d1b",
+      "words": 3103,
+      "minutes": 11,
+      "initialViews": 41
     },
     {
       "title": "『人資長』之死 《Ai 準小說系列》",
       "date": "2026-12-22",
-      "link": "https://vocus.cc/article/6b2a3690fd8978000154fb05",
       "tag": "職場政治學",
       "body": "人資長陳志遠過世後，接下來的經營會議很快碰上一道現實問題。這個位置還要補人嗎？\n小說把時間拉回董事長對人工智慧與人力需求的提問。順著陳志遠的回答讀下去，看看誰有權定義部門的價值，又是誰得替這個定義付出代價。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6b2a3690fd8978000154fb05.webp",
-      "story": "6b2a3690fd8978000154fb05"
+      "story": "6b2a3690fd8978000154fb05",
+      "readId": "6b2a3690fd8978000154fb05",
+      "words": 6000,
+      "minutes": 20,
+      "initialViews": 17
     },
     {
       "title": "職場鬼故事系列｜離職後，終於加薪了！",
@@ -321,10 +333,13 @@ window.OP_CATALOG = {
       "body": "在公司工作了五年，月薪從38,000元調到42,000元。 每年的績效考核都是甲等，主管也經常在部門會議上肯定我的工作表現，甚至每次有新人報到，主管都會安排我擔任新人的指導員。 今年，趁著績效面談的機會，我鼓起勇氣跟主管談加薪，希望能調到45,000元。 主管語重心長地說：「你的工作表現一直都很好，",
       "date": "2026-12-22",
       "story": "6b2a1059fd89780001650c44",
-      "link": "https://vocus.cc/article/6b2a1059fd89780001650c44",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b2a1059fd89780001650c44.webp"
+      "photo": "assets/insight-photos/6b2a1059fd89780001650c44.webp",
+      "readId": "6b2a1059fd89780001650c44",
+      "words": 1172,
+      "minutes": 4,
+      "initialViews": 19
     },
     {
       "title": "在年後轉職潮前的小建言 : 不要隨便將履歷弄髒了! 錯估『頻繁跳槽』造成的標籤化影響",
@@ -332,21 +347,27 @@ window.OP_CATALOG = {
       "body": "本文探討年輕工作者頻繁跳槽對個人職涯與履歷產生的負面影響。透過最新應用心理學研究與經濟學訊號理論，分析企業主管如何看待短期任職紀錄，並指出「策略性轉職」與「逃避式跳槽」的根本差異。文章提醒讀者，履歷不僅是工作清單，更是個人信用報告，每次轉職都應累積實質能力而非僅增加薪資。",
       "date": "2026-12-21",
       "story": "6aba3bbdfd89780001a07197",
-      "link": "https://vocus.cc/article/6aba3bbdfd89780001a07197",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6aba3bbdfd89780001a07197.webp"
+      "photo": "assets/insight-photos/6aba3bbdfd89780001a07197.webp",
+      "readId": "6aba3bbdfd89780001a07197",
+      "words": 4765,
+      "minutes": 16,
+      "initialViews": 41
     },
     {
       "title": "人性本惡嗎? 為什麼好人也會在組織裡變壞？【職場政治學 系列】",
       "date": "2026-12-20",
-      "link": "https://vocus.cc/article/6b1141dafd897800018439f3",
       "tag": "職場政治學",
       "body": "團隊裡每個人都覺得自己只是照規矩做，為什麼最後卻一起做出傷人的決定？\n把考核方式攤開來看。當主管只問誰達標，卻不問誰替他收拾善後，卸責就有了回報。這篇文章從好人一步步放下戒心的過程，追問制度究竟在獎勵什麼。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6b1141dafd897800018439f3.webp",
-      "story": "6b1141dafd897800018439f3"
+      "story": "6b1141dafd897800018439f3",
+      "readId": "6b1141dafd897800018439f3",
+      "words": 2350,
+      "minutes": 8,
+      "initialViews": 16
     },
     {
       "title": "深入細節不是原罪：『微管理』與『深管理』的真正差異",
@@ -354,10 +375,13 @@ window.OP_CATALOG = {
       "body": "本文深入探討管理圈常見的困境，解析「微管理」與「深管理的差別。微管理源自不信任與焦慮，容易造成團隊依賴；而深管理則是為了對齊標準、消除資訊失真，透過動態變焦與聚焦致命瓶頸來強化團隊自主性。文章提供三個判斷現場的照妖鏡，幫助主管學會如何在細節中找出真相，而不成為組織的發展瓶頸。",
       "date": "2026-12-20",
       "story": "6b26ba68fd89780001ab3de5",
-      "link": "https://vocus.cc/article/6b26ba68fd89780001ab3de5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b26ba68fd89780001ab3de5.webp"
+      "photo": "assets/insight-photos/6b26ba68fd89780001ab3de5.webp",
+      "readId": "6b26ba68fd89780001ab3de5",
+      "words": 2097,
+      "minutes": 7,
+      "initialViews": 18
     },
     {
       "title": "培養『策略思維』為何要趁早？",
@@ -365,10 +389,13 @@ window.OP_CATALOG = {
       "body": "職場有一道明顯的分水嶺： 基層員工關注今天要完成什麼， 資深員工關注團隊應該做什麼， 領導層則必須理解公司為何而做，以及資源該投向哪裡。 許多人到了管理層才遇上瓶頸，原因往往不是執行力不足，而是思考方式仍停留在日常任務層面。思考習慣無法在升遷當天一夕養成，等到職位需要時才開始練，通常已經太遲。 💡",
       "date": "2026-12-12",
       "story": "6b1cf30bfd897800015399ab",
-      "link": "https://vocus.cc/article/6b1cf30bfd897800015399ab",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b1cf30bfd897800015399ab.webp"
+      "photo": "assets/insight-photos/6b1cf30bfd897800015399ab.webp",
+      "readId": "6b1cf30bfd897800015399ab",
+      "words": 566,
+      "minutes": 2,
+      "initialViews": 22
     },
     {
       "title": "人生的「審題」與「解題」：別急著跳過審題！",
@@ -376,21 +403,27 @@ window.OP_CATALOG = {
       "body": "人生最令人遺憾的事情，或許是花了大半輩子的時間，兢兢業業、勤勤懇懇地解出了一道自己原本就不需要回答的題目。 我們從小接受的教育，大多在訓練解題能力；然而，真正決定人生走向的，往往是審題能力。 解題，考驗的是一個人的知識、能力、方法與毅力； 審題，考驗的則是一個人的價值觀、判斷力、自我覺察，以及對世界",
       "date": "2026-12-04",
       "story": "6b122162fd89780001c02455",
-      "link": "https://vocus.cc/article/6b122162fd89780001c02455",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b122162fd89780001c02455.webp"
+      "photo": "assets/insight-photos/6b122162fd89780001c02455.webp",
+      "readId": "6b122162fd89780001c02455",
+      "words": 2985,
+      "minutes": 10,
+      "initialViews": 38
     },
     {
       "title": "當優秀成為威脅：如何破解主管的職場政治與權力焦慮？【職場政治學系列】",
       "date": "2026-12-02",
-      "link": "https://vocus.cc/article/6b0fc26afd89780001b204b0",
       "tag": "職場政治學",
       "body": "你替部門拿到好成績，主管卻開始把你排除在重要會議之外。怎麼判斷是哪裡出了問題？\n把時間拉回到關係改變之前，看看誰開始向你徵詢意見、誰少了發言機會。從主管對地位的焦慮讀起，也替自己保留查證的空間，別急著把每次不同意都算成嫉妒。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6b0fc26afd89780001b204b0.webp",
-      "story": "6b0fc26afd89780001b204b0"
+      "story": "6b0fc26afd89780001b204b0",
+      "readId": "6b0fc26afd89780001b204b0",
+      "words": 6091,
+      "minutes": 21,
+      "initialViews": 79
     },
     {
       "title": "幸福絮語：原來，我們只是一直在尋找一種感覺",
@@ -398,21 +431,27 @@ window.OP_CATALOG = {
       "body": "這是一篇探討情感與生活哲學的文章，透過幸福、等待、想念、羨慕、擁有、懂我、舒服、付出、如果、以後、一個人、平淡、足夠、不幸福、此刻等15個日常切片，細膩描繪現代人在愛情、關係與自我尋求中的心境轉折。文章帶領讀者放下對完美的執著，學會珍惜平淡與當下，重新定義屬於自己的幸福。",
       "date": "2026-11-28",
       "story": "6b0a6f98fd8978000158b182",
-      "link": "https://vocus.cc/article/6b0a6f98fd8978000158b182",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b0a6f98fd8978000158b182.webp"
+      "photo": "assets/insight-photos/6b0a6f98fd8978000158b182.webp",
+      "readId": "6b0a6f98fd8978000158b182",
+      "words": 2771,
+      "minutes": 10,
+      "initialViews": 22
     },
     {
       "title": "輝達11天風波的職場政治學：黃仁勳復職背後的權力與代理人困境",
       "date": "2026-11-25",
-      "link": "https://vocus.cc/article/6b068a7afd89780001950f8e",
       "tag": "職場政治學",
       "body": "當所有目光都迎向回任的創辦人，站在一旁的代理人還剩下多少決策空間？\n這篇輝達案例評論把焦點放在交接期間的授權。董事會可以指定代理職務，員工、客戶與合作夥伴平常遇到難題時先找誰，卻未必會隨人事命令改變。值得對照兩種權力怎麼交會。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6b068a7afd89780001950f8e.webp",
-      "story": "6b068a7afd89780001950f8e"
+      "story": "6b068a7afd89780001950f8e",
+      "readId": "6b068a7afd89780001950f8e",
+      "words": 3347,
+      "minutes": 12,
+      "initialViews": 77
     },
     {
       "title": "關於 AI FDE(前線部署工程師) 人才之熱潮解析",
@@ -420,10 +459,13 @@ window.OP_CATALOG = {
       "body": "緣起 一家企業決定導入 AI。展示會上，系統幾秒鐘就能整理履歷、分析資料、產出報表，主管看得頻頻點頭。 但進入實際工作後，問題陸續出現：資料格式不一致、部門對流程各有理解，員工不信任系統，主管也說不清楚出錯後誰該負責。 企業這才發現，買進 AI 很容易，讓它真正融入工作，困難得多。 近年受到關注的",
       "date": "2026-11-21",
       "story": "6b011a96fd89780001bfc859",
-      "link": "https://vocus.cc/article/6b011a96fd89780001bfc859",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6b011a96fd89780001bfc859.webp"
+      "photo": "assets/insight-photos/6b011a96fd89780001bfc859.webp",
+      "readId": "6b011a96fd89780001bfc859",
+      "words": 1870,
+      "minutes": 7,
+      "initialViews": 32
     },
     {
       "title": "面試最後的三個問題：問清楚，才知道自己如何選擇",
@@ -431,10 +473,13 @@ window.OP_CATALOG = {
       "body": "「你還有什麼問題要問我們嗎？」 面試進入尾聲，面試官問出這句話。你鬆了一口氣，回答：「沒有了，謝謝。」 這樣回答沒有錯。如果過程中該問的都問過了，確實不需要為了表現積極，硬擠出一個問題。 但如果你還不知道這個職位為什麼出現、主管期待你完成什麼，以及到職後需要面對哪些挑戰，就匆匆結束面試，那麼你可能回",
       "date": "2026-11-13",
       "story": "6af6cdc8fd897800019d4226",
-      "link": "https://vocus.cc/article/6af6cdc8fd897800019d4226",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6af6cdc8fd897800019d4226.webp"
+      "photo": "assets/insight-photos/6af6cdc8fd897800019d4226.webp",
+      "readId": "6af6cdc8fd897800019d4226",
+      "words": 4099,
+      "minutes": 14,
+      "initialViews": 63
     },
     {
       "title": "『高槓桿』決策 vs.『低槓桿』決策 ~ 職涯選擇篇",
@@ -442,10 +487,13 @@ window.OP_CATALOG = {
       "body": "本文探討職涯決策中的「槓桿」概念，分析轉職與留任時如何評估眼前的待遇與未來的發展條件。透過實際情境，教導讀者如何釐清工作內容、累積可遷移的能力、利用弱關係拓展人脈，並透過小試驗與外部洞察來逐步調整職涯方向，避免盲目追求頭銜或陷入過勞。",
       "date": "2026-10-29",
       "story": "6ae2366ffd89780001c93cbc",
-      "link": "https://vocus.cc/article/6ae2366ffd89780001c93cbc",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6ae2366ffd89780001c93cbc.webp"
+      "photo": "assets/insight-photos/6ae2366ffd89780001c93cbc.webp",
+      "readId": "6ae2366ffd89780001c93cbc",
+      "words": 3448,
+      "minutes": 12,
+      "initialViews": 83
     },
     {
       "title": "AI時代 越來越稀缺 的資源與能力：審核力",
@@ -453,10 +501,13 @@ window.OP_CATALOG = {
       "body": "在AI時代，產出速度大幅提升，但主管的判斷時間並未增加。文章深入探討了AI工具普及後帶來的管理困境，並指出「審核力」——包含看懂答案條件、區分說得通與有根據、以及判斷錯誤後果——才是未來職場與企業管理者最核心的關鍵能力。同時，文章也探討了HR在職務設計與新人培養上面臨的新課題。",
       "date": "2026-10-23",
       "story": "6adb57c5fd897800016337be",
-      "link": "https://vocus.cc/article/6adb57c5fd897800016337be",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6adb57c5fd897800016337be.webp"
+      "photo": "assets/insight-photos/6adb57c5fd897800016337be.webp",
+      "readId": "6adb57c5fd897800016337be",
+      "words": 2642,
+      "minutes": 9,
+      "initialViews": 38
     },
     {
       "title": "『彼得定律』的破解之道 ~ 世安哥迷你書系列",
@@ -464,21 +515,27 @@ window.OP_CATALOG = {
       "body": "本文為《彼得定律 破解之道》一書自序，深入探討職場中常見的彼得定律，分析企業在員工升遷機制上的盲點與代價。作者世安哥從HR與用人主管的角度出發，拆解升遷制度的問題，並提供預防升遷錯誤、處理角色轉換及建立良好組織機制的實用建議，幫助企業與職場工作者避開「升到做不來的位置」的困境。",
       "date": "2026-10-13",
       "story": "6ace4e14fd89780001188b63",
-      "link": "https://vocus.cc/article/6ace4e14fd89780001188b63",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6ace4e14fd89780001188b63.webp"
+      "photo": "assets/insight-photos/6ace4e14fd89780001188b63.webp",
+      "readId": "6ace4e14fd89780001188b63",
+      "words": 1079,
+      "minutes": 4,
+      "initialViews": 39
     },
     {
       "title": "職場政治學 推薦序 : 《減少組織內耗，促成共好》雲品飯店集團總經理 盛治仁",
       "date": "2026-10-07",
-      "link": "https://vocus.cc/article/6ac61c5cfd897800018db6cb",
       "tag": "職場政治學",
       "body": "一群人各自都做了對部門最有利的事，為什麼公司反而寸步難行？\n盛治仁在這篇推薦序裡，從管理者如何處理眾人的事談起。當資源有限、各方利益不同，主管要怎麼讓決策取得支持，也讓不同意的人知道自己承擔的代價有沒有算進去？",
       "series": "職場政治專題",
       "byline": "盛治仁",
       "photo": "assets/insight-photos/6ac61c5cfd897800018db6cb.webp",
-      "story": "6ac61c5cfd897800018db6cb"
+      "story": "6ac61c5cfd897800018db6cb",
+      "readId": "6ac61c5cfd897800018db6cb",
+      "words": 1256,
+      "minutes": 5,
+      "initialViews": 44
     },
     {
       "title": "空了近一個月沒發佈『新文』的原因(*_*)",
@@ -486,10 +543,13 @@ window.OP_CATALOG = {
       "body": "今年九月成為我近七年來最忙碌的九月，從意外的漏水搬家，到新書上架、AI論壇籌辦、專案結案，再到企業內訓與講座，一天接著一天。儘管疲憊，但完成每件事後的踏實感，成為忙碌中值得留下的印記。文章分享如何在高壓環境下，平衡工作與生活，並在事後找回步調。",
       "date": "2026-10-07",
       "story": "6ac61c9ffd897800018dc592",
-      "link": "https://vocus.cc/article/6ac61c9ffd897800018dc592",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6ac61c9ffd897800018dc592.webp"
+      "photo": "assets/insight-photos/6ac61c9ffd897800018dc592.webp",
+      "readId": "6ac61c9ffd897800018dc592",
+      "words": 1494,
+      "minutes": 5,
+      "initialViews": 26
     },
     {
       "title": "解析『婚戀市場』的逆選擇現象",
@@ -497,10 +557,13 @@ window.OP_CATALOG = {
       "body": "本文探討經濟學中的「逆選擇」概念，並將其應用於婚戀市場。由於資訊不對稱，真正高品質的對象可能退出市場，而高風險者卻更活躍。文章分析了婚戀中的資訊不對稱性，強調「高成本訊號」的重要性，並區分了逆選擇與道德風險。透過案例說明，建議讀者關注「責任歸因」等指標，以更成熟地做出婚戀決策，辨識並承受可承受的風險",
       "date": "2026-08-11",
       "story": "6a7b39bffd8978000104e99b",
-      "link": "https://vocus.cc/article/6a7b39bffd8978000104e99b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a7b39bffd8978000104e99b.webp"
+      "photo": "assets/insight-photos/6a7b39bffd8978000104e99b.webp",
+      "readId": "6a7b39bffd8978000104e99b",
+      "words": 5481,
+      "minutes": 19,
+      "initialViews": 136
     },
     {
       "title": "你的 LinkedIn 人脈到底有多大？從 18,000 位好友推算二度人脈的真實搜尋範圍",
@@ -508,21 +571,27 @@ window.OP_CATALOG = {
       "body": "本文探討 LinkedIn 人脈的真正價值，不僅在於好友數量，更在於網絡結構、共同人脈所帶來的信任轉移，以及精準搜尋、個人定位和提供價值如何將潛在人脈轉化為實際合作。作者以自身 18,000 位一度人脈為例，估算二度人脈的理論與實際範圍，強調人脈的品質與使用方式比單純的規模更為重要。",
       "date": "2026-08-06",
       "story": "6a7469c7fd89780001b8ef8d",
-      "link": "https://vocus.cc/article/6a7469c7fd89780001b8ef8d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a7469c7fd89780001b8ef8d.webp"
+      "photo": "assets/insight-photos/6a7469c7fd89780001b8ef8d.webp",
+      "readId": "6a7469c7fd89780001b8ef8d",
+      "words": 1904,
+      "minutes": 7,
+      "initialViews": 69
     },
     {
       "title": "『職場霸凌』的職場政治學：主管真正控制的，從來不只是績效",
       "date": "2026-08-01",
-      "link": "https://vocus.cc/article/6a6d4808fd897800015f8123",
       "tag": "職場政治學",
       "body": "工作目標留在考績表上，完成目標需要的資訊、預算和會議席位，卻一個個消失了。\n沿著資源分配的變化讀這篇文章，比只看主管說話口氣更容易掌握問題。下次檢視績效爭議時，試著把每次調整權限的日期，與員工開始落後的時間排在一起。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6a6d4808fd897800015f8123.webp",
-      "story": "6a6d4808fd897800015f8123"
+      "story": "6a6d4808fd897800015f8123",
+      "readId": "6a6d4808fd897800015f8123",
+      "words": 4545,
+      "minutes": 16,
+      "initialViews": 249
     },
     {
       "title": "林之晨為何要為自己抱屈？談關於『成功』的敘事詮釋權",
@@ -530,10 +599,13 @@ window.OP_CATALOG = {
       "body": "本文探討臺灣大哥大總經理林之晨的創業爭議，他透過長文為自己辯護，強調個人努力與社群影響力在創辦AppWorks中的關鍵作用。分析了「金湯匙」作為一種資本系統，如何影響機會、信任與風險承受能力，並結合社會學家布迪厄的資本理論，探討家庭背景如何透過經濟、文化、社會及象徵資本，在個人成功中扮演無形的助益。",
       "date": "2026-07-31",
       "story": "6a6c7bf7fd89780001125b33",
-      "link": "https://vocus.cc/article/6a6c7bf7fd89780001125b33",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a6c7bf7fd89780001125b33.webp"
+      "photo": "assets/insight-photos/6a6c7bf7fd89780001125b33.webp",
+      "readId": "6a6c7bf7fd89780001125b33",
+      "words": 3813,
+      "minutes": 13,
+      "initialViews": 76
     },
     {
       "title": "企業為何需要有「冗餘儲備」人員：提升韌性的關鍵策略",
@@ -541,21 +613,27 @@ window.OP_CATALOG = {
       "body": "當公司運營高度依賴關鍵人才，一旦發生人員異動，便可能陷入癱瘓。本文探討如何透過建立「冗餘儲備人員」，也就是培養關鍵職位、能力與流程的替補人員，提升組織韌性與營運連續性，避免因單一員工離職而導致的龐大損失。",
       "date": "2026-07-21",
       "story": "6a5f1df8fd897800014de45b",
-      "link": "https://vocus.cc/article/6a5f1df8fd897800014de45b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a5f1df8fd897800014de45b.webp"
+      "photo": "assets/insight-photos/6a5f1df8fd897800014de45b.webp",
+      "readId": "6a5f1df8fd897800014de45b",
+      "words": 4008,
+      "minutes": 14,
+      "initialViews": 90
     },
     {
       "title": "職場霸凌的「羅生門」：當法律邊界遇上視角主義，誰有權力詮釋真相？",
       "date": "2026-07-19",
-      "link": "https://vocus.cc/article/6a5c878dfd89780001247e70",
       "tag": "職場政治學",
       "body": "同一場會議，有人說主管在把關，有人說那是一場公開羞辱。誰能替這段經歷定調？\n文中並列當事人、旁觀者和管理者的視角。讀的時候，可以把現場動作、各方感受和事後推論分成三欄，再看哪些說法有紀錄可循，哪些人還沒機會說話。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6a5c878dfd89780001247e70.webp",
-      "story": "6a5c878dfd89780001247e70"
+      "story": "6a5c878dfd89780001247e70",
+      "readId": "6a5c878dfd89780001247e70",
+      "words": 4581,
+      "minutes": 16,
+      "initialViews": 211
     },
     {
       "title": "何謂「穩定工作」的新定義？《職涯賦能系列》",
@@ -563,21 +641,27 @@ window.OP_CATALOG = {
       "body": "本文探討傳統「穩定工作」的迷思，指出在企業不再是終身依託的時代，個人職涯的真正穩定來自於一套可轉移的資產，包含技能可轉移性、收入來源韌性、市場可見度、重新學習的速度以及關係網絡的品質。文章呼籲企業與個人共同承擔職涯風險，並提出新的職涯穩定評估指標，強調個人應掌握建立「選擇權」而非僅依賴組織承諾。",
       "date": "2026-07-18",
       "story": "6a4fabc5fd89780001ff07b1",
-      "link": "https://vocus.cc/article/6a4fabc5fd89780001ff07b1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a4fabc5fd89780001ff07b1.webp"
+      "photo": "assets/insight-photos/6a4fabc5fd89780001ff07b1.webp",
+      "readId": "6a4fabc5fd89780001ff07b1",
+      "words": 4171,
+      "minutes": 14,
+      "initialViews": 198
     },
     {
       "title": "劣質公司的「死海效應」：B級員工如何出頭天，又不把自己泡成廢人？《職場政治學系列》",
       "date": "2026-07-11",
-      "link": "https://vocus.cc/article/6a4fabd2fd89780001ff0c3a",
       "tag": "職場政治學",
       "body": "當能提出異議的人陸續離開，留下來的人升得更快，這樣的升遷值得高興嗎？\n人才流動會悄悄改變一家公司對「優秀」的定義。文章從死海效應談到留下者的選擇。拿掉職稱再看一次，這一年長出來的本事，換一家公司還用得上嗎？",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6a4fabd2fd89780001ff0c3a.webp",
-      "story": "6a4fabd2fd89780001ff0c3a"
+      "story": "6a4fabd2fd89780001ff0c3a",
+      "readId": "6a4fabd2fd89780001ff0c3a",
+      "words": 5977,
+      "minutes": 20,
+      "initialViews": 346
     },
     {
       "title": "AI 時代 重新理解 何謂「職涯階梯」？",
@@ -585,10 +669,13 @@ window.OP_CATALOG = {
       "body": "AI 的發展正結構性地改寫職場訓練機制，傳統職涯階梯面臨挑戰。文章探討 AI 如何影響初階與資深員工、管理職與專家職，並提出 AI 時代的職涯能力應更側重判斷力、協作與系統設計，而非僅工具使用。未來職涯發展需從「職稱階梯」轉向「複雜度階梯」與「職涯格子」，強調個人的價值重塑與跨域移動能力。",
       "date": "2026-07-10",
       "story": "6a5090e5fd8978000140643d",
-      "link": "https://vocus.cc/article/6a5090e5fd8978000140643d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a5090e5fd8978000140643d.webp"
+      "photo": "assets/insight-photos/6a5090e5fd8978000140643d.webp",
+      "readId": "6a5090e5fd8978000140643d",
+      "words": 4420,
+      "minutes": 15,
+      "initialViews": 105
     },
     {
       "title": "《35之後 更好的工作在哪裡？》新書 推薦序",
@@ -596,10 +683,13 @@ window.OP_CATALOG = {
       "body": "本文探討了三十五歲後職涯發展的挑戰與機會，強調「隨時可以離開，但選擇留下」的重要性，以及如何透過重新盤點自身能力、包裝經驗，將自己視為「個人股份有限公司」來提升職場競爭力。書中指出，真正的安全感來自於離職後仍具備被需要的價值與選擇權，而非僅依賴公司。",
       "date": "2026-07-07",
       "story": "6a367167fd89780001c14d1f",
-      "link": "https://vocus.cc/article/6a367167fd89780001c14d1f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a367167fd89780001c14d1f.webp"
+      "photo": "assets/insight-photos/6a367167fd89780001c14d1f.webp",
+      "readId": "6a367167fd89780001c14d1f",
+      "words": 1917,
+      "minutes": 7,
+      "initialViews": 75
     },
     {
       "title": "人生紅綠燈：12碼決勝負的壓力管理《閒談足球 系列》",
@@ -607,10 +697,13 @@ window.OP_CATALOG = {
       "body": "今天 德國隊與荷蘭隊兩個被看好贏球的名門列強，最終都在最後踢輸了12碼，所以我們來談談 : 12碼決勝負的壓力管理。談這個離球門很近、離崩潰也很近的距離。十二碼有一種近乎荒唐的公平。球在那裡，球門在那裡，守門員在那裡。規則乾乾淨淨，距離明明白白。可是人一站上去，事情立刻不清爽，也不明白了。",
       "date": "2026-06-30",
       "story": "6a43d041fd897800018b2915",
-      "link": "https://vocus.cc/article/6a43d041fd897800018b2915",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a43d041fd897800018b2915.webp"
+      "photo": "assets/insight-photos/6a43d041fd897800018b2915.webp",
+      "readId": "6a43d041fd897800018b2915",
+      "words": 2122,
+      "minutes": 8,
+      "initialViews": 49
     },
     {
       "title": "越位人生，人生越位《閒談足球 系列》",
@@ -618,10 +711,13 @@ window.OP_CATALOG = {
       "body": "足球的越位規則，看似嚴苛，卻是引導球員在正確時機、正確位置發力的關鍵。這種「及時性」的智慧，同樣適用於職場、創業與人生，作者藉由分析越位概念，闡述「提前」與「領先」的差異，以及「有效跑位」的 three conditions，幫助讀者在紛亂的時代裡，找到正確的節奏，避免成為「人生越位者」。",
       "date": "2026-06-29",
       "story": "6a421c9ffd89780001fb61f4",
-      "link": "https://vocus.cc/article/6a421c9ffd89780001fb61f4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a421c9ffd89780001fb61f4.webp"
+      "photo": "assets/insight-photos/6a421c9ffd89780001fb61f4.webp",
+      "readId": "6a421c9ffd89780001fb61f4",
+      "words": 3107,
+      "minutes": 11,
+      "initialViews": 70
     },
     {
       "title": "足球進球，難在那裡 ?《閒談足球系列》",
@@ -629,10 +725,13 @@ window.OP_CATALOG = {
       "body": "這篇文章深入探討了足球進球為何如此困難，分析了從機會創造、防守優勢、射門本身技巧、數據誤解到現代足球戰術演變等四大關鍵難點。作者指出，看似簡單的「射門」背後，是長時間的空間博弈、心理壓力與團隊戰術的結晶，並非單純的「最後一腳」問題。文章引用數據與名言，強調理解足球進球難度的本質，而非僅僅苛責球員。",
       "date": "2026-06-27",
       "story": "6a3ea67dfd89780001d66a96",
-      "link": "https://vocus.cc/article/6a3ea67dfd89780001d66a96",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a3ea67dfd89780001d66a96.webp"
+      "photo": "assets/insight-photos/6a3ea67dfd89780001d66a96.webp",
+      "readId": "6a3ea67dfd89780001d66a96",
+      "words": 3461,
+      "minutes": 12,
+      "initialViews": 98
     },
     {
       "title": "台灣餐飲業現況的魔幻寫實：在『成本與價格』之間的心理糾結",
@@ -640,10 +739,13 @@ window.OP_CATALOG = {
       "body": "臺灣餐飲業在後疫情時代面臨轉型挑戰，老店尤其陷入「成本上升、價格凍結」的兩難。本文深入剖析顧客的「懷舊價格」與經營者的「現實成本」之間的五大矛盾，探討從「情懷式消費」到「體諒價格」的必要性，並提出價值觀重塑是餐飲轉型關鍵。",
       "date": "2026-06-17",
       "story": "683fc411fd8978000134c274",
-      "link": "https://vocus.cc/article/683fc411fd8978000134c274",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/683fc411fd8978000134c274.webp"
+      "photo": "assets/insight-photos/683fc411fd8978000134c274.webp",
+      "readId": "683fc411fd8978000134c274",
+      "words": 2788,
+      "minutes": 10,
+      "initialViews": 34
     },
     {
       "title": "『自我連續性』在職涯發展中的重要性",
@@ -651,21 +753,27 @@ window.OP_CATALOG = {
       "body": "“We are all storytellers, and we are the stories we tell.”「我們都是說故事的人，而我們也活成了自己所說的故事。」~ 心理學家丹．麥克亞當斯（Dan P. McAdams） 履歷可以重寫，職稱可以更換，名片可以重印。但真正關鍵的是：當你換了一",
       "date": "2026-06-16",
       "story": "6a1524bbfd89780001d17f4f",
-      "link": "https://vocus.cc/article/6a1524bbfd89780001d17f4f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a1524bbfd89780001d17f4f.webp"
+      "photo": "assets/insight-photos/6a1524bbfd89780001d17f4f.webp",
+      "readId": "6a1524bbfd89780001d17f4f",
+      "words": 2828,
+      "minutes": 10,
+      "initialViews": 1515
     },
     {
       "title": "破解不同場域的「評分系統」，告別努力卻被邊緣化的困境 : 職場生存學",
       "date": "2026-06-16",
-      "link": "https://vocus.cc/article/6a292b0bfd89780001092e79",
       "tag": "職場政治學",
       "body": "換了團隊，同樣的做法、同樣的投入，為什麼原本的優點忽然不值錢了？\n從會議裡誰總能拿到資源、主管表揚哪種成果，回頭辨認組織平常採用的評分方式。先弄清楚差距，再決定哪些能力值得補強、哪些期待需要提出來談。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6a292b0bfd89780001092e79.webp",
-      "story": "6a292b0bfd89780001092e79"
+      "story": "6a292b0bfd89780001092e79",
+      "readId": "6a292b0bfd89780001092e79",
+      "words": 2743,
+      "minutes": 10,
+      "initialViews": 558
     },
     {
       "title": "情緒只是『工作幼稚者』的遮羞布：職場大人與巨嬰的分水嶺",
@@ -673,10 +781,13 @@ window.OP_CATALOG = {
       "body": "本文探討職場中將情緒視為「不用負責」的通行證的現象，區分「職場成年人」與「職場巨嬰」的差異，並分析「心理安全感」、「同理心」等概念被濫用的問題。文章強調，真正的成熟不在於消滅情緒，而是能將情緒轉化為行動，釐清情緒正當性與行為正當性，建立健康的成人職場規則，讓情緒可以被傾聽，但不能成為逃避責任的藉口。",
       "date": "2026-06-12",
       "story": "6a2bdb01fd897800018d6eb0",
-      "link": "https://vocus.cc/article/6a2bdb01fd897800018d6eb0",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a2bdb01fd897800018d6eb0.webp"
+      "photo": "assets/insight-photos/6a2bdb01fd897800018d6eb0.webp",
+      "readId": "6a2bdb01fd897800018d6eb0",
+      "words": 5628,
+      "minutes": 19,
+      "initialViews": 2104
     },
     {
       "title": "新書推薦序｜看見一個人，是這個時代最昂貴的事(24小時免費下載)",
@@ -684,10 +795,13 @@ window.OP_CATALOG = {
       "body": "本書由蓋洛普認證優勢教練 Alison 所著，從 2026 年台灣 DEI 評分跌至 57.8 分、歸屬感僅 3.29 分、倦怠率全球第二的警訊切入，主張組織不該止於政策口號，而應運用蓋洛普優勢（CliftonStrengths）建立一套讓員工「被看見」的共同語言。",
       "date": "2026-06-10",
       "story": "6a29373efd897800010cc42d",
-      "link": "https://vocus.cc/article/6a29373efd897800010cc42d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a29373efd897800010cc42d.webp"
+      "photo": "assets/insight-photos/6a29373efd897800010cc42d.webp",
+      "readId": "6a29373efd897800010cc42d",
+      "words": 2567,
+      "minutes": 9,
+      "initialViews": 150
     },
     {
       "title": "如何建立信任與親和力：HR與助人工作者的溝通心法",
@@ -695,10 +809,13 @@ window.OP_CATALOG = {
       "body": "本文探討HR與助人工作者如何在初次互動中建立信任。作者強調，信任建立於讓對方感到安全、被理解，而非過度展現親切或專業。透過「先復述，再判斷」、不急於成為「解決者」、劃清界線、展現穩定而非裝熟，以及在幽默與安慰中帶入釐清與整理，最終目標是為對方營造一個能夠安全說出真話的空間，加深信任感。",
       "date": "2026-06-07",
       "story": "6a253808fd897800014e740d",
-      "link": "https://vocus.cc/article/6a253808fd897800014e740d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a253808fd897800014e740d.webp"
+      "photo": "assets/insight-photos/6a253808fd897800014e740d.webp",
+      "readId": "6a253808fd897800014e740d",
+      "words": 3508,
+      "minutes": 12,
+      "initialViews": 492
     },
     {
       "title": "再議 台積電的『分紅爭議』",
@@ -706,10 +823,13 @@ window.OP_CATALOG = {
       "body": "本文分析臺積電股東會後，魏哲家執行長以「炸雞梗」化解外部壓力，卻難以掩蓋內部員工分紅、高階主管股票等分配難題。隨著臺積電規模日益龐大，其決策已超越單純企業管理範疇，進入「準公共化」階段，面臨股東、員工、社會、政府、客戶等多方利害關係人的價值主張衝突。",
       "date": "2026-06-05",
       "story": "6a22b5f6fd897800019be564",
-      "link": "https://vocus.cc/article/6a22b5f6fd897800019be564",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a22b5f6fd897800019be564.webp"
+      "photo": "assets/insight-photos/6a22b5f6fd897800019be564.webp",
+      "readId": "6a22b5f6fd897800019be564",
+      "words": 6916,
+      "minutes": 24,
+      "initialViews": 333
     },
     {
       "title": "德國為何要「去工業化」: 工業強國的人力秩序重組",
@@ -717,10 +837,13 @@ window.OP_CATALOG = {
       "body": "德國「去工業化」並非放棄製造，而是工業的重新定位。能源成本、汽車產業轉型、人口老化及全球化紅利反轉，共同推動德國人力秩序的重組。HR媒體應關注「工作承諾」的變遷、技能轉型，並預見未來少人、高資本、高技術的工業新貌。",
       "date": "2026-06-04",
       "story": "6a21563ffd89780001b83455",
-      "link": "https://vocus.cc/article/6a21563ffd89780001b83455",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a21563ffd89780001b83455.webp"
+      "photo": "assets/insight-photos/6a21563ffd89780001b83455.webp",
+      "readId": "6a21563ffd89780001b83455",
+      "words": 2636,
+      "minutes": 9,
+      "initialViews": 76
     },
     {
       "title": "您有聽過「日額罰金制」（Day-fine system）嗎？解析其利與弊",
@@ -728,10 +851,13 @@ window.OP_CATALOG = {
       "body": "文章探討現行固定罰鍰制度對窮富階層的差異性影響，引出「日額罰金制」作為一種潛在解決方案。藉由分析日額罰金制的運作機制、優缺點，並對照臺灣現行法規，文章提出導入該制度的三階段務實做法，旨在追求更接近實質平等的處罰效果，同時避免潛在風險。",
       "date": "2026-06-02",
       "story": "6a1e9b63fd89780001996b33",
-      "link": "https://vocus.cc/article/6a1e9b63fd89780001996b33",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a1e9b63fd89780001996b33.webp"
+      "photo": "assets/insight-photos/6a1e9b63fd89780001996b33.webp",
+      "readId": "6a1e9b63fd89780001996b33",
+      "words": 4515,
+      "minutes": 16,
+      "initialViews": 128
     },
     {
       "title": "台積電『分紅天花板』爭議：從員工反彈看高獲利企業的薪酬溝通失靈",
@@ -739,10 +865,13 @@ window.OP_CATALOG = {
       "body": "本文深入分析臺積電員工分紅爭議，探討高獲利時期員工因「分紅可能縮水」而產生的不安感，並從公司回應、高層處理、外部比較（如韓國大廠）、人才市場訊號、溝通框架錯位、薪酬公平性、公關與人資角色、資訊揭露時機、員工感受及危機處理原則等角度，提出系列SEO優化建議。",
       "date": "2026-05-30",
       "story": "6a1a7b2afd89780001fb585b",
-      "link": "https://vocus.cc/article/6a1a7b2afd89780001fb585b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a1a7b2afd89780001fb585b.webp"
+      "photo": "assets/insight-photos/6a1a7b2afd89780001fb585b.webp",
+      "readId": "6a1a7b2afd89780001fb585b",
+      "words": 5050,
+      "minutes": 17,
+      "initialViews": 4543
     },
     {
       "title": "何謂「知識轉譯力」的五個層級？",
@@ -750,10 +879,13 @@ window.OP_CATALOG = {
       "body": "你是否常犯「我講得很完整，但別人聽不懂」的錯誤？本文將「知識轉譯力」定義為將專業知識轉換成他人能理解、判斷、使用的能力。文章深入剖析知識轉譯的五個層級，從資訊搬運者、概念解釋者、情境連接者、注意力設計者，到最高層級的認知重構者，並闡述其在 AI 時代的重要性。",
       "date": "2026-05-25",
       "story": "6a0a0327fd89780001c51a64",
-      "link": "https://vocus.cc/article/6a0a0327fd89780001c51a64",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a0a0327fd89780001c51a64.webp"
+      "photo": "assets/insight-photos/6a0a0327fd89780001c51a64.webp",
+      "readId": "6a0a0327fd89780001c51a64",
+      "words": 4567,
+      "minutes": 16,
+      "initialViews": 190
     },
     {
       "title": "為什麼你的部屬每天都很忙，產出『質與量』卻在降？",
@@ -761,10 +893,13 @@ window.OP_CATALOG = {
       "body": "文章探討職場中常見的「資深員工卡關」現象，點出問題並非員工能力或努力不足，而是缺乏對優先順序判斷的訓練。藉由 Pareto 法則、限制理論和看板法，揭示優先順序的本質是「取捨管理」，並分析組織文化中獎勵「做越多」而非「做對事」的弊病，最後強調主管需以身作則，示範「劃掉的勇氣」，才能真正提升組織產出。",
       "date": "2026-05-17",
       "story": "6a093dc6fd897800017bd839",
-      "link": "https://vocus.cc/article/6a093dc6fd897800017bd839",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a093dc6fd897800017bd839.webp"
+      "photo": "assets/insight-photos/6a093dc6fd897800017bd839.webp",
+      "readId": "6a093dc6fd897800017bd839",
+      "words": 5301,
+      "minutes": 18,
+      "initialViews": 1271
     },
     {
       "title": "AI時代參與『實體聚會』的核心效益：社交冒險",
@@ -772,10 +907,13 @@ window.OP_CATALOG = {
       "body": "文章探討在AI時代，實體聚會的真正價值不再是內容本身（門票），而是提供「社交冒險」的機會，藉由與陌生人進行低壓力的互動，建立「中度弱連結」，進而豐富個人社會網絡與心理滿足感。作者提出活動主辦方與參與者應採取的設計原則與行動建議，強調側邊空間與二次接觸的重要性。",
       "date": "2026-05-16",
       "story": "6a0816f9fd8978000128f93b",
-      "link": "https://vocus.cc/article/6a0816f9fd8978000128f93b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a0816f9fd8978000128f93b.webp"
+      "photo": "assets/insight-photos/6a0816f9fd8978000128f93b.webp",
+      "readId": "6a0816f9fd8978000128f93b",
+      "words": 5285,
+      "minutes": 18,
+      "initialViews": 73
     },
     {
       "title": "什麼是『性向』? 什麼是『性向測驗』?",
@@ -783,21 +921,27 @@ window.OP_CATALOG = {
       "body": "釐清「性向」與能力、興趣、人格的差異，理解性向測驗的價值與侷限，幫助你在職涯發展、人才招募與培育上，做出更精準的判斷，避免錯配成本。",
       "date": "2026-05-16",
       "story": "6a07de75fd89780001185473",
-      "link": "https://vocus.cc/article/6a07de75fd89780001185473",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6a07de75fd89780001185473.webp"
+      "photo": "assets/insight-photos/6a07de75fd89780001185473.webp",
+      "readId": "6a07de75fd89780001185473",
+      "words": 2962,
+      "minutes": 10,
+      "initialViews": 192
     },
     {
       "title": "在企業中『幕僚/軍師/顧問』三者的組織定位，服務模式與產出的同與異",
       "date": "2026-05-10",
-      "link": "https://vocus.cc/article/6a004c21fd8978000153b3e7",
       "tag": "職場政治學",
       "body": "同樣坐在決策者身邊，幕僚、軍師與顧問各自能影響什麼，又得為哪些結果負責？\n文章把三個經常混用的角色放在同一張決策桌上。讀者可以從一件重要提案回推，誰提供選項、誰能挑戰前提、誰必須把決定落實。離權力中心近，和有權做決定，仍有一段距離。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6a004c21fd8978000153b3e7.webp",
-      "story": "6a004c21fd8978000153b3e7"
+      "story": "6a004c21fd8978000153b3e7",
+      "readId": "6a004c21fd8978000153b3e7",
+      "words": 7025,
+      "minutes": 24,
+      "initialViews": 278
     },
     {
       "title": "新書下載 : 新創企業 人資部 建構指南",
@@ -805,10 +949,13 @@ window.OP_CATALOG = {
       "body": "朋友們好，很開心我把過去多年累積的新創HR實務思考，寫成一本書了~^^~ 這本書叫《新創企業 人資部 建構指南 — 給 新創CEO 的 Startup HR Playbook》,28 章、約 4 萬 7 千字。另外提供 100 張視覺整理圖卡。這本書主要是寫給站在 30 人門檻、對人資管理開始感到",
       "date": "2026-05-06",
       "story": "69fb14bdfd897800017bc299",
-      "link": "https://vocus.cc/article/69fb14bdfd897800017bc299",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69fb14bdfd897800017bc299.webp"
+      "photo": "assets/insight-photos/69fb14bdfd897800017bc299.webp",
+      "readId": "69fb14bdfd897800017bc299",
+      "words": 863,
+      "minutes": 3,
+      "initialViews": 118
     },
     {
       "title": "元帥/大將/軍師三者之辨 — 從企業管理的視角,看見組織裡的『局、戰、謀』",
@@ -816,10 +963,13 @@ window.OP_CATALOG = {
       "body": "垓下的秋天，項羽雖勇冠三軍，卻輸給了劉邦早已佈好的「局」。本文借古鑑今，剖析元帥（看局）、大將（看戰）、軍師（看謀）三種不同視角，並探討企業中常見的職位錯位現象，強調升遷應著重於「換腦」而非僅加薪，才能避免組織因人才困在原地而停滯。",
       "date": "2026-05-03",
       "story": "69b639fcfd89780001bf8466",
-      "link": "https://vocus.cc/article/69b639fcfd89780001bf8466",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69b639fcfd89780001bf8466.webp"
+      "photo": "assets/insight-photos/69b639fcfd89780001bf8466.webp",
+      "readId": "69b639fcfd89780001bf8466",
+      "words": 2837,
+      "minutes": 10,
+      "initialViews": 155
     },
     {
       "title": "當「懲處」遇上時代的牆： HR處理員工爭議的『談判化』趨勢",
@@ -827,10 +977,13 @@ window.OP_CATALOG = {
       "body": "本文探討在勞動意識抬頭及法規變革下，HR（人力資源）在處理員工懲處時，已從過去的單向權威執行，轉變為需要運用「談判思維」以應對更複雜的外部審查環境。文章分析了這一轉變的背景、具體案例、適用於不同類型懲處的策略，並強調HR作為「制度正當性的守門人」的角色。",
       "date": "2026-05-02",
       "story": "68229baafd8978000102e2c9",
-      "link": "https://vocus.cc/article/68229baafd8978000102e2c9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68229baafd8978000102e2c9.webp"
+      "photo": "assets/insight-photos/68229baafd8978000102e2c9.webp",
+      "readId": "68229baafd8978000102e2c9",
+      "words": 6422,
+      "minutes": 22,
+      "initialViews": 722
     },
     {
       "title": "找回自己的「職涯定價權」: 你握著多少時間 , 市場就給你多少定價",
@@ -838,10 +991,13 @@ window.OP_CATALOG = {
       "body": "獵頭打電話來,第一句通常是這個:「您現在整包年薪是多少?」你報個數字,對方在電話那頭快速打字。掛上電話之前,你其實已經知道自己接下來這一步能拿到多少—現在這個數字,加 15% 到 20%,那就是你未來三年的上限。",
       "date": "2026-04-23",
       "story": "69d8b4d3fd8978000196f3e2",
-      "link": "https://vocus.cc/article/69d8b4d3fd8978000196f3e2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69d8b4d3fd8978000196f3e2.webp"
+      "photo": "assets/insight-photos/69d8b4d3fd8978000196f3e2.webp",
+      "readId": "69d8b4d3fd8978000196f3e2",
+      "words": 3990,
+      "minutes": 14,
+      "initialViews": 199
     },
     {
       "title": "別活成他人『目光裡的囚徒』：男人真正的尊嚴，來自失去一切後仍能重建自己",
@@ -849,21 +1005,27 @@ window.OP_CATALOG = {
       "body": "文章探討「最廉價的男人」特質，即過度依賴外在標準（權勢、美貌、他人評價）來定義自身價值。作者強調，真正的價值應源於內在，一個人應成為自己價值的立法者，擁有從逆境中重建的能力。文章呼籲讀者停止經營形象，轉而鍛鍊內在自我，從而獲得真正的自由與尊嚴。",
       "date": "2026-04-23",
       "story": "69d8b4d4fd8978000196f3f3",
-      "link": "https://vocus.cc/article/69d8b4d4fd8978000196f3f3",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69d8b4d4fd8978000196f3f3.webp"
+      "photo": "assets/insight-photos/69d8b4d4fd8978000196f3f3.webp",
+      "readId": "69d8b4d4fd8978000196f3f3",
+      "words": 3274,
+      "minutes": 11,
+      "initialViews": 91
     },
     {
       "title": "靠窗那個位子：一個被『邊緣化』的人，如何把自己重新放回棋盤 ＃職場小說極短篇",
       "date": "2026-04-17",
-      "link": "https://vocus.cc/article/69e2167afd89780001749193",
       "tag": "職場政治學",
       "body": "林科長從會議桌上的位置變動，察覺自己正一步步離開決策中心。\n讀這篇小說，留意那些沒有寫進人事公告的細節。消息何時傳來、誰先收到邀請、同事從什麼時候開始略過他？這些細節也讓他看見自己還能在哪裡發揮作用。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/69e2167afd89780001749193.webp",
-      "story": "69e2167afd89780001749193"
+      "story": "69e2167afd89780001749193",
+      "readId": "69e2167afd89780001749193",
+      "words": 3463,
+      "minutes": 12,
+      "initialViews": 453
     },
     {
       "title": "從CHRO到CEO，幾乎不可能 — 除非願意去做三件事",
@@ -871,21 +1033,27 @@ window.OP_CATALOG = {
       "body": "本文探討人資長（CHRO）與企業權力頂峰（CEO）之間的差距，並指出多數 CHRO 雖擅長「帶組織」，卻常忽略「做決策」與「扛風險」。作者提出三大關鍵能力，幫助人資領袖補齊短板，真正成為企業的掌舵者，而非僅是內部備受尊敬的顧問。",
       "date": "2026-04-17",
       "story": "69e19696fd89780001fe0aa8",
-      "link": "https://vocus.cc/article/69e19696fd89780001fe0aa8",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69e19696fd89780001fe0aa8.webp"
+      "photo": "assets/insight-photos/69e19696fd89780001fe0aa8.webp",
+      "readId": "69e19696fd89780001fe0aa8",
+      "words": 1011,
+      "minutes": 4,
+      "initialViews": 71
     },
     {
       "title": "組織的隱形織網者：從「結構洞」視角重構 HR 的戰略定位",
       "date": "2026-04-14",
-      "link": "https://vocus.cc/article/6888a51ffd897800018cd115",
       "tag": "職場政治學",
       "body": "兩個部門明明只隔一條走道，遇到問題卻得靠第三個人來回翻譯。這個位置有多大影響力？\n從「結構洞」的角度看人資工作，組織圖上的匯報線只說明一部分。真正值得追的是，哪些人掌握彼此需要的資訊，誰能幫他們接上線，又能讓合作不必永遠靠自己居中傳話。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6888a51ffd897800018cd115.webp",
-      "story": "6888a51ffd897800018cd115"
+      "story": "6888a51ffd897800018cd115",
+      "readId": "6888a51ffd897800018cd115",
+      "words": 3237,
+      "minutes": 11,
+      "initialViews": 141
     },
     {
       "title": "AI時代，新鮮人的破局密技 : 當第一道職涯階梯正在消失 — BM 的反向示範，給了新鮮人最好的參考答案",
@@ -893,10 +1061,13 @@ window.OP_CATALOG = {
       "body": "AI的崛起正在重塑職場結構，初階職位快速減少，許多職場新鮮人面臨 消失的新手村。本文探討AI對初階職位的衝擊，IBM反向操作擴大招募新人的策略，以及年輕求職者如何透過主動學習、建立系統性思維、承接灰色地帶任務、打造AI專案作品集，並保留深度閱讀能力，在AI時代找到自己立足之地，成為主動游泳的破局者。",
       "date": "2026-04-10",
       "story": "69d68bcdfd89780001263e88",
-      "link": "https://vocus.cc/article/69d68bcdfd89780001263e88",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69d68bcdfd89780001263e88.webp"
+      "photo": "assets/insight-photos/69d68bcdfd89780001263e88.webp",
+      "readId": "69d68bcdfd89780001263e88",
+      "words": 4597,
+      "minutes": 16,
+      "initialViews": 581
     },
     {
       "title": "從月薪十萬到二十萬：HR 的「行動邏輯」蛻變之路",
@@ -904,10 +1075,13 @@ window.OP_CATALOG = {
       "body": "如果說月薪十萬，是你在企業裡「站穩腳跟」的階段——那月薪二十萬，就是你被推進「核心決策圈」的時刻。 但這個時刻很殘酷。 因為你的每一次開口、每一個決策，不再只影響人事制度，而是牽動市場節奏、資本信心，甚至整個公司走向。在這個位置上，你不能再做一個「善意回應者」—你必須成為一個「主動設計者」。",
       "date": "2026-04-09",
       "story": "69d68bcdfd89780001263e8d",
-      "link": "https://vocus.cc/article/69d68bcdfd89780001263e8d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69d68bcdfd89780001263e8d.webp"
+      "photo": "assets/insight-photos/69d68bcdfd89780001263e8d.webp",
+      "readId": "69d68bcdfd89780001263e8d",
+      "words": 2752,
+      "minutes": 10,
+      "initialViews": 2429
     },
     {
       "title": "您有聽過「平台劣化」這個現象嗎？當好用變成一種誘餌，你是消費者，還是獵物？",
@@ -915,10 +1089,13 @@ window.OP_CATALOG = {
       "body": "數位服務看似逐年退步，但這並非意外，而是「平臺劣化」的必然過程。從吸引用戶、剝削用戶到全面收割，平臺利用網路效應、沉沒成本、成癮機制與欺騙性設計將用戶鎖死。AI 時代的加速劣化，更凸顯了用戶保持可遷移性、獨立判斷力與支持開源生態的重要性。當我們對便利付出的代價越來越高，理解並保有「退出能力」是關鍵。",
       "date": "2026-04-06",
       "story": "69cd05ccfd8978000125a9fa",
-      "link": "https://vocus.cc/article/69cd05ccfd8978000125a9fa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69cd05ccfd8978000125a9fa.webp"
+      "photo": "assets/insight-photos/69cd05ccfd8978000125a9fa.webp",
+      "readId": "69cd05ccfd8978000125a9fa",
+      "words": 2342,
+      "minutes": 8,
+      "initialViews": 111
     },
     {
       "title": "結構化資料 vs. 非結構化資料：從去年 IBM 的 裁員新聞談起",
@@ -926,10 +1103,13 @@ window.OP_CATALOG = {
       "body": "本文從 IBM 裁員 HR 部門的新聞出發，深入探討 HR 數位化的真正瓶頸在於「非結構化資料」的處理能力。作者區分了結構化流程數位化與非結構化流程的挑戰，並藉由 IBM 的 AskHR 系統案例，闡述 AI 如何突破傳統資訊系統的限制，賦予 HR 部門處理更複雜、更高價值的任務。",
       "date": "2026-04-06",
       "story": "69cd0657fd8978000125c3a3",
-      "link": "https://vocus.cc/article/69cd0657fd8978000125c3a3",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69cd0657fd8978000125c3a3.webp"
+      "photo": "assets/insight-photos/69cd0657fd8978000125c3a3.webp",
+      "readId": "69cd0657fd8978000125c3a3",
+      "words": 5638,
+      "minutes": 19,
+      "initialViews": 949
     },
     {
       "title": "七個關於僱主品牌的正確認知：擺脫行銷迷思，建立真實品牌力",
@@ -937,10 +1117,13 @@ window.OP_CATALOG = {
       "body": "本文作者從行銷背景轉職人資，深入探討企業在建置僱主品牌時常陷入的迷思。文章提出了七個關鍵的正確認知，強調品牌是「被感知」而非「被宣稱」，從識別到認同的轉變，薪資福利的真實定位，以及信譽、行為、清晰主張和戰略投資的重要性。核心在於僱主品牌應是組織真實樣貌的延伸，而非理想形象的包裝。",
       "date": "2026-04-04",
       "story": "69cf387afd897800015ab546",
-      "link": "https://vocus.cc/article/69cf387afd897800015ab546",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69cf387afd897800015ab546.webp"
+      "photo": "assets/insight-photos/69cf387afd897800015ab546.webp",
+      "readId": "69cf387afd897800015ab546",
+      "words": 3561,
+      "minutes": 12,
+      "initialViews": 351
     },
     {
       "title": "HR夥伴，你會選擇哪一家公司？ 「重視HR」或「投資HR」",
@@ -948,10 +1131,13 @@ window.OP_CATALOG = {
       "body": "「重視HR」與「投資HR」，看似只差兩個字，實則差了整個管理邏輯。前者是態度與語言，成本極低；後者是預算、授權與制度承諾，牽涉真實的資源重分配。以四象限分析，HR夥伴最常面對的兩難，是「說得好聽但不投資」與「不常掛嘴邊但真給資源」之間的抉擇。",
       "date": "2026-03-31",
       "story": "69cb457cfd897800012d7e07",
-      "link": "https://vocus.cc/article/69cb457cfd897800012d7e07",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69cb457cfd897800012d7e07.webp"
+      "photo": "assets/insight-photos/69cb457cfd897800012d7e07.webp",
+      "readId": "69cb457cfd897800012d7e07",
+      "words": 3142,
+      "minutes": 11,
+      "initialViews": 119
     },
     {
       "title": "Token 的經濟學本質 : 它究竟是『生產成本』，還是『薪資架構』？",
@@ -959,10 +1145,13 @@ window.OP_CATALOG = {
       "body": "Token 兼具兩種經濟學性質：作為生產成本，中國模型憑藉低電價與 MoE 架構，將定價壓至美系模型的八分之一；作為薪資架構，它是 AI 認知勞務的按件計費，可對應基本薪至顧問費三個層次。AI 競爭已從能力比拼轉向成本結構之戰，HR 的核心命題，是設計人機協作的最佳配置。",
       "date": "2026-03-30",
       "story": "69ca2e45fd89780001f02872",
-      "link": "https://vocus.cc/article/69ca2e45fd89780001f02872",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69ca2e45fd89780001f02872.webp"
+      "photo": "assets/insight-photos/69ca2e45fd89780001f02872.webp",
+      "readId": "69ca2e45fd89780001f02872",
+      "words": 2701,
+      "minutes": 10,
+      "initialViews": 195
     },
     {
       "title": "『文化』吃掉策略，人才決定『文化』：從杜老爺的人資哲學，重新定義HR價值",
@@ -970,10 +1159,13 @@ window.OP_CATALOG = {
       "body": "管理學界有一句話流傳很廣：「文化將策略當早餐吃掉。」很多人以為這是彼得‧杜拉克說的。但事實上，沒有任何文獻能夠證明杜拉克說過這句話。",
       "date": "2026-03-30",
       "story": "69c95d2cfd89780001ba9495",
-      "link": "https://vocus.cc/article/69c95d2cfd89780001ba9495",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69c95d2cfd89780001ba9495.webp"
+      "photo": "assets/insight-photos/69c95d2cfd89780001ba9495.webp",
+      "readId": "69c95d2cfd89780001ba9495",
+      "words": 4752,
+      "minutes": 16,
+      "initialViews": 655
     },
     {
       "title": "『人才評選會議』的實況對話錄 : 當「黃金圈」照進選才評鑑 ~ 數字會說謊，動機不會",
@@ -981,10 +1173,13 @@ window.OP_CATALOG = {
       "body": "這是一場科技公司的資深業務主管評選會議實況。人資部門與顧問運用「黃金圈」理論與測評數據，深入分析兩位候選人的領導潛力、性格特質與內在動機。儘管業務副總與部長最初偏向選擇業績頂尖的「個人英雄」謝明哲，但數據與深度訪談揭示了另一位候選人江怡君更具備團隊經營與教練能力。",
       "date": "2026-03-28",
       "story": "69c6985cfd897800010546a2",
-      "link": "https://vocus.cc/article/69c6985cfd897800010546a2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69c6985cfd897800010546a2.webp"
+      "photo": "assets/insight-photos/69c6985cfd897800010546a2.webp",
+      "readId": "69c6985cfd897800010546a2",
+      "words": 6748,
+      "minutes": 23,
+      "initialViews": 102
     },
     {
       "title": "『獨立創業者』共和國：一個關於自由與代價的思想實驗",
@@ -992,21 +1187,27 @@ window.OP_CATALOG = {
       "body": "本文探討了一個假設性的社會，在這個社會中，每個人都成為獨立創業者，不再有傳統的「員工」身份。文章深入分析了這種轉變的基礎架構、可能創造的美麗新世界（如人才配置精準化、創新加速、個人自由），以及潛在的醜陋後果（如交易成本劇增、不平等加劇、公共財消失、認同感崩塌、技能快速折舊）。",
       "date": "2026-03-25",
       "story": "69c3712efd897800012822fe",
-      "link": "https://vocus.cc/article/69c3712efd897800012822fe",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69c3712efd897800012822fe.webp"
+      "photo": "assets/insight-photos/69c3712efd897800012822fe.webp",
+      "readId": "69c3712efd897800012822fe",
+      "words": 6435,
+      "minutes": 22,
+      "initialViews": 98
     },
     {
       "title": "【職場浮世繪 極短篇】職場政治學_職場陷阱篇",
       "date": "2026-03-19",
-      "link": "https://vocus.cc/article/69bb945bfd89780001ae0343",
       "tag": "職場政治學",
       "body": "事情還沒定案時，人人都能給意見。出了紕漏，大家卻記得是你寄出最後一封信。\n跟著幾段辦公室對話，看看責任如何在一句句請託中移動。可以停在角色答應幫忙的那一刻，想想當時還缺哪個確認，事後又是誰有權解釋原本的分工。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/69bb945bfd89780001ae0343.webp",
-      "story": "69bb945bfd89780001ae0343"
+      "story": "69bb945bfd89780001ae0343",
+      "readId": "69bb945bfd89780001ae0343",
+      "words": 4138,
+      "minutes": 14,
+      "initialViews": 1475
     },
     {
       "title": "外貌真的影響求職嗎？揭祕面試中的「光環效應」與性別差異",
@@ -1014,10 +1215,13 @@ window.OP_CATALOG = {
       "body": "捷克科學院最新研究揭示外貌如何影響生活滿意度，作者進一步探討其在招募現場的影響，分析「光環效應」如何讓男性求職者獲得外貌紅利，卻可能使女性求職者陷入「外貌悖論」。文章並提出HR應對此類偏見的實務對策。",
       "date": "2026-03-19",
       "story": "69bb75ecfd89780001a51ea1",
-      "link": "https://vocus.cc/article/69bb75ecfd89780001a51ea1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69bb75ecfd89780001a51ea1.webp"
+      "photo": "assets/insight-photos/69bb75ecfd89780001a51ea1.webp",
+      "readId": "69bb75ecfd89780001a51ea1",
+      "words": 4223,
+      "minutes": 15,
+      "initialViews": 391
     },
     {
       "title": "當代國際秩序的結構性鬆動：範式崩潰與中美博弈",
@@ -1025,10 +1229,13 @@ window.OP_CATALOG = {
       "body": "本文探討當代國際秩序在「範式崩潰」的背景下所經歷的結構性鬆動。援引Thomas Kuhn的「範式」概念，解析了地緣政治範式的構成及其在冷戰後「美國中心範式」下的體現。接著，分析了中國崛起如何挑戰既有模型，導致異常成為常態，並指出範式崩潰的關鍵在於「未發生的預期」以及「失去預測能力」所帶來的心理失衡。",
       "date": "2026-03-13",
       "story": "697b84a1fd897800012fc6e3",
-      "link": "https://vocus.cc/article/697b84a1fd897800012fc6e3",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/697b84a1fd897800012fc6e3.webp"
+      "photo": "assets/insight-photos/697b84a1fd897800012fc6e3.webp",
+      "readId": "697b84a1fd897800012fc6e3",
+      "words": 2501,
+      "minutes": 9,
+      "initialViews": 118
     },
     {
       "title": "為什麼有人說，在 AI 時代，「文化品味」是人性最後的護城河：以蒙娜麗莎的微笑為例",
@@ -1036,10 +1243,13 @@ window.OP_CATALOG = {
       "body": "本文探討在 AI 藝術蓬勃發展的時代，人類的「品味」與「判準」為何成為無法被取代的核心價值。藉由蒙娜麗莎的例子，解析 AI 如何複製技術卻無法複製深度理解與價值判斷，闡述「判準」的建立源於個人經驗與反思，並非演算法可取代。在資訊爆炸的年代，建立個人判準能力，才是真正屬於自己的「文化護城河」。",
       "date": "2026-03-08",
       "story": "69ad8aa8fd897800013f7554",
-      "link": "https://vocus.cc/article/69ad8aa8fd897800013f7554",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69ad8aa8fd897800013f7554.webp"
+      "photo": "assets/insight-photos/69ad8aa8fd897800013f7554.webp",
+      "readId": "69ad8aa8fd897800013f7554",
+      "words": 2110,
+      "minutes": 8,
+      "initialViews": 66
     },
     {
       "title": "「黑紅」操作：流量與信任的極端平衡術",
@@ -1047,10 +1257,13 @@ window.OP_CATALOG = {
       "body": "網路迷思：要讓所有人喜歡你，生意才能做起來。然而，這種「形象管理」的觀念，反而可能讓你被所有人遺忘。文章探討演算法機制、黑紅現象的流量結構，以及道德界線的重要性。作者強調，獨特的觀點與個人風格，即使引發爭議也比無謂討好更能創造記憶點和品牌穿透力。知識型創作者，則需謹慎處理「黑紅」，以免動搖信任根基。",
       "date": "2026-03-06",
       "story": "69a0aceffd897800014e2d38",
-      "link": "https://vocus.cc/article/69a0aceffd897800014e2d38",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69a0aceffd897800014e2d38.webp"
+      "photo": "assets/insight-photos/69a0aceffd897800014e2d38.webp",
+      "readId": "69a0aceffd897800014e2d38",
+      "words": 2300,
+      "minutes": 8,
+      "initialViews": 183
     },
     {
       "title": "當老闆覺得用人主管面談太花時間 : HR夾在老闆與主管之間，如何找到突破口？",
@@ -1058,10 +1271,13 @@ window.OP_CATALOG = {
       "body": "許多公司招募流程中，HR承擔了大部分面試責任，但最終決策與新人共事的用人主管參與度卻很低，可能導致錄用後的問題。本文從HR、老闆、求職者三方視角分析此問題，並提出HR務實的溝通策略，包含診斷性對話、數據追蹤及優化篩選流程，以期建立HR與主管共同承擔招募責任的共識。",
       "date": "2026-03-06",
       "story": "69a9378ffd897800012ab953",
-      "link": "https://vocus.cc/article/69a9378ffd897800012ab953",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69a9378ffd897800012ab953.webp"
+      "photo": "assets/insight-photos/69a9378ffd897800012ab953.webp",
+      "readId": "69a9378ffd897800012ab953",
+      "words": 2232,
+      "minutes": 8,
+      "initialViews": 961
     },
     {
       "title": "《啟智佳言錄》2026/03/05",
@@ -1069,10 +1285,13 @@ window.OP_CATALOG = {
       "body": "本文探討「人無需為他人的無知負責」此觀點在資訊時代下的意義，強調學習意願的個人責任。從HR角度出發，探討如何在推動組織學習時設定合理的心理界線，以及生物學家莎拉・赫迪的相關研究如何啟發HR與組織發展。",
       "date": "2026-03-05",
       "story": "69a934dcfd8978000129d1ee",
-      "link": "https://vocus.cc/article/69a934dcfd8978000129d1ee",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69a934dcfd8978000129d1ee.webp"
+      "photo": "assets/insight-photos/69a934dcfd8978000129d1ee.webp",
+      "readId": "69a934dcfd8978000129d1ee",
+      "words": 1237,
+      "minutes": 5,
+      "initialViews": 48
     },
     {
       "title": "87%非典型工作者拒絕回歸正職：為何組織信任全面崩解？",
@@ -1080,10 +1299,13 @@ window.OP_CATALOG = {
       "body": "2024年，臺灣有80.4萬名非典型工作者，其中87%表示「無意願」轉回正職，創下歷史新高。本文深入探討這現象背後的結構性原因，包含承諾未兌現、心理安全感消失、意義感稀薄化等，並對HR與管理者提出質疑：我們的組織，到底還值不值得人才長期投入？",
       "date": "2026-02-28",
       "story": "69a19ddafd89780001c268e0",
-      "link": "https://vocus.cc/article/69a19ddafd89780001c268e0",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69a19ddafd89780001c268e0.webp"
+      "photo": "assets/insight-photos/69a19ddafd89780001c268e0.webp",
+      "readId": "69a19ddafd89780001c268e0",
+      "words": 1900,
+      "minutes": 7,
+      "initialViews": 872
     },
     {
       "title": "從『講師1.0』到『講師5.0』：一場關於影響力的進化之旅",
@@ -1091,21 +1313,27 @@ window.OP_CATALOG = {
       "body": "這篇文章深入探討講師這一職業的演進，從過去的「經驗至上」到如今的「客製微調」，分為五個階段（講師1.0-5.0）。分析了每個階段講師面臨的挑戰、優勢與困境，特別是在AI時代下，客製化成為講師必備條件，以及如何整合不同階段的優勢，創造真正有溫度的教學體驗。",
       "date": "2026-02-26",
       "story": "69a04582fd89780001395a64",
-      "link": "https://vocus.cc/article/69a04582fd89780001395a64",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69a04582fd89780001395a64.webp"
+      "photo": "assets/insight-photos/69a04582fd89780001395a64.webp",
+      "readId": "69a04582fd89780001395a64",
+      "words": 8803,
+      "minutes": 30,
+      "initialViews": 474
     },
     {
       "title": "靠關係不分中外，懂政治無論上下 【職場政治學】系列",
       "date": "2026-02-26",
-      "link": "https://vocus.cc/article/69a02a1cfd897800013302e2",
       "tag": "職場政治學",
       "body": "一句「我願意替他介紹」，究竟替對方擔保了什麼？\n作者從海外工作的觀察談起，拆解推薦、人脈和信任之間的關係。讀到有人願意牽線時，別只看兩人交情多好，也看看介紹人拿什麼經驗作擔保，又承擔了多少聲譽風險。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/69a02a1cfd897800013302e2.webp",
-      "story": "69a02a1cfd897800013302e2"
+      "story": "69a02a1cfd897800013302e2",
+      "readId": "69a02a1cfd897800013302e2",
+      "words": 3338,
+      "minutes": 12,
+      "initialViews": 103
     },
     {
       "title": "史無前例的CEO更換潮：AI時代需要什麼樣的領導者？",
@@ -1113,10 +1341,13 @@ window.OP_CATALOG = {
       "body": "2025年，上市公司CEO更替率逼近歷史高峰，反映了AI、全球供應鏈碎片化及地緣政治風險三大結構性力量對企業領導力的重塑。新任CEO傾向年輕、首次上任、勇於創新，他們需要具備技術判斷力、組織重塑能力、跨界敘事能力及道德風險平衡意識，才能領航AI時代的模糊性。",
       "date": "2026-02-26",
       "story": "699f36a6fd89780001f9d212",
-      "link": "https://vocus.cc/article/699f36a6fd89780001f9d212",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/699f36a6fd89780001f9d212.webp"
+      "photo": "assets/insight-photos/699f36a6fd89780001f9d212.webp",
+      "readId": "699f36a6fd89780001f9d212",
+      "words": 2052,
+      "minutes": 7,
+      "initialViews": 133
     },
     {
       "title": "不只是鄉愁，更是精算：用『斬殺線』與『容錯率』解析台灣人退休返台現象",
@@ -1124,10 +1355,13 @@ window.OP_CATALOG = {
       "body": "為何曾象徵機會的美國，在長者階段卻成了風險放大器？本文深入探討美國老年人死亡率異常高的結構性因素，解析「容錯率」在人生不同階段的角色轉變，並比較美國與臺灣的醫療、社交、語言及文化結構差異，揭示長者返鄉潮背後的「風險管理」真實意涵。",
       "date": "2026-02-26",
       "story": "699f1993fd89780001f192ff",
-      "link": "https://vocus.cc/article/699f1993fd89780001f192ff",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/699f1993fd89780001f192ff.webp"
+      "photo": "assets/insight-photos/699f1993fd89780001f192ff.webp",
+      "readId": "699f1993fd89780001f192ff",
+      "words": 3574,
+      "minutes": 12,
+      "initialViews": 127
     },
     {
       "title": "年後第一本必讀推薦新書：大缺工時代，懂「留人邏輯」才是硬道理",
@@ -1135,10 +1369,13 @@ window.OP_CATALOG = {
       "body": "探討在大缺工時代，「留住人」比「招募人」更具挑戰性。本文推薦《預防離職教科書》，強調透過系統化理性框架，分析員工離職動機，並提供精準的留才策略。書中破除「理所當然」的職場盲點，從事後補救轉向事前預防，將留才視為一門可學習的技術，而非僅憑感覺。",
       "date": "2026-02-24",
       "story": "699d7c83fd897800011b4561",
-      "link": "https://vocus.cc/article/699d7c83fd897800011b4561",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/699d7c83fd897800011b4561.webp"
+      "photo": "assets/insight-photos/699d7c83fd897800011b4561.webp",
+      "readId": "699d7c83fd897800011b4561",
+      "words": 798,
+      "minutes": 3,
+      "initialViews": 760
     },
     {
       "title": "中年男人正確的『追女心法』—在歲月之後，才學會愛",
@@ -1146,10 +1383,13 @@ window.OP_CATALOG = {
       "body": "探討中年男性在愛情關係中的心態轉變，從衝動的追求轉向與時間對話，強調閱讀、節制、傾聽、鬆弛和自由，以及成為一個能給予對方平靜的存在，才是成熟愛情的關鍵。",
       "date": "2026-02-21",
       "story": "6999573ffd897800011e8437",
-      "link": "https://vocus.cc/article/6999573ffd897800011e8437",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6999573ffd897800011e8437.webp"
+      "photo": "assets/insight-photos/6999573ffd897800011e8437.webp",
+      "readId": "6999573ffd897800011e8437",
+      "words": 1924,
+      "minutes": 7,
+      "initialViews": 299
     },
     {
       "title": "AI 來了，講師只會更好走？從市場趨勢看企訓產業的真實衝擊",
@@ -1157,10 +1397,13 @@ window.OP_CATALOG = {
       "body": "在資訊爆炸的時代，最危險的不是沒有答案，而是太快接受一個聽起來合理的答案。本文深入探討AI對企訓產業講師的真實影響，從市場缺口、供給變化、信任建立、內容策略到個人公司風險，提出AI將加速產業結構兩極化，並分析講師應如何定位以應對未來挑戰。",
       "date": "2026-02-19",
       "story": "6996b8affd89780001845a1c",
-      "link": "https://vocus.cc/article/6996b8affd89780001845a1c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6996b8affd89780001845a1c.webp"
+      "photo": "assets/insight-photos/6996b8affd89780001845a1c.webp",
+      "readId": "6996b8affd89780001845a1c",
+      "words": 1871,
+      "minutes": 7,
+      "initialViews": 97
     },
     {
       "title": "曹操的『求賢令』：人才發展歷史觀系列",
@@ -1168,10 +1411,13 @@ window.OP_CATALOG = {
       "body": "有些文件，一寫出來看起來像政策，實際上是一個新世界觀的宣言；表面是在「徵才」，骨子裡卻是在重新定義什麼叫做「可用之人」。曹操的《求賢令》正是這一類文本。 如果只把《求賢令》當成曹操因為缺人、而想拉攏士人的公告，那其實低估了它的政治野心與制度破壞力。",
       "date": "2026-01-30",
       "story": "697c5d93fd89780001f4d340",
-      "link": "https://vocus.cc/article/697c5d93fd89780001f4d340",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/697c5d93fd89780001f4d340.webp"
+      "photo": "assets/insight-photos/697c5d93fd89780001f4d340.webp",
+      "readId": "697c5d93fd89780001f4d340",
+      "words": 2093,
+      "minutes": 7,
+      "initialViews": 177
     },
     {
       "title": "到金山『賣鏟子』這個商業經典神話：被刻意隱藏的後半段",
@@ -1179,10 +1425,13 @@ window.OP_CATALOG = {
       "body": "「與其挖金子，不如賣鏟子。」 這句話在商業世界裡的地位，幾乎等同於一種止痛藥。因為它不是真的給你解方，而是暫時幫你壓住焦慮。 當創業風險太高、競爭太激烈、成功案例太遙遠時，這句話會輕聲對你說：別賭了，換個位置站，站在需求的上游，你就安全了。 問題是—商業世界裡，從來沒有「安全的位置」，只有「遞",
       "date": "2026-01-29",
       "story": "697af166fd89780001079d69",
-      "link": "https://vocus.cc/article/697af166fd89780001079d69",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/697af166fd89780001079d69.webp"
+      "photo": "assets/insight-photos/697af166fd89780001079d69.webp",
+      "readId": "697af166fd89780001079d69",
+      "words": 2255,
+      "minutes": 8,
+      "initialViews": 346
     },
     {
       "title": "如何分辨真假『儲備幹部』計畫？",
@@ -1190,10 +1439,13 @@ window.OP_CATALOG = {
       "body": "本文深入探討「儲備幹部計畫（MAP）」的現況與迷思，剖析企業與求職者在其中的落差，並提供一套全面的指標，從招募、培訓、薪酬、導師制度到淘汰機制，協助辨別真正具備培養深度的 MAP，釐清其本質是長期投資而非單純的職缺。",
       "date": "2026-01-27",
       "story": "697859ecfd89780001e7195d",
-      "link": "https://vocus.cc/article/697859ecfd89780001e7195d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/697859ecfd89780001e7195d.webp"
+      "photo": "assets/insight-photos/697859ecfd89780001e7195d.webp",
+      "readId": "697859ecfd89780001e7195d",
+      "words": 2711,
+      "minutes": 10,
+      "initialViews": 224
     },
     {
       "title": "『O桌教育』是直銷嗎？........當一群人急著說服你，也許你該先停下來想的事",
@@ -1201,10 +1453,13 @@ window.OP_CATALOG = {
       "body": "本文深入探討「O桌教育」是否屬於直銷的疑問，分析其運作模式介於教育、社群、信念輸送與情緒動員之間的灰色地帶。透過解析直銷的法律定義與灰色行銷的特徵，引導讀者從自身角度反思，提出三個關鍵問題，幫助讀者判斷是否陷入難以抽身的系統，並強調保持獨立判斷與自由說不的重要性。",
       "date": "2026-01-24",
       "story": "69744dc7fd89780001d37e95",
-      "link": "https://vocus.cc/article/69744dc7fd89780001d37e95",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69744dc7fd89780001d37e95.webp"
+      "photo": "assets/insight-photos/69744dc7fd89780001d37e95.webp",
+      "readId": "69744dc7fd89780001d37e95",
+      "words": 2825,
+      "minutes": 10,
+      "initialViews": 213
     },
     {
       "title": "GPT 你覺得：我該放棄你，只使用 谷歌的AI ？",
@@ -1212,10 +1467,13 @@ window.OP_CATALOG = {
       "body": "文章深入探討使用者在選擇AI工具時的迷思，區分了AI的「自動生成」與「思考對話」兩種不同定位，並強調創作者應認清自身需求，選擇最適合的AI來協助深化觀點與判斷力，而非僅追求效率與穩定產出。",
       "date": "2026-01-21",
       "story": "697072d6fd89780001bb335e",
-      "link": "https://vocus.cc/article/697072d6fd89780001bb335e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/697072d6fd89780001bb335e.webp"
+      "photo": "assets/insight-photos/697072d6fd89780001bb335e.webp",
+      "readId": "697072d6fd89780001bb335e",
+      "words": 1843,
+      "minutes": 7,
+      "initialViews": 93
     },
     {
       "title": "我對『2036 HR趨勢』的個人臆測",
@@ -1223,21 +1481,27 @@ window.OP_CATALOG = {
       "body": "本文臆測 2036 年 HR 的角色將從傳統管理職能轉變為「人類存在條件」的組織治理層，並深入探討人機關係、人才結構、組織倫理等關鍵議題。作者認為 HR 的重點將不再是效率，而是如何證明「人」的價值，以及如何在快速變遷的技術浪潮中，承擔後果並維持組織的心理韌性。",
       "date": "2026-01-21",
       "story": "696fa653fd897800018bee70",
-      "link": "https://vocus.cc/article/696fa653fd897800018bee70",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/696fa653fd897800018bee70.webp"
+      "photo": "assets/insight-photos/696fa653fd897800018bee70.webp",
+      "readId": "696fa653fd897800018bee70",
+      "words": 2213,
+      "minutes": 8,
+      "initialViews": 356
     },
     {
       "title": "「選婿不選子」：東亞政金大家族的權力防火牆 【職場政治學 番外篇】",
       "date": "2026-01-19",
-      "link": "https://vocus.cc/article/696dbb5dfd89780001d43773",
       "tag": "職場政治學",
       "body": "家族企業挑選接班人時，婚姻、血緣與經營權如何相互牽制？\n這篇番外篇把接班安排放回風險分配來看。誰持有資產，誰握有日常經營權，誰又能在局勢變動時重新安排人選？把這幾個問題分開，才看得出權力如何跨代延續。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/696dbb5dfd89780001d43773.webp",
-      "story": "696dbb5dfd89780001d43773"
+      "story": "696dbb5dfd89780001d43773",
+      "readId": "696dbb5dfd89780001d43773",
+      "words": 5805,
+      "minutes": 20,
+      "initialViews": 253
     },
     {
       "title": "解析員工績效表現的『半衰期』 — 揭開人才管理的「時間陷阱」",
@@ -1245,10 +1509,13 @@ window.OP_CATALOG = {
       "body": "本文探討「員工績效表現的半衰期」概念，揭示傳統績效指標的侷限，並提出透過動態觀點，區分「即時作業能力」與「長期價值生成能力」，從而校正管理邏輯、提升人才投資報酬率，並鼓勵企業建立能夠持續進化的「人才複利系統」。",
       "date": "2026-01-18",
       "story": "696c7a21fd897800017f72b1",
-      "link": "https://vocus.cc/article/696c7a21fd897800017f72b1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/696c7a21fd897800017f72b1.webp"
+      "photo": "assets/insight-photos/696c7a21fd897800017f72b1.webp",
+      "readId": "696c7a21fd897800017f72b1",
+      "words": 3611,
+      "minutes": 13,
+      "initialViews": 364
     },
     {
       "title": "伊隆 馬斯克 : 可以被稱為一位『未來社會發展的預言家』？ 還是該被稱為一位『創新科技實踐的企業家』？",
@@ -1256,10 +1523,13 @@ window.OP_CATALOG = {
       "body": "深度剖析伊隆·馬斯克（Elon Musk）的角色，探討他究竟是預言家還是企業家，以及他如何透過「第一性原理」和「敘事資本」推動文明級別的改變，成為一位「高風險情境工程師」，迫使世界提前應對未來的結構性壓力。",
       "date": "2026-01-18",
       "story": "696bb72afd8978000154addb",
-      "link": "https://vocus.cc/article/696bb72afd8978000154addb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/696bb72afd8978000154addb.webp"
+      "photo": "assets/insight-photos/696bb72afd8978000154addb.webp",
+      "readId": "696bb72afd8978000154addb",
+      "words": 2195,
+      "minutes": 8,
+      "initialViews": 214
     },
     {
       "title": "建構『批評部屬』的藝術：從心理到制度的批評邏輯 ~ 三個場景 x 五個層次",
@@ -1267,10 +1537,13 @@ window.OP_CATALOG = {
       "body": "領導者在批評部屬時常陷入兩難，但優秀人才渴望高質量批評。批評的本質是「關係的壓力測試」，測量信任、心理安全感及成熟度。文章提出批評的五個層次（關係、特質、行為、結果、文化）及三個情境（保護型、修正型、對等型批評），強調不批評的反而是殘酷。真正的批評是幫助部屬成長，是領導者的修煉與禮物。",
       "date": "2026-01-16",
       "story": "69008663fd8978000182162d",
-      "link": "https://vocus.cc/article/69008663fd8978000182162d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69008663fd8978000182162d.webp"
+      "photo": "assets/insight-photos/69008663fd8978000182162d.webp",
+      "readId": "69008663fd8978000182162d",
+      "words": 5968,
+      "minutes": 20,
+      "initialViews": 1786
     },
     {
       "title": "解析『認知維度』的層次 —從《教父》電影談起",
@@ -1278,10 +1551,13 @@ window.OP_CATALOG = {
       "body": "《教父》不是黑幫電影，而是一部關於認知維度的作品。它揭示人生不是線性累積，而是依事件、因果、結構、時間四個理解層次分流。多數人困在事件反應，少數人看懂結構與趨勢，提前站位。命運差距不在努力，而在你用哪個尺度理解世界。",
       "date": "2026-01-13",
       "story": "6965ab3efd897800016fa13b",
-      "link": "https://vocus.cc/article/6965ab3efd897800016fa13b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6965ab3efd897800016fa13b.webp"
+      "photo": "assets/insight-photos/6965ab3efd897800016fa13b.webp",
+      "readId": "6965ab3efd897800016fa13b",
+      "words": 2742,
+      "minutes": 10,
+      "initialViews": 201
     },
     {
       "title": "『微決策』如何影響妳/你的職涯天花板",
@@ -1289,10 +1565,13 @@ window.OP_CATALOG = {
       "body": "多數人以為職涯由關鍵抉擇決定，但實務上，真正影響發展上限的，往往是日常中那些不被當成決策的微小反應。本文指出，個體在面對模糊、邊界不清與風險未明的情境時，長期反覆做出的「微決策」，會被他人解讀為穩定行為訊號，進而完成職涯分類。職涯封頂，常非犯錯，而是過度一致地選擇安全。",
       "date": "2026-01-01",
       "story": "6956823afd89780001eea497",
-      "link": "https://vocus.cc/article/6956823afd89780001eea497",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6956823afd89780001eea497.webp"
+      "photo": "assets/insight-photos/6956823afd89780001eea497.webp",
+      "readId": "6956823afd89780001eea497",
+      "words": 3550,
+      "minutes": 12,
+      "initialViews": 953
     },
     {
       "title": "2025年終自省：我的年度代表字，是「盤」",
@@ -1300,10 +1579,13 @@ window.OP_CATALOG = {
       "body": "2025年即將結束，作者為自己選定年度代表字為「盤」，並非精於算計或吃虧的「盤」，而是「盤點」與「盤算」。透過回顧、審視過去一年的累積，包含資源、關係、能力，並判斷其是否適合繼續前行。文章探討了這種務實、不浪漫的成熟態度，以及如何面對投入不一定有對等回饋的現實。",
       "date": "2025-12-31",
       "story": "69554316fd897800018bfece",
-      "link": "https://vocus.cc/article/69554316fd897800018bfece",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69554316fd897800018bfece.webp"
+      "photo": "assets/insight-photos/69554316fd897800018bfece.webp",
+      "readId": "69554316fd897800018bfece",
+      "words": 1292,
+      "minutes": 5,
+      "initialViews": 163
     },
     {
       "title": "職場蛙跳：為何在 AI 時代，有效跳躍是職涯加速的關鍵？",
@@ -1311,10 +1593,13 @@ window.OP_CATALOG = {
       "body": "本文探討「職場蛙跳」的概念，解析為何在 AI 時代，有策略性的轉換工作比穩定期不動更重要。文章區分了「策略型蛙跳」與「逃避型蛙跳」，強調有效的蛙跳應是職涯發展設計，而非情緒反射，最終目標是累積可被驗證的技能和清晰的職涯敘事，提升市場價值與信任度。",
       "date": "2025-12-27",
       "story": "694e9560fd89780001bea611",
-      "link": "https://vocus.cc/article/694e9560fd89780001bea611",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/694e9560fd89780001bea611.webp"
+      "photo": "assets/insight-photos/694e9560fd89780001bea611.webp",
+      "readId": "694e9560fd89780001bea611",
+      "words": 2319,
+      "minutes": 8,
+      "initialViews": 1138
     },
     {
       "title": "解析 老闆在危機處理時的 : 三個『危機階段』x 七種『領導行為』",
@@ -1322,10 +1607,13 @@ window.OP_CATALOG = {
       "body": "本文探討公關危機中，老闆的領導行為如何影響危機處理的成敗，並提出危機管理的三階段論（止血期、錨定期、善後期）及七種領導行為應用的時機，強調老闆在關鍵時刻的「忍住」與「行為切換能力」，是將危機轉化為組織成長契機的關鍵。",
       "date": "2025-12-23",
       "story": "69497bfdfd8978000136688a",
-      "link": "https://vocus.cc/article/69497bfdfd8978000136688a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/69497bfdfd8978000136688a.webp"
+      "photo": "assets/insight-photos/69497bfdfd8978000136688a.webp",
+      "readId": "69497bfdfd8978000136688a",
+      "words": 5817,
+      "minutes": 20,
+      "initialViews": 344
     },
     {
       "title": "解析「精緻化任性」：為何越任性，人生越窄？～三大方法讓你贏回未來",
@@ -1333,10 +1621,13 @@ window.OP_CATALOG = {
       "body": "本文深入剖析「任性」的本質，探討其如何演變成「精緻任性」和「安靜離職」的世代現象，並從心理學、職涯、經濟學等角度解析其代價。文章強調，任性源於延遲衝動、迴避責任，並提出將行為極小化、建立後果感、練習承擔等三大方法，幫助讀者擺脫任性，走向成熟，贏回寬廣的人生未來。",
       "date": "2025-12-11",
       "story": "693a6d13fd897800018ef0bd",
-      "link": "https://vocus.cc/article/693a6d13fd897800018ef0bd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/693a6d13fd897800018ef0bd.webp"
+      "photo": "assets/insight-photos/693a6d13fd897800018ef0bd.webp",
+      "readId": "693a6d13fd897800018ef0bd",
+      "words": 2762,
+      "minutes": 10,
+      "initialViews": 1326
     },
     {
       "title": "新書推薦序：從『求職者』蛻變為『選職者』：建構職涯發展的底層邏輯",
@@ -1344,10 +1635,13 @@ window.OP_CATALOG = {
       "body": "身為人資專業工作者，我深刻認同《重新定義求職》作者瑪德琳．曼恩的觀點，她挑戰了傳統的求職心態，提出「選職」而非「求職」的概念，強調以解決公司問題為核心，並將求職者置於權力優勢地位。本書不僅提供一套可複製的底層邏輯，更揭示了讓你在AI時代依然能持續被需要的職涯保障心法。",
       "date": "2025-12-09",
       "story": "6938188bfd897800016deaaa",
-      "link": "https://vocus.cc/article/6938188bfd897800016deaaa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6938188bfd897800016deaaa.webp"
+      "photo": "assets/insight-photos/6938188bfd897800016deaaa.webp",
+      "readId": "6938188bfd897800016deaaa",
+      "words": 2226,
+      "minutes": 8,
+      "initialViews": 101
     },
     {
       "title": "關於愛情的17則練習：深刻卻『無疾而終』的情感體悟",
@@ -1355,10 +1649,13 @@ window.OP_CATALOG = {
       "body": "這篇文章描寫了一段註定沒有結果的愛情，作者用詩意的筆觸，細膩地描繪了戀愛中的種種情緒，包括期待、掙扎、貪戀、成長，以及面對分別時的不捨與釋然。從「預知」到「回聲」，每一個章節都如同一個小小的意象，展現了愛情的不同面向，即使知道結局，依然選擇用力去愛，因為遇見一個人，足以讓人學會「生長」。",
       "date": "2025-11-30",
       "story": "692c4ac3fd8978000166e65c",
-      "link": "https://vocus.cc/article/692c4ac3fd8978000166e65c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/692c4ac3fd8978000166e65c.webp"
+      "photo": "assets/insight-photos/692c4ac3fd8978000166e65c.webp",
+      "readId": "692c4ac3fd8978000166e65c",
+      "words": 1439,
+      "minutes": 5,
+      "initialViews": 791
     },
     {
       "title": "何謂『戰略託管』：與琉球的關係",
@@ -1366,10 +1663,13 @@ window.OP_CATALOG = {
       "body": "本文深入淺出地解釋了「戰略託管」的概念，並以二戰後的琉球（沖繩）為例，闡述其地緣政治的特殊地位。文章從歷史脈絡追溯了美國如何以戰略託管方式管理琉球，即使在行政權歸還日本後，美軍基地仍對沖繩的實質權力結構產生深遠影響，使得沖繩至今仍被視為「美國的前線」。",
       "date": "2025-11-23",
       "story": "6922b368fd8978000141f447",
-      "link": "https://vocus.cc/article/6922b368fd8978000141f447",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6922b368fd8978000141f447.webp"
+      "photo": "assets/insight-photos/6922b368fd8978000141f447.webp",
+      "readId": "6922b368fd8978000141f447",
+      "words": 1030,
+      "minutes": 4,
+      "initialViews": 99
     },
     {
       "title": "『自律』的真相與假象：一個知識經濟時代的關鍵變數",
@@ -1377,10 +1677,13 @@ window.OP_CATALOG = {
       "body": "社群媒體的「努力幻覺」讓我們誤以為瘋狂複製他人的努力模式就能成功，但真實的「自我驅動」並非源於焦慮或恐懼，而是來自內在的「想要」與理解自身節奏。本文剖析工業時代的「控制式紀律」已不合時宜，強調知識經濟時代需要的是「創造力」與「自主性」，闡述高段位自律是透過理解而非壓抑，最終實現「有意義的行動」。",
       "date": "2025-11-11",
       "story": "6913281bfd89780001cb6753",
-      "link": "https://vocus.cc/article/6913281bfd89780001cb6753",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6913281bfd89780001cb6753.webp"
+      "photo": "assets/insight-photos/6913281bfd89780001cb6753.webp",
+      "readId": "6913281bfd89780001cb6753",
+      "words": 1907,
+      "minutes": 7,
+      "initialViews": 140
     },
     {
       "title": "弱化『拖延症』的良方：微習慣 x 滑梯效應",
@@ -1388,10 +1691,13 @@ window.OP_CATALOG = {
       "body": "您是否常陷入「想做卻做不到」的卡頓型拖延？本文介紹行為科學家 BJ Fogg 的微習慣法與滑梯效應，探討如何透過精心設計的結構，降低啟動門檻，延長行動慣性，讓困難任務變得簡單可行。並從心理、組織、個人三個視角闡述設計比自控更可靠的觀念，並釐清滑梯效應的誤區，幫助讀者用更聰明的結構取代對意志力的依賴。",
       "date": "2025-11-07",
       "story": "690adc41fd89780001dd6452",
-      "link": "https://vocus.cc/article/690adc41fd89780001dd6452",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/690adc41fd89780001dd6452.webp"
+      "photo": "assets/insight-photos/690adc41fd89780001dd6452.webp",
+      "readId": "690adc41fd89780001dd6452",
+      "words": 2623,
+      "minutes": 9,
+      "initialViews": 674
     },
     {
       "title": "為什麼企業很少真正進行「人力盤點」與「人才盤點」？",
@@ -1399,10 +1705,13 @@ window.OP_CATALOG = {
       "body": "本文探討企業中常見的人力盤點迷思，區分「人力盤點」與「人才盤點」，強調後者應關注未來戰略佈局及人才質量。文章詳細闡述了「能力盤點」與「潛力盤點」的重要性，以及如何建構「人才地圖」作為企業的「人才引擎系統」。作者指出，盤點不僅是瞭解現況，更是預測未來、優化組織、提升競爭力的關鍵策略投資。",
       "date": "2025-11-03",
       "story": "6905a236fd8978000114f485",
-      "link": "https://vocus.cc/article/6905a236fd8978000114f485",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6905a236fd8978000114f485.webp"
+      "photo": "assets/insight-photos/6905a236fd8978000114f485.webp",
+      "readId": "6905a236fd8978000114f485",
+      "words": 3340,
+      "minutes": 12,
+      "initialViews": 285
     },
     {
       "title": "何謂 專業HR的『知識咒詛』：五個面向 x 五個誤解",
@@ -1410,10 +1719,13 @@ window.OP_CATALOG = {
       "body": "許多人資專家因為過度依賴專業知識，反而與現場脫節，形成「知識詛咒」。本文探討了五個知識詛咒的面向（制度幻覺、語言隔閡、流程執念、學習斷層、共感退化）以及五個對應的HR誤解（流程等於公平、專業等於距離感、工具等於能力、經驗等於真理、理性等於中立），指出這些誤解使HR看似專業，實則遠離人性。",
       "date": "2025-11-01",
       "story": "6902f0a4fd897800016d010e",
-      "link": "https://vocus.cc/article/6902f0a4fd897800016d010e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6902f0a4fd897800016d010e.webp"
+      "photo": "assets/insight-photos/6902f0a4fd897800016d010e.webp",
+      "readId": "6902f0a4fd897800016d010e",
+      "words": 4259,
+      "minutes": 15,
+      "initialViews": 370
     },
     {
       "title": "從Meta的『盈利裁員』，談 AI時代 HR的必修職能『人力盤點』",
@@ -1421,10 +1733,13 @@ window.OP_CATALOG = {
       "body": "公司在賺錢卻裁員？這是「盈利裁員」，本質是資源再配置，將錢從邊際效益遞減處移至AI、資料平臺、雲端架構等新引擎，並搭配「動態人力盤點」，實現人才雷達監測與精準佈局，這不僅是戰術改變，更是經營策略的轉型，以應對AI時代下，市場評估標準從「人多」轉變為「錢的配置速度與現金流」的關鍵轉變。",
       "date": "2025-10-26",
       "story": "6889c569fd89780001c91ad5",
-      "link": "https://vocus.cc/article/6889c569fd89780001c91ad5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6889c569fd89780001c91ad5.webp"
+      "photo": "assets/insight-photos/6889c569fd89780001c91ad5.webp",
+      "readId": "6889c569fd89780001c91ad5",
+      "words": 4621,
+      "minutes": 16,
+      "initialViews": 723
     },
     {
       "title": "感情裡最舒服的狀態，不是黏在一起，而是做到這三個準則《婚戀絮語》",
@@ -1432,10 +1747,13 @@ window.OP_CATALOG = {
       "body": "探索「舒服」的愛情，強調言語的柔軟、適度的留白、以及能共同安靜的陪伴，這些都是維繫穩定親密關係的關鍵，而非僅僅是親密接觸或告白。",
       "date": "2025-10-23",
       "story": "68f90f17fd8978000159b11e",
-      "link": "https://vocus.cc/article/68f90f17fd8978000159b11e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68f90f17fd8978000159b11e.webp"
+      "photo": "assets/insight-photos/68f90f17fd8978000159b11e.webp",
+      "readId": "68f90f17fd8978000159b11e",
+      "words": 715,
+      "minutes": 3,
+      "initialViews": 34725
     },
     {
       "title": "愛的『逆向思維』",
@@ -1443,10 +1761,13 @@ window.OP_CATALOG = {
       "body": "愛的逆向思維，是從孤獨出發的清醒。它不追求被愛，而是明白自己為何那麼想被愛。等待不是希望，而是一種確認存在的方式；語言在愛裡失靈，沉默反而更真。最終，我們學會不以擁有為目的，而在分離中仍能記得那份溫柔—這，才是愛的自由。",
       "date": "2025-10-17",
       "story": "68f1e1b9fd89780001d2a8ee",
-      "link": "https://vocus.cc/article/68f1e1b9fd89780001d2a8ee",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68f1e1b9fd89780001d2a8ee.webp"
+      "photo": "assets/insight-photos/68f1e1b9fd89780001d2a8ee.webp",
+      "readId": "68f1e1b9fd89780001d2a8ee",
+      "words": 912,
+      "minutes": 4,
+      "initialViews": 561
     },
     {
       "title": "黨主席的定位與角色轉換：在『政黨輪替』常態化時代，誰才適合領導老政黨？",
@@ -1454,10 +1775,13 @@ window.OP_CATALOG = {
       "body": "本文從老麵包廠的比喻出發，探討國民黨當前困境與未來發展所需的主席特質。分析黨主席的「定位」與「角色」如何演變，面對政黨輪替常態化與選民流動化的趨勢，強調新任主席需具備黨內整合、對外溝通、品牌重塑、議題創新、危機應對及制度改革等能力。",
       "date": "2025-10-15",
       "story": "68ef432bfd8978000192ec15",
-      "link": "https://vocus.cc/article/68ef432bfd8978000192ec15",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68ef432bfd8978000192ec15.webp"
+      "photo": "assets/insight-photos/68ef432bfd8978000192ec15.webp",
+      "readId": "68ef432bfd8978000192ec15",
+      "words": 2333,
+      "minutes": 8,
+      "initialViews": 217
     },
     {
       "title": "從 非AI 時代到 AI 時代：HireVue 如何重塑『視訊面試』的靈魂",
@@ -1465,21 +1789,27 @@ window.OP_CATALOG = {
       "body": "本文深入探討了HireVue如何從一個簡單的錄影平臺，演變成具備AI分析功能的面試系統，並經歷了從數據導向到重視透明度與人權的重大轉變。文中分析了AI面試的優缺點、潛在偏見，以及HireVue如何因應監管壓力與社會疑慮，進行「AI減法哲學」的改革，最終走向AI與人協作、強調透明度與可問責性的新哲學。",
       "date": "2025-10-05",
       "story": "68e287a5fd89780001c168fb",
-      "link": "https://vocus.cc/article/68e287a5fd89780001c168fb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68e287a5fd89780001c168fb.webp"
+      "photo": "assets/insight-photos/68e287a5fd89780001c168fb.webp",
+      "readId": "68e287a5fd89780001c168fb",
+      "words": 4396,
+      "minutes": 15,
+      "initialViews": 931
     },
     {
       "title": "職場的『逆金字塔』五層毒性：DEI 如何成為解毒劑？",
       "date": "2025-10-03",
-      "link": "https://vocus.cc/article/68de90f2fd8978000101c2fb",
       "tag": "職場政治學",
       "body": "新人第一天上班，連登入系統都得自己摸索。這種冷淡和日後的組織排斥，有什麼關聯？\n文章從不易察覺的日常忽視一路談到更明顯的排除。可以拿到職流程做一次檢查，看看哪些人光靠熟人就能取得資訊，哪些人得反覆開口還是進不了門。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/68de90f2fd8978000101c2fb.webp",
-      "story": "68de90f2fd8978000101c2fb"
+      "story": "68de90f2fd8978000101c2fb",
+      "readId": "68de90f2fd8978000101c2fb",
+      "words": 4903,
+      "minutes": 17,
+      "initialViews": 169
     },
     {
       "title": "金錢心理學概念延伸的四堂課：從理財致富到職涯自由",
@@ -1487,10 +1817,13 @@ window.OP_CATALOG = {
       "body": "理財與職涯，其實都是一場長期遊戲。 在 Morgan Housel 的《The Psychology of Money》裡，金錢被視為隱形的資產、紀律的考驗、複利的奇蹟與自由的工具。換個角度來看，這些描述幾乎就是職涯發展的隱喻。",
       "date": "2025-09-20",
       "story": "68ce5b63fd89780001e0f533",
-      "link": "https://vocus.cc/article/68ce5b63fd89780001e0f533",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68ce5b63fd89780001e0f533.webp"
+      "photo": "assets/insight-photos/68ce5b63fd89780001e0f533.webp",
+      "readId": "68ce5b63fd89780001e0f533",
+      "words": 1589,
+      "minutes": 6,
+      "initialViews": 3116
     },
     {
       "title": "遊戲社會學的闡述＿從企業的視角",
@@ -1498,10 +1831,13 @@ window.OP_CATALOG = {
       "body": "本文探討遊戲社會學的觀點，說明遊戲不只是娛樂，更是社會的縮影、文化的折射，以及個人成長與組織管理的有效工具。透過遊戲，我們能觀察人類行為、文化價值，並學習如何在組織中運用遊戲化策略提升效率。",
       "date": "2025-09-18",
       "story": "68caf371fd897800010f6bb5",
-      "link": "https://vocus.cc/article/68caf371fd897800010f6bb5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68caf371fd897800010f6bb5.webp"
+      "photo": "assets/insight-photos/68caf371fd897800010f6bb5.webp",
+      "readId": "68caf371fd897800010f6bb5",
+      "words": 2647,
+      "minutes": 9,
+      "initialViews": 133
     },
     {
       "title": "2/8法則 + 領先指標 = 『目標設定』的底層邏輯",
@@ -1509,10 +1845,13 @@ window.OP_CATALOG = {
       "body": "本文闡述如何運用2/8法則與領先指標設定有效目標。別再只設定空泛的結果目標，而要將目標分解成可追蹤的日常行為，透過領先指標的設定，將目標落地，提高達成率。文章並提供職場及HR領域的實際應用案例，說明如何將此方法應用於學習發展、招募管理及績效管理等方面。",
       "date": "2025-09-16",
       "story": "68c72323fd8978000123117c",
-      "link": "https://vocus.cc/article/68c72323fd8978000123117c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68c72323fd8978000123117c.webp"
+      "photo": "assets/insight-photos/68c72323fd8978000123117c.webp",
+      "readId": "68c72323fd8978000123117c",
+      "words": 4675,
+      "minutes": 16,
+      "initialViews": 345
     },
     {
       "title": "為自己創造『高薪』的公式：《專業資歷 × 創收效益 × 責任承擔》",
@@ -1520,10 +1859,13 @@ window.OP_CATALOG = {
       "body": "💡 高薪不是運氣，而是公式！ 高薪＝專業資歷 × 創收效益 × 責任承擔 ✔ 專業資歷：厚度＋稀缺性＋可轉換力 ✔ 創收效益：能賺錢或省錢，最好能量化 ✔ 責任承擔：敢扛風險，才有資格加價 三者缺一，高薪難現；三者放大，高薪必然。 👉 別只埋頭苦幹，要會算這道「職涯數學題」。",
       "date": "2025-09-16",
       "story": "68c8fe60fd89780001a243e1",
-      "link": "https://vocus.cc/article/68c8fe60fd89780001a243e1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68c8fe60fd89780001a243e1.webp"
+      "photo": "assets/insight-photos/68c8fe60fd89780001a243e1.webp",
+      "readId": "68c8fe60fd89780001a243e1",
+      "words": 1931,
+      "minutes": 7,
+      "initialViews": 153
     },
     {
       "title": "職涯成長不是靠「天賦」決定 ～ 而是靠「態度」與「行為選擇」累積出來的",
@@ -1531,10 +1873,13 @@ window.OP_CATALOG = {
       "body": "許多人將職涯發展寄託於「天賦」，然而，職場成功並非取決於天賦異稟，而是端賴於每日的態度與行為選擇。文章以論辯方式，點出天賦僅決定起跑點，能否抵達終點則取決於持續的選擇與堅持，並強調「可靠性」勝過「天賦」的重要性。",
       "date": "2025-09-15",
       "story": "68c3b032fd897800015ba9ba",
-      "link": "https://vocus.cc/article/68c3b032fd897800015ba9ba",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68c3b032fd897800015ba9ba.webp"
+      "photo": "assets/insight-photos/68c3b032fd897800015ba9ba.webp",
+      "readId": "68c3b032fd897800015ba9ba",
+      "words": 1299,
+      "minutes": 5,
+      "initialViews": 1417
     },
     {
       "title": "不是每種測評都『真的是測評』～ 我們對於測評應有的警覺",
@@ -1542,10 +1887,13 @@ window.OP_CATALOG = {
       "body": "許多人被OCA測評專業的外表所迷惑，但事實上它並非牛津大學研究成果，而是山達基教會設計的假測評，目的是製造焦慮，誘導購買課程或加入組織。本文分析OCA的設計缺陷，包括缺乏科學驗證、結果刻意負面化以及圖像化帶來的假精準，並與正規測評如Big Five、MBTI等做比較，提醒讀者保持警覺，避免受騙。",
       "date": "2025-09-14",
       "story": "68c68b97fd89780001fe3c14",
-      "link": "https://vocus.cc/article/68c68b97fd89780001fe3c14",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68c68b97fd89780001fe3c14.webp"
+      "photo": "assets/insight-photos/68c68b97fd89780001fe3c14.webp",
+      "readId": "68c68b97fd89780001fe3c14",
+      "words": 2039,
+      "minutes": 7,
+      "initialViews": 193
     },
     {
       "title": "具有狐狸精氣質的老實女孩｜片語集",
@@ -1553,10 +1901,13 @@ window.OP_CATALOG = {
       "body": "老實 她說話慢，慢得像是在檢查每一個字是否合格，才允許它出口。別人以為她笨拙，其實她是在保護自己，把隨意和輕浮擋在外面。她的沉默像是一道柔軟的牆，把人推遠，同時又讓人忍不住想靠近。因為當她終於開口，那一句話，往往比熱鬧的百句更深刻。",
       "date": "2025-09-09",
       "story": "68bf8e7efd8978000136a0e9",
-      "link": "https://vocus.cc/article/68bf8e7efd8978000136a0e9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68bf8e7efd8978000136a0e9.webp"
+      "photo": "assets/insight-photos/68bf8e7efd8978000136a0e9.webp",
+      "readId": "68bf8e7efd8978000136a0e9",
+      "words": 1612,
+      "minutes": 6,
+      "initialViews": 119
     },
     {
       "title": "感謝文化 vs. 感恩文化：一句話和一種制度的分水嶺",
@@ -1564,10 +1915,13 @@ window.OP_CATALOG = {
       "body": "我是一個「定義控」 每次聽到企業高層在講「我們要建立感恩文化」時，我心裡總會忍不住追問：「你確定你說的是感恩，不是感謝？」。 這兩個詞我們在生活中常常混用，但如果放在組織管理的情境，其實背後差別巨大。如果分不清楚，最後不是落入空喊口號，就是把一件好事做成表演。",
       "date": "2025-09-07",
       "story": "68bd1a49fd897800019a8461",
-      "link": "https://vocus.cc/article/68bd1a49fd897800019a8461",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68bd1a49fd897800019a8461.webp"
+      "photo": "assets/insight-photos/68bd1a49fd897800019a8461.webp",
+      "readId": "68bd1a49fd897800019a8461",
+      "words": 3323,
+      "minutes": 12,
+      "initialViews": 877
     },
     {
       "title": "愛情的五重奏：情感、身體、智性、靈性與經驗的親密關係",
@@ -1575,10 +1929,13 @@ window.OP_CATALOG = {
       "body": "愛情不是單音，而是情感、身體、智性、靈性與經驗的五重奏。唯有在彼此纏繞、互為支撐的過程中，才能奏響真實而生動的樂章。本文將探討這五種親密關係的樣貌，以及如何在不完美中持續經營愛情的勇氣。",
       "date": "2025-09-03",
       "story": "68ad2718fd89780001072846",
-      "link": "https://vocus.cc/article/68ad2718fd89780001072846",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68ad2718fd89780001072846.webp"
+      "photo": "assets/insight-photos/68ad2718fd89780001072846.webp",
+      "readId": "68ad2718fd89780001072846",
+      "words": 2038,
+      "minutes": 7,
+      "initialViews": 239
     },
     {
       "title": "雙軌制人資，AI時代還走得通嗎？～ 從『雙軌到三維』的新思考",
@@ -1586,10 +1943,13 @@ window.OP_CATALOG = {
       "body": "在AI快速發展的時代，傳統HR的雙軌制職涯路徑已不再適用。本文將探討AI如何衝擊HR職能，並提出「三維職能模型」：流程管理、數據翻譯、人性洞察，作為HR在AI時代的全新定位，協助HR專業人士在AI浪潮中找到新的生存之道。",
       "date": "2025-09-01",
       "story": "68b431a0fd897800019e2ff9",
-      "link": "https://vocus.cc/article/68b431a0fd897800019e2ff9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68b431a0fd897800019e2ff9.webp"
+      "photo": "assets/insight-photos/68b431a0fd897800019e2ff9.webp",
+      "readId": "68b431a0fd897800019e2ff9",
+      "words": 7381,
+      "minutes": 25,
+      "initialViews": 647
     },
     {
       "title": "情侶間『深度連結』的三個方式：高頻分享/模糊邊界/情緒綁定",
@@ -1597,10 +1957,13 @@ window.OP_CATALOG = {
       "body": "愛情的深度連結，不靠華麗誓言，而是三個試煉：一是高頻分享，把日常瑣碎轉化為「我們的世界」；二是模糊邊界，從你的與我的，漸漸拼湊成「我們」；三是情緒綁定，在黑暗裡仍選擇陪伴。若缺乏對等，分享會成為打擾，邊界會變壓迫，情緒甚至淪為枷鎖。愛需要默契與規則，才能在重量裡長出真實。",
       "date": "2025-08-26",
       "story": "68ad0719fd89780001fdda8d",
-      "link": "https://vocus.cc/article/68ad0719fd89780001fdda8d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68ad0719fd89780001fdda8d.webp"
+      "photo": "assets/insight-photos/68ad0719fd89780001fdda8d.webp",
+      "readId": "68ad0719fd89780001fdda8d",
+      "words": 1072,
+      "minutes": 4,
+      "initialViews": 1382
     },
     {
       "title": "商場如戰場：人才招募之『陸海空特』四軍聯合作戰戰略",
@@ -1608,10 +1971,13 @@ window.OP_CATALOG = {
       "body": "招募是聯合作戰：以陸軍近戰、空軍品牌、海軍管道、特戰精準打擊四軍協同，建立因地制宜KPI；新手打底、老手轉顧問、主管當指揮官。空陸海特合擊，才更搶得人才制高點。文化轉型與數據優化。全員參與，共同作戰！",
       "date": "2025-08-25",
       "story": "68abacc2fd89780001a99bc1",
-      "link": "https://vocus.cc/article/68abacc2fd89780001a99bc1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68abacc2fd89780001a99bc1.webp"
+      "photo": "assets/insight-photos/68abacc2fd89780001a99bc1.webp",
+      "readId": "68abacc2fd89780001a99bc1",
+      "words": 3139,
+      "minutes": 11,
+      "initialViews": 806
     },
     {
       "title": "如何建構一個與員工『高度連結』的企業文化：概念 x 實例",
@@ -1619,10 +1985,13 @@ window.OP_CATALOG = {
       "body": "本文探討一家新創公司透過改善公司文化，解決高薪留不住人的問題。文章以「文化金字塔」模型為架構，從環境、行為、資源、信念、價值、身份六個層次分析問題，並提出改善措施，例如翻轉會議流程、設計溝通行為實驗、推動共學計畫、失敗分享日、價值故事庫、身份省察儀式等，最終成功提升員工留任率和歸屬感。",
       "date": "2025-08-22",
       "story": "68a7ff3ffd89780001e13ba9",
-      "link": "https://vocus.cc/article/68a7ff3ffd89780001e13ba9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68a7ff3ffd89780001e13ba9.webp"
+      "photo": "assets/insight-photos/68a7ff3ffd89780001e13ba9.webp",
+      "readId": "68a7ff3ffd89780001e13ba9",
+      "words": 3045,
+      "minutes": 11,
+      "initialViews": 353
     },
     {
       "title": "新創企業主的五種『思考風格』解析",
@@ -1630,10 +1999,13 @@ window.OP_CATALOG = {
       "body": "本文探討新創企業創辦人五種常見的思考風格：教主型、政治型、唱反調型、批判型和學習型，並分析其優缺點及可能導致的結果。文章以情境對話和總結的方式，闡述不同思考風格如何影響公司命運，最後強調學習型思維在新創環境中的重要性。",
       "date": "2025-08-21",
       "story": "68a358e9fd8978000170c1aa",
-      "link": "https://vocus.cc/article/68a358e9fd8978000170c1aa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68a358e9fd8978000170c1aa.webp"
+      "photo": "assets/insight-photos/68a358e9fd8978000170c1aa.webp",
+      "readId": "68a358e9fd8978000170c1aa",
+      "words": 2544,
+      "minutes": 9,
+      "initialViews": 123
     },
     {
       "title": "如何寫好一封『辭職信』",
@@ -1641,10 +2013,13 @@ window.OP_CATALOG = {
       "body": "本文探討撰寫辭職信的技巧，強調「短、穩、乾淨」的原則，避免抱怨或過度誇張。文章提供三種辭職信版本範例（標準版、溫和版、高段位版）及撰寫細節，並點出常見錯誤寫法及應避免的雷區，最後總結體面離職的重要性，如同職場人格的測試，乾淨退場展現個人成熟度與智慧。",
       "date": "2025-08-18",
       "story": "68a2dd25fd897800015cea25",
-      "link": "https://vocus.cc/article/68a2dd25fd897800015cea25",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68a2dd25fd897800015cea25.webp"
+      "photo": "assets/insight-photos/68a2dd25fd897800015cea25.webp",
+      "readId": "68a2dd25fd897800015cea25",
+      "words": 1482,
+      "minutes": 5,
+      "initialViews": 2514
     },
     {
       "title": "『窮心態』的新創主 vs. 『富心態』的新創主",
@@ -1652,10 +2027,13 @@ window.OP_CATALOG = {
       "body": "混創業圈久了，你會開始發現一個很殘酷、卻又很真實的現象：「大方」這兩個字，聽起來像是一種美德，但在不同的新創主手上，它的模樣完全不一樣。 有些人(像窮新創主)，大方得像是在賭命，把最好的東西、最寶貴的時間、最核心的資源，全都不計代價地送出去，只為換來對方一句「你人真好」。",
       "date": "2025-08-12",
       "story": "689b556cfd897800014a029e",
-      "link": "https://vocus.cc/article/689b556cfd897800014a029e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/689b556cfd897800014a029e.webp"
+      "photo": "assets/insight-photos/689b556cfd897800014a029e.webp",
+      "readId": "689b556cfd897800014a029e",
+      "words": 2894,
+      "minutes": 10,
+      "initialViews": 123
     },
     {
       "title": "不要把『銷售（業務）』當作一種工作，而是要當成一種必備的能力【職涯賦能系列】",
@@ -1663,10 +2041,13 @@ window.OP_CATALOG = {
       "body": "本文探討銷售能力的重要性，並以作者自身經驗出發，說明銷售不只是一種職業，更是一種影響他人、促成合作、爭取資源的底層能力。文章中比較了兩種銷售思維：螞蟻型和蜜蜂型，並列出培養銷售能力的六大核心及頂尖銷售的七個共通特質，最後總結銷售能力是職場長期護照的觀點。",
       "date": "2025-08-12",
       "story": "689a0c5bfd89780001064104",
-      "link": "https://vocus.cc/article/689a0c5bfd89780001064104",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/689a0c5bfd89780001064104.webp"
+      "photo": "assets/insight-photos/689a0c5bfd89780001064104.webp",
+      "readId": "689a0c5bfd89780001064104",
+      "words": 3618,
+      "minutes": 13,
+      "initialViews": 357
     },
     {
       "title": "人資儲備幹部必備：15個成長型思維工作模組，助你成為領導級HR",
@@ -1674,10 +2055,13 @@ window.OP_CATALOG = {
       "body": "培養成長型思維是人資儲備幹部提升職涯高度的關鍵。本文提供15個實用的成長型思維工作模組，涵蓋回饋、學習目標設定、挑戰、失敗處理、韌性建立、好奇心、人脈經營、反思、嘗試、觀點多元化以及正面思考等面向，引導人資專業人士從被動執行者轉變為積極的組織變革推動者。",
       "date": "2025-08-08",
       "story": "68960852fd8978000126fb20",
-      "link": "https://vocus.cc/article/68960852fd8978000126fb20",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68960852fd8978000126fb20.webp"
+      "photo": "assets/insight-photos/68960852fd8978000126fb20.webp",
+      "readId": "68960852fd8978000126fb20",
+      "words": 2939,
+      "minutes": 10,
+      "initialViews": 1088
     },
     {
       "title": "委託式領導（Delegative Leadership）深度解析 Part.1：打造能接得住「授權」的中堅戰力",
@@ -1685,10 +2069,13 @@ window.OP_CATALOG = {
       "body": "委託式領導的關鍵在於培養能承接授權的人才，而非僅僅是放手。文章從普魯士軍隊的委託式領導談起，探討現代企業授權的困境，並提出六大策略：情境判斷訓練、責任內化文化、階段式授權、強化橫向影響力、建立委託支援系統和同步調整升遷制度。",
       "date": "2025-08-08",
       "story": "6895f228fd8978000121636f",
-      "link": "https://vocus.cc/article/6895f228fd8978000121636f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6895f228fd8978000121636f.webp"
+      "photo": "assets/insight-photos/6895f228fd8978000121636f.webp",
+      "readId": "6895f228fd8978000121636f",
+      "words": 3743,
+      "minutes": 13,
+      "initialViews": 168
     },
     {
       "title": "Z世代凝視：解讀新世代的沉默語言與職場溝通策略",
@@ -1696,10 +2083,13 @@ window.OP_CATALOG = {
       "body": "Z世代的「凝視」不再是權力的象徵，而是對視覺暴力的抗拒與自我保護機制。本文探討Z世代凝視的成因、類型與其背後的心理學及社會學意涵，並提供管理者與HR如何有效與Z世代溝通的建議。",
       "date": "2025-08-03",
       "story": "688f2063fd89780001eaaf3e",
-      "link": "https://vocus.cc/article/688f2063fd89780001eaaf3e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/688f2063fd89780001eaaf3e.webp"
+      "photo": "assets/insight-photos/688f2063fd89780001eaaf3e.webp",
+      "readId": "688f2063fd89780001eaaf3e",
+      "words": 1908,
+      "minutes": 7,
+      "initialViews": 4636
     },
     {
       "title": "今年是 M型化社會這個重要概念出世的二十週年，您知道這個概念是誰提出的嗎？",
@@ -1707,21 +2097,27 @@ window.OP_CATALOG = {
       "body": "本文探討大前研一《M型社會》提出的社會結構問題，從馬太效應、日本失落的三十年到全球普遍現象，分析中產階級消失、貧富差距擴大、社會流動性降低等議題，並指出M型社會進一步劣化為K型社會的可能性，以及其對社會穩定、個人生活規劃的衝擊。",
       "date": "2025-07-31",
       "story": "688afb1cfd8978000107e34d",
-      "link": "https://vocus.cc/article/688afb1cfd8978000107e34d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/688afb1cfd8978000107e34d.webp"
+      "photo": "assets/insight-photos/688afb1cfd8978000107e34d.webp",
+      "readId": "688afb1cfd8978000107e34d",
+      "words": 2178,
+      "minutes": 8,
+      "initialViews": 843
     },
     {
       "title": "當了『團隊領導』還要自己幹活嗎？《職場政治學：主管系列》",
       "date": "2025-07-26",
-      "link": "https://vocus.cc/article/688433a2fd89780001a79fba",
       "tag": "職場政治學",
       "body": "主管親自做只要半天，交給新人卻得多花一週。哪一種安排才算對團隊負責？\n短期交付和長期接班常常爭用同一段時間。文中從任務分配切入，讓主管檢查自己交出去的是零碎工作，還是連判斷機會、可用資源與犯錯後的支援也一起交給了同事。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/688433a2fd89780001a79fba.webp",
-      "story": "688433a2fd89780001a79fba"
+      "story": "688433a2fd89780001a79fba",
+      "readId": "688433a2fd89780001a79fba",
+      "words": 1933,
+      "minutes": 7,
+      "initialViews": 200
     },
     {
       "title": "HR『身份認同』的危機與轉機：從HR是屬於資方，還是勞方談起",
@@ -1729,10 +2125,13 @@ window.OP_CATALOG = {
       "body": "本文探討HR在企業中的角色定位困境，點出HR常被夾在資方與勞方之間的矛盾處境，並提出HR應扮演「制度設計師」的角色，而非單純的翻譯機或緩衝墊。並以谷歌員工罷工事件為例，說明HR缺乏清晰原則和獨立性時可能面臨的危機。提出HR應建立制度依據、維持一致處理邏輯，以制度設計力提升自身價值，而非討好任何一方。",
       "date": "2025-07-25",
       "story": "68837146fd8978000185884d",
-      "link": "https://vocus.cc/article/68837146fd8978000185884d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68837146fd8978000185884d.webp"
+      "photo": "assets/insight-photos/68837146fd8978000185884d.webp",
+      "readId": "68837146fd8978000185884d",
+      "words": 2458,
+      "minutes": 9,
+      "initialViews": 656
     },
     {
       "title": "月薪達到『十萬』以上的HR，工作的五大特點，妳知道嗎？",
@@ -1740,21 +2139,27 @@ window.OP_CATALOG = {
       "body": "這篇文章探討高薪人資主管的五大特質，並以SMART、RIDE、PREP、5W2H、GRAI等模型說明其工作方法。這些特質包含：定義交付標準、提出解決方案而非僅是問題、結果導向的報告、結構化的知識分享和流程導向的經驗復盤。文章強調，高薪並非來自高強度工作，而是建立在結構化思維和解決問題的能力之上。",
       "date": "2025-07-20",
       "story": "687ce578fd8978000159918b",
-      "link": "https://vocus.cc/article/687ce578fd8978000159918b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/687ce578fd8978000159918b.webp"
+      "photo": "assets/insight-photos/687ce578fd8978000159918b.webp",
+      "readId": "687ce578fd8978000159918b",
+      "words": 2934,
+      "minutes": 10,
+      "initialViews": 15539
     },
     {
       "title": "在職涯路徑上，該如何拿捏「隱私」與「分享」的界線：《職場政治學》系列",
       "date": "2025-07-19",
-      "link": "https://vocus.cc/article/687b9a05fd89780001090a14",
       "tag": "職場政治學",
       "body": "在茶水間說了一句想換工作，隔天主管就問你還願不願意接新案。消息走得比決定還快。\n薪資、職涯打算與私人生活，各自有不同的分享代價。文章談如何替資訊畫界線。開口前可以先問自己，對方需要知道多少，這句話轉到第三個人耳裡又可能怎麼理解？",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/687b9a05fd89780001090a14.webp",
-      "story": "687b9a05fd89780001090a14"
+      "story": "687b9a05fd89780001090a14",
+      "readId": "687b9a05fd89780001090a14",
+      "words": 3348,
+      "minutes": 12,
+      "initialViews": 485
     },
     {
       "title": "『無需金錢』也能激勵團隊的十二項策略：給新創主的實戰指南",
@@ -1762,10 +2167,13 @@ window.OP_CATALOG = {
       "body": "太多新創企業主在初期過度依賴「夢想喊話」，卻忽略了：真正讓人願意留下來的，不是激情，而是制度感與參與感。尤其在沒錢、沒品牌、沒資源的創業初期，你只能靠制度與文化這兩把刀，讓人甘願陪你打仗。",
       "date": "2025-07-14",
       "story": "6874d980fd89780001beab6e",
-      "link": "https://vocus.cc/article/6874d980fd89780001beab6e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6874d980fd89780001beab6e.webp"
+      "photo": "assets/insight-photos/6874d980fd89780001beab6e.webp",
+      "readId": "6874d980fd89780001beab6e",
+      "words": 2098,
+      "minutes": 7,
+      "initialViews": 386
     },
     {
       "title": "人資『工具型分類』之續篇：在刀片型與斧頭型之外，HR的五種工作類型",
@@ -1773,10 +2181,13 @@ window.OP_CATALOG = {
       "body": "今天我們再次從「工具型隱喻」出發，帶你認識另外五種也非常貼近人資實務、更細膩真實的 HR 類型。 也許你不是斧頭型的開路者，也不是刀片型的雕刻師，但你或許是那把被低估卻不可或缺的～人資工具裡的靈魂。",
       "date": "2025-07-13",
       "story": "68327188fd8978000133b526",
-      "link": "https://vocus.cc/article/68327188fd8978000133b526",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68327188fd8978000133b526.webp"
+      "photo": "assets/insight-photos/68327188fd8978000133b526.webp",
+      "readId": "68327188fd8978000133b526",
+      "words": 1383,
+      "minutes": 5,
+      "initialViews": 174
     },
     {
       "title": "自我職涯『慢性毒素』：13個你以為沒錯，卻正在拖垮你的職場思維",
@@ -1784,10 +2195,13 @@ window.OP_CATALOG = {
       "body": "職涯發展常面臨隱性陷阱，例如盲目忠誠、自我懷疑、無聲努力等，這些錯誤看似美德，實則慢性毒素，影響個人發展。本文列出13種常見職涯慢性毒素，並提供修正策略，協助讀者建立職涯修復計畫，逐步改善，提升職涯發展。",
       "date": "2025-07-12",
       "story": "6872685ffd897800013486a6",
-      "link": "https://vocus.cc/article/6872685ffd897800013486a6",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6872685ffd897800013486a6.webp"
+      "photo": "assets/insight-photos/6872685ffd897800013486a6.webp",
+      "readId": "6872685ffd897800013486a6",
+      "words": 2672,
+      "minutes": 9,
+      "initialViews": 346
     },
     {
       "title": "當我們在談 HR 時，你是「刀片型 HR」，還是「斧頭型 HR」？",
@@ -1795,10 +2209,13 @@ window.OP_CATALOG = {
       "body": "今天我們從工具的視角來談 HR。 有些 HR 細膩如刀片，精準、敏感、 處理細節毫不馬虎；有人強勢如斧頭，果決、有力、能在混亂中開路。 這不是在貼標籤，而是要讓你思考：你現在的特質，是否被用在正確的場域？",
       "date": "2025-07-12",
       "story": "6871d0bafd897800010a933c",
-      "link": "https://vocus.cc/article/6871d0bafd897800010a933c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6871d0bafd897800010a933c.webp"
+      "photo": "assets/insight-photos/6871d0bafd897800010a933c.webp",
+      "readId": "6871d0bafd897800010a933c",
+      "words": 1070,
+      "minutes": 4,
+      "initialViews": 138
     },
     {
       "title": "一個工作者應有的三個『價值金三角：從時間到品質的進化路徑",
@@ -1806,10 +2223,13 @@ window.OP_CATALOG = {
       "body": "在組織裡，一個人的價值常被壓縮成KPI、報表或產能數據。但從人資與組織行為的視角來看，真正優秀的工作者，但是我覺得每位工作者其實都應該內建三種價值維度：勞動價值、專業價值、情緒價值。 這三者並非彼此取代，而是逐步疊加、相輔相成—它們構成了現代職場的「價值金字塔」。",
       "date": "2025-07-11",
       "story": "686f615afd897800018a95f7",
-      "link": "https://vocus.cc/article/686f615afd897800018a95f7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/686f615afd897800018a95f7.webp"
+      "photo": "assets/insight-photos/686f615afd897800018a95f7.webp",
+      "readId": "686f615afd897800018a95f7",
+      "words": 1151,
+      "minutes": 4,
+      "initialViews": 215
     },
     {
       "title": "如何改善四種『倦怠型』HR：從燃燒自己到重建自我",
@@ -1817,10 +2237,13 @@ window.OP_CATALOG = {
       "body": "這篇文章探討HR 的倦怠類型，並提供改善方法。文章分析了四種類型：過度付出型、過度執行型、過度追求型和過度思考型，並針對每種類型提出問題根源與進階對策，協助HR 釐清倦怠原因，尋求平衡，避免身心俱疲。",
       "date": "2025-07-11",
       "story": "6870d63ffd89780001d99527",
-      "link": "https://vocus.cc/article/6870d63ffd89780001d99527",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6870d63ffd89780001d99527.webp"
+      "photo": "assets/insight-photos/6870d63ffd89780001d99527.webp",
+      "readId": "6870d63ffd89780001d99527",
+      "words": 1949,
+      "minutes": 7,
+      "initialViews": 1006
     },
     {
       "title": "HR還是_越陳越香_的職類嗎？",
@@ -1828,10 +2251,13 @@ window.OP_CATALOG = {
       "body": "「資歷是時間給的，價值是社會給的。HR若要越老越香，必須學會讓世界聞到你。」 我最近開始在思考：在AI的時代，HR 還是屬於那種我們之前認知的『資歷越深』越有價值，也就是說越陳越香的『職類』嗎？ 這個問題，乍聽之下像是我種中年HR的自我質疑，但其實是一個很值得認真追問一下的主題。",
       "date": "2025-07-08",
       "story": "686d104dfd89780001cce33a",
-      "link": "https://vocus.cc/article/686d104dfd89780001cce33a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/686d104dfd89780001cce33a.webp"
+      "photo": "assets/insight-photos/686d104dfd89780001cce33a.webp",
+      "readId": "686d104dfd89780001cce33a",
+      "words": 1594,
+      "minutes": 6,
+      "initialViews": 757
     },
     {
       "title": "知名未來學家 凱文．凱利對 AI時代『人力資源』的六大預測 ～ 從 IBM 預備縮編HR部門 談起",
@@ -1839,10 +2265,13 @@ window.OP_CATALOG = {
       "body": "一場組織生態的深度重構，從人資部門開始 2025年的稍早 IBM正式宣佈：未來幾年內，大約30%的人力資源職能將被AI取代，新進人資職位將不再補人，而是直接用AI接手。 這不是一句噱頭，而是發生在全球最老牌科技巨頭身上的現實重構。這也讓全球HR們從原本對AI的「模糊好奇」，變成了「真實恐懼」：",
       "date": "2025-07-06",
       "story": "68689c27fd89780001c66bfe",
-      "link": "https://vocus.cc/article/68689c27fd89780001c66bfe",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68689c27fd89780001c66bfe.webp"
+      "photo": "assets/insight-photos/68689c27fd89780001c66bfe.webp",
+      "readId": "68689c27fd89780001c66bfe",
+      "words": 3250,
+      "minutes": 11,
+      "initialViews": 1975
     },
     {
       "title": "給年輕 HR 夥伴的十二個職涯建議",
@@ -1850,21 +2279,27 @@ window.OP_CATALOG = {
       "body": "太多人以為HR只是行政，但其實這行超前線。你不是打雜小螺絲，而是組織內的人才工程師、文化推手、制度翻譯者。年輕HR該做的不是等升遷，而是創造價值、讓人非你不可。#年輕HR #人資職涯 #成為不可取代的HR",
       "date": "2025-07-05",
       "story": "68689316fd89780001c40abb",
-      "link": "https://vocus.cc/article/68689316fd89780001c40abb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68689316fd89780001c40abb.webp"
+      "photo": "assets/insight-photos/68689316fd89780001c40abb.webp",
+      "readId": "68689316fd89780001c40abb",
+      "words": 2714,
+      "minutes": 10,
+      "initialViews": 1360
     },
     {
       "title": "HR如何回應『不尊重HR』的主管 ～ 經典十二句應對語",
       "date": "2025-07-01",
-      "link": "https://vocus.cc/article/6863fcf1fd897800014e0de2",
       "tag": "職場政治學",
       "body": "調薪制度才講到一半，部門主管當眾嘲諷人資。下一句話，會決定大家繼續談制度還是開始看戲。\n作者提供十二種回應方式。實際演練時，可以先把對制度的合理疑問與對個人的冒犯拆開，替前者留出討論空間，也讓後者有清楚的界線。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6863fcf1fd897800014e0de2.webp",
-      "story": "6863fcf1fd897800014e0de2"
+      "story": "6863fcf1fd897800014e0de2",
+      "readId": "6863fcf1fd897800014e0de2",
+      "words": 2038,
+      "minutes": 7,
+      "initialViews": 13242
     },
     {
       "title": "HR要如何應對『難搞』的同仁？",
@@ -1872,10 +2307,13 @@ window.OP_CATALOG = {
       "body": "～ 難搞的也許不是某個人，而是制度漏洞養出來的某種任性。 曾經聽一位資深HR主管語重心長地說：「一個難搞員工的出現，往往不是偶然，而是組織的某些盲區成就了他。」這句話讓我印象極深。 你以為HR是在「處理人」，其實我們真正要處理的是：人背後的組織系統與權力生態。",
       "date": "2025-06-30",
       "story": "6861739bfd89780001c409d4",
-      "link": "https://vocus.cc/article/6861739bfd89780001c409d4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6861739bfd89780001c409d4.webp"
+      "photo": "assets/insight-photos/6861739bfd89780001c409d4.webp",
+      "readId": "6861739bfd89780001c409d4",
+      "words": 1729,
+      "minutes": 6,
+      "initialViews": 301
     },
     {
       "title": "悼蔡瀾先生：一個時代的風雅謝幕",
@@ -1883,10 +2321,13 @@ window.OP_CATALOG = {
       "body": "悼蔡瀾先生：一個時代的風雅謝幕 有人說，蔡瀾先生走了，港味也走了一部分。 但我更想說，走的是一種敢講真話、有趣靈魂、灑脫人間的存在方式：我們這一代，還來不及活成那樣，他已經瀟灑轉身了。 他不是老派紳士，而是自由靈魂的代言人 蔡瀾這個名字，在不同世代人心中代表的東西，或許不太一樣。",
       "date": "2025-06-28",
       "story": "685fc9d4fd8978000174f0d7",
-      "link": "https://vocus.cc/article/685fc9d4fd8978000174f0d7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685fc9d4fd8978000174f0d7.webp"
+      "photo": "assets/insight-photos/685fc9d4fd8978000174f0d7.webp",
+      "readId": "685fc9d4fd8978000174f0d7",
+      "words": 1180,
+      "minutes": 4,
+      "initialViews": 120
     },
     {
       "title": "您知道HR要很會『裝』嗎？Part.1",
@@ -1894,10 +2335,13 @@ window.OP_CATALOG = {
       "body": "但我們說的『裝』不是一種單純的表面功夫，而是一種高級的場面調度能力。 在 HR 的工作日常中，所謂的「裝」，不是虛偽，也不是討好，而是一種角色掌握感與情境敏銳度。它不是拿來欺騙別人的，而是用來穩住節奏、精準溝通、避免誤判的職業成熟表現。",
       "date": "2025-06-28",
       "story": "685f96defd897800015f64c1",
-      "link": "https://vocus.cc/article/685f96defd897800015f64c1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685f96defd897800015f64c1.webp"
+      "photo": "assets/insight-photos/685f96defd897800015f64c1.webp",
+      "readId": "685f96defd897800015f64c1",
+      "words": 1604,
+      "minutes": 6,
+      "initialViews": 1168
     },
     {
       "title": "除了『固定型思維』外，你更要避免的是『錯導型思維 』",
@@ -1905,10 +2349,13 @@ window.OP_CATALOG = {
       "body": "錯導型思維不是情緒問題，是思維路徑出現誤導。錯導型思維也不是一次偶發錯判，而是你慣性錯解現實的「內建邏輯病毒」。 隨著『固定型思維 vs.成長型思維』這個認知對比越來越被大眾所熟知，現在許多職場人陷入瓶頸時，常常容易輕易歸因為於「我是不是太有固定型思維」",
       "date": "2025-06-27",
       "story": "685e210afd897800011b2283",
-      "link": "https://vocus.cc/article/685e210afd897800011b2283",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685e210afd897800011b2283.webp"
+      "photo": "assets/insight-photos/685e210afd897800011b2283.webp",
+      "readId": "685e210afd897800011b2283",
+      "words": 3374,
+      "minutes": 12,
+      "initialViews": 1153
     },
     {
       "title": "日本 team Lab ：將『科技與藝術』交融的界線模糊者",
@@ -1916,10 +2363,13 @@ window.OP_CATALOG = {
       "body": "teamLab是一個日本跨領域創意集團，以其沉浸式互動藝術聞名全球。本文探討teamLab的藝術理念、商業模式、主要據點及重要性，說明其如何透過科技與空間設計，創造獨特的群體沉浸式體驗，並重新定義觀展的意義。",
       "date": "2025-06-26",
       "story": "685cf5dffd89780001e1f93e",
-      "link": "https://vocus.cc/article/685cf5dffd89780001e1f93e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685cf5dffd89780001e1f93e.webp"
+      "photo": "assets/insight-photos/685cf5dffd89780001e1f93e.webp",
+      "readId": "685cf5dffd89780001e1f93e",
+      "words": 1296,
+      "minutes": 5,
+      "initialViews": 233
     },
     {
       "title": "從「安靜離職」到「安靜蓬勃」的職場描述幻術：我們是否一直在被標題牽著走？",
@@ -1927,10 +2377,13 @@ window.OP_CATALOG = {
       "body": "本文探討近年來職場流行語「安靜離職」、「大聲離職」、「安靜蓬勃」的現象，並批判其背後的企業操控與個人麻痺。作者認為，這些詞彙並非解決方案，而是將問題個人化的政治話術。真正的解決方法應著重於企業制度改革，例如重新設計職位結構、建立心理安全空間，以及重視行動管理。",
       "date": "2025-06-26",
       "story": "684c4cb5fd89780001f4ebfb",
-      "link": "https://vocus.cc/article/684c4cb5fd89780001f4ebfb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/684c4cb5fd89780001f4ebfb.webp"
+      "photo": "assets/insight-photos/684c4cb5fd89780001f4ebfb.webp",
+      "readId": "684c4cb5fd89780001f4ebfb",
+      "words": 2333,
+      "minutes": 8,
+      "initialViews": 483
     },
     {
       "title": "優質女性想要『連結』到優質高資產男性的十種方法",
@@ -1938,10 +2391,13 @@ window.OP_CATALOG = {
       "body": "這個主題的核心問題其實：不是「怎麼讓他看到我」，而是「怎麼讓我在他的世界裡自然地出現，並被標記為同一圈層的人」。",
       "date": "2025-06-24",
       "story": "685aaea0fd8978000173e921",
-      "link": "https://vocus.cc/article/685aaea0fd8978000173e921",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685aaea0fd8978000173e921.webp"
+      "photo": "assets/insight-photos/685aaea0fd8978000173e921.webp",
+      "readId": "685aaea0fd8978000173e921",
+      "words": 1629,
+      "minutes": 6,
+      "initialViews": 193
     },
     {
       "title": "為什麼 只有『女性』成長團體，沒有『男性』成長團體",
@@ -1949,10 +2405,13 @@ window.OP_CATALOG = {
       "body": "本文探討男性在社會中普遍存在的五種傷痕：情緒壓抑、父職缺席、競爭性結構、失語文化以及社會商業結構的冷落，並呼籲建立一個安全場域，讓男性能坦誠面對自身情緒與需求，促進性別平權。",
       "date": "2025-06-24",
       "story": "685a745dfd897800016816c7",
-      "link": "https://vocus.cc/article/685a745dfd897800016816c7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685a745dfd897800016816c7.webp"
+      "photo": "assets/insight-photos/685a745dfd897800016816c7.webp",
+      "readId": "685a745dfd897800016816c7",
+      "words": 2247,
+      "minutes": 8,
+      "initialViews": 252
     },
     {
       "title": "『求才端找不到人、求職端找不到工作』臺灣求職市場的黑暗摸索：世安哥的十個深度幻想推論",
@@ -1960,10 +2419,13 @@ window.OP_CATALOG = {
       "body": "世安哥的十個深度幻想——為什麼企業找不到人，求職者也找不到工作？ 你以為是市場不好，我懷疑這是個系統性的幻覺。 從技能錯位到薪資幻覺，從職涯指引失能到招募流程黑箱， 十個問題，一個比一個像現代職場的荒謬劇場。",
       "date": "2025-06-20",
       "story": "685500eafd89780001632ff4",
-      "link": "https://vocus.cc/article/685500eafd89780001632ff4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/685500eafd89780001632ff4.webp"
+      "photo": "assets/insight-photos/685500eafd89780001632ff4.webp",
+      "readId": "685500eafd89780001632ff4",
+      "words": 3933,
+      "minutes": 14,
+      "initialViews": 459
     },
     {
       "title": "『真外商 vs 假外商』：不是外商一定比較香，而是假外商，往往很傷人",
@@ -1971,10 +2433,13 @@ window.OP_CATALOG = {
       "body": "好，這篇文章不寫給老闆、不寫給HR，而是寫給正在找工作的你—那些正盯著人力銀行上標榜「外商文化」、「年薪百萬」、「扁平組織」的JD的人。 拜託，等一下喔 在你投履歷前，先看完這篇 真外商 vs 假外商 你以為進的是國際職場，結果走進一間高壓工廠，只是招牌寫了幾個英文字母。",
       "date": "2025-06-14",
       "story": "684cf302fd8978000111938f",
-      "link": "https://vocus.cc/article/684cf302fd8978000111938f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/684cf302fd8978000111938f.webp"
+      "photo": "assets/insight-photos/684cf302fd8978000111938f.webp",
+      "readId": "684cf302fd8978000111938f",
+      "words": 1564,
+      "minutes": 6,
+      "initialViews": 402
     },
     {
       "title": "愛欲與性慾：兩種飢餓，兩種愛",
@@ -1982,10 +2447,13 @@ window.OP_CATALOG = {
       "body": "愛欲與性慾的差異，從身體到靈魂的渴望；探討現代人如何將性慾誤認為愛，以及如何尋找真正的愛欲與歸屬。",
       "date": "2025-06-14",
       "story": "684c4cb8fd89780001f4ec66",
-      "link": "https://vocus.cc/article/684c4cb8fd89780001f4ec66",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/684c4cb8fd89780001f4ec66.webp"
+      "photo": "assets/insight-photos/684c4cb8fd89780001f4ec66.webp",
+      "readId": "684c4cb8fd89780001f4ec66",
+      "words": 1360,
+      "minutes": 5,
+      "initialViews": 1086
     },
     {
       "title": "『垃圾食物』與『垃圾視頻』：一段從滑手機滑出來的自省",
@@ -1993,10 +2461,13 @@ window.OP_CATALOG = {
       "body": "現代人容易沉迷短影片和垃圾食物，作者分享自身經驗，說明這些行為如何佔據時間並影響生活，以及如何透過小改變找回自主性，並重新審視自己的生活選擇。",
       "date": "2025-06-08",
       "story": "684556affd89780001ee47d7",
-      "link": "https://vocus.cc/article/684556affd89780001ee47d7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/684556affd89780001ee47d7.webp"
+      "photo": "assets/insight-photos/684556affd89780001ee47d7.webp",
+      "readId": "684556affd89780001ee47d7",
+      "words": 1128,
+      "minutes": 4,
+      "initialViews": 86
     },
     {
       "title": "『講師/顧問』經營個人品牌的三大面向解析 ─ 好感、主張與轉化之間的策略平衡術",
@@ -2004,21 +2475,27 @@ window.OP_CATALOG = {
       "body": "本篇文章解析講師顧問經營個人品牌的三大面向：個人好感形象、議題觀點輸出、專業效應轉化，並區辨品牌與口碑的三大差異。強調現代講師不僅要有專業，更需設計被看見、被理解與被信任的完整路徑，才能在競爭激烈的市場中突圍。",
       "date": "2025-06-06",
       "story": "6842a399fd897800016dc701",
-      "link": "https://vocus.cc/article/6842a399fd897800016dc701",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6842a399fd897800016dc701.webp"
+      "photo": "assets/insight-photos/6842a399fd897800016dc701.webp",
+      "readId": "6842a399fd897800016dc701",
+      "words": 3263,
+      "minutes": 11,
+      "initialViews": 243
     },
     {
       "title": "培養『同理心』的最佳模式：閱讀具有『上帝視角』的小說 ～ AI時代的職場政治最佳讀本",
       "date": "2025-06-05",
-      "link": "https://vocus.cc/article/683de475fd89780001dc09ec",
       "tag": "職場政治學",
       "body": "同一場衝突，如果能輪流讀到主管、同事和客戶的內心獨白，你還會做出相同判斷嗎？\n全知視角的小說讓讀者同時掌握角色彼此不知道的事。把這種讀法帶回會議，先列出每個人手裡的資訊與顧慮，再挑一個最容易誤判的地方，找當事人核對。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/683de475fd89780001dc09ec.webp",
-      "story": "683de475fd89780001dc09ec"
+      "story": "683de475fd89780001dc09ec",
+      "readId": "683de475fd89780001dc09ec",
+      "words": 3928,
+      "minutes": 14,
+      "initialViews": 737
     },
     {
       "title": "解析新進HR夥伴的『社交性學習偏誤』～ 技術力之外，我們也需要穩穩的專業根基",
@@ -2026,10 +2503,13 @@ window.OP_CATALOG = {
       "body": "許多新進HR夥伴追求能見度高的技能，卻可能忽略核心人資管理專業。本文探討HRBP所需紮實根基，並提出培養學習節奏的建議，包含平衡工具使用與制度理解、向資深HR請教、從「被需要」的角度設計能力養成等，強調紮實的制度知識、人性理解、策略敏感度與溝通耐心在HR專業中的重要性。",
       "date": "2025-06-03",
       "story": "683e7dd3fd89780001f6addb",
-      "link": "https://vocus.cc/article/683e7dd3fd89780001f6addb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/683e7dd3fd89780001f6addb.webp"
+      "photo": "assets/insight-photos/683e7dd3fd89780001f6addb.webp",
+      "readId": "683e7dd3fd89780001f6addb",
+      "words": 1733,
+      "minutes": 6,
+      "initialViews": 69
     },
     {
       "title": "純粹的陪伴：愛情的最高境界，不是解決問題，而是與你並肩",
@@ -2037,10 +2517,13 @@ window.OP_CATALOG = {
       "body": "在愛情及親密關係中，純粹的陪伴是最高等級的親密，它不評價、不說教、不施壓，只是靜靜地陪伴對方走過情緒風暴。這篇文章探討純粹陪伴的內涵、重要性及其背後的哲學和心理學基礎，並分析常見的質疑，最後點出它與情緒劫持式安慰的差異，強調其價值在於尊重對方的感受和情緒節奏。",
       "date": "2025-06-03",
       "story": "683e435efd89780001e87976",
-      "link": "https://vocus.cc/article/683e435efd89780001e87976",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/683e435efd89780001e87976.webp"
+      "photo": "assets/insight-photos/683e435efd89780001e87976.webp",
+      "readId": "683e435efd89780001e87976",
+      "words": 1483,
+      "minutes": 5,
+      "initialViews": 6696
     },
     {
       "title": "嫉妒，為什麼是一個人心靈成熟度的檢測儀【職場動力學】",
@@ -2048,10 +2531,13 @@ window.OP_CATALOG = {
       "body": "嫉妒，是你被壓抑的夢想在求救 你不會嫉妒林志玲，也不會對郭台銘眼紅， 但你會嫉妒那個和你條件差不多的同事，怎麼突然升遷、變瘦、還飛峇里島？ 因為越像我們的人，越容易讓我們產生比較焦慮。 因為她的成功，剛好卡在我們還沒抵達的那一格。 但其實，嫉妒不是壞情緒，它只是你心中未竟願望的警報器。",
       "date": "2025-05-27",
       "story": "68354dd3fd89780001cd5421",
-      "link": "https://vocus.cc/article/68354dd3fd89780001cd5421",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68354dd3fd89780001cd5421.webp"
+      "photo": "assets/insight-photos/68354dd3fd89780001cd5421.webp",
+      "readId": "68354dd3fd89780001cd5421",
+      "words": 3887,
+      "minutes": 13,
+      "initialViews": 368
     },
     {
       "title": "「我只對親近的人發脾氣」 －這不是愛，而是一種慣性傷害。",
@@ -2059,10 +2545,13 @@ window.OP_CATALOG = {
       "body": "＃一點小小的自省 你也說過上面這句話嗎？ 還是你也曾在關係裡一遍遍聽見？ 它常被包裝成一種真誠的表白， 像是在說：「因為我信任你，所以我不偽裝。」 但事實上，這句話更像是： 「我知道你不會走，所以我才敢傷你。」",
       "date": "2025-05-26",
       "story": "68345530fd89780001a0e17c",
-      "link": "https://vocus.cc/article/68345530fd89780001a0e17c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68345530fd89780001a0e17c.webp"
+      "photo": "assets/insight-photos/68345530fd89780001a0e17c.webp",
+      "readId": "68345530fd89780001a0e17c",
+      "words": 267,
+      "minutes": 1,
+      "initialViews": 206
     },
     {
       "title": "愛的教練：她用GROW模式教會了他如何去愛",
@@ -2070,10 +2559,13 @@ window.OP_CATALOG = {
       "body": "不是每段戀愛都只是你情我願，有些關係，其實是一場精緻而耐心的教練課程。 他從來沒想過，有一天自己會遇上一個這樣的女孩——她不是急著要被愛的情人，而是默默引導他學會怎麼去愛的「教練」。",
       "date": "2025-05-26",
       "story": "6833e19afd89780001833230",
-      "link": "https://vocus.cc/article/6833e19afd89780001833230",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6833e19afd89780001833230.webp"
+      "photo": "assets/insight-photos/6833e19afd89780001833230.webp",
+      "readId": "6833e19afd89780001833230",
+      "words": 1344,
+      "minutes": 5,
+      "initialViews": 305
     },
     {
       "title": "『錯誤』是一所學校：在『理論』教不會、『實踐』學不夠的地方，我們從跌倒中長大",
@@ -2081,10 +2573,13 @@ window.OP_CATALOG = {
       "body": "這篇文章從神經科學、社會學與企業實務三大面向，深度剖析「從錯誤中學習」的本質與價值。作者指出，錯誤觸發情緒與認知轉化，是最有效的學習來源，遠勝理論與實踐。文章同時批判東亞社會的「懲錯文化」，導致組織無法健康面對失敗，阻礙創新與成長。",
       "date": "2025-05-25",
       "story": "68327188fd8978000133b53d",
-      "link": "https://vocus.cc/article/68327188fd8978000133b53d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68327188fd8978000133b53d.webp"
+      "photo": "assets/insight-photos/68327188fd8978000133b53d.webp",
+      "readId": "68327188fd8978000133b53d",
+      "words": 4421,
+      "minutes": 15,
+      "initialViews": 302
     },
     {
       "title": "何謂『空船效應』：關於責任歸屬的心理盲區",
@@ -2092,10 +2587,13 @@ window.OP_CATALOG = {
       "body": "太多人以為，脾氣爆發是個性問題，其實是一種錯誤的責任投射。你不是真的生氣，而是潛意識裡需要有一個「該負責的人」。 這正是「空船效應」在心理層面最殘酷的揭露—當我們看不到「誰該負責」時，就會變得出奇冷靜。今天，我們就從這個來自莊子的古老寓言開始，拆解一個橫跨哲學、心理學、組織管理與人性戰場的經典效應",
       "date": "2025-05-22",
       "story": "682f338ffd89780001d17edd",
-      "link": "https://vocus.cc/article/682f338ffd89780001d17edd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/682f338ffd89780001d17edd.webp"
+      "photo": "assets/insight-photos/682f338ffd89780001d17edd.webp",
+      "readId": "682f338ffd89780001d17edd",
+      "words": 2719,
+      "minutes": 10,
+      "initialViews": 3288
     },
     {
       "title": "近年來我看過談『新世代管理』最有感的一本新書：《 這樣管理Z世代 》",
@@ -2103,21 +2601,27 @@ window.OP_CATALOG = {
       "body": "這代人怎麼越帶越難帶？你不是不夠努力，只是努力錯方向 你有沒有過這種經驗？ 面對一個剛畢業的Z世代新人，交代一件事，他安靜點頭，但事後卻完全沒照你想的做；你問他有沒有問題，他說「沒有啊」，最後卻發現一堆細節漏洞；你忍不住碎念，他回你一句「喔我以為你不在意這個」— 這一瞬間你不是生氣，是心累。然後",
       "date": "2025-05-21",
       "story": "682d617ffd897800016b3a5b",
-      "link": "https://vocus.cc/article/682d617ffd897800016b3a5b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/682d617ffd897800016b3a5b.webp"
+      "photo": "assets/insight-photos/682d617ffd897800016b3a5b.webp",
+      "readId": "682d617ffd897800016b3a5b",
+      "words": 3472,
+      "minutes": 12,
+      "initialViews": 480
     },
     {
       "title": "下屬力：職場中最被忽略的致勝關鍵【職場政治學】",
       "date": "2025-05-19",
-      "link": "https://vocus.cc/article/682ac613fd897800013fb447",
       "tag": "職場政治學",
       "body": "主管還沒意識到事情可能失控，你先看到風險。這時該補位、預警，還是請他做選擇？\n作者談部屬如何讀懂主管、轉譯需求並維持合作關係。真正棘手的時刻，往往是你知道上面不愛聽，底下又不能再等。讀完可練習把壞消息連同可選方案一起帶上桌。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/682ac613fd897800013fb447.webp",
-      "story": "682ac613fd897800013fb447"
+      "story": "682ac613fd897800013fb447",
+      "readId": "682ac613fd897800013fb447",
+      "words": 4705,
+      "minutes": 16,
+      "initialViews": 568
     },
     {
       "title": "小週末最美的一道風景：導師團～年輕HR的職場師傅",
@@ -2125,10 +2629,13 @@ window.OP_CATALOG = {
       "body": "初入職場，尤其在人資領域，擁有導師是莫大的幸運。本文分享小週末導師團如何幫助年輕HR克服迷惘，從高壓力低迴饋的困境中成長，並提供真實案例佐證導師制度的價值，最後點出導師的重要性在於看見、聽見並相信學員，陪他們走過職涯迷惘。",
       "date": "2025-05-17",
       "story": "682834d5fd89780001bf5db3",
-      "link": "https://vocus.cc/article/682834d5fd89780001bf5db3",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/682834d5fd89780001bf5db3.webp"
+      "photo": "assets/insight-photos/682834d5fd89780001bf5db3.webp",
+      "readId": "682834d5fd89780001bf5db3",
+      "words": 1733,
+      "minutes": 6,
+      "initialViews": 263
     },
     {
       "title": "該不該建置『求職者黑名單』資料庫呢？",
@@ -2136,10 +2643,13 @@ window.OP_CATALOG = {
       "body": "「人資工作者力量的匯集：不該是用來關掉求職者人生的機會之門，而該是創造讓求職者，再嘗試提升自我一次的可能性。」 近日再次看到有HR夥伴在小週末群組上倡議建置『求職者黑名單資料庫』，對於這件事十幾年來至少有夥伴建議過我五次，我之前曾私下分享過我的看法，這次我想公開來跟大家說明，也歡迎人資夥伴討論賜教",
       "date": "2025-05-15",
       "story": "6825c261fd89780001f35ae4",
-      "link": "https://vocus.cc/article/6825c261fd89780001f35ae4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6825c261fd89780001f35ae4.webp"
+      "photo": "assets/insight-photos/6825c261fd89780001f35ae4.webp",
+      "readId": "6825c261fd89780001f35ae4",
+      "words": 1457,
+      "minutes": 5,
+      "initialViews": 166
     },
     {
       "title": "＃給想轉職HR的你/妳",
@@ -2147,10 +2657,13 @@ window.OP_CATALOG = {
       "body": "想轉職到HR領域？本文深入剖析HR工作的真實樣貌，不僅點出迷思，更揭露其挑戰與成就。從人性洞察力、系統思維到專業技能，帶你瞭解HR的關鍵要素，並判斷自己是否適合這條不炫目卻深刻的職涯道路。",
       "date": "2025-05-14",
       "story": "68246387fd89780001a0f59d",
-      "link": "https://vocus.cc/article/68246387fd89780001a0f59d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68246387fd89780001a0f59d.webp"
+      "photo": "assets/insight-photos/68246387fd89780001a0f59d.webp",
+      "readId": "68246387fd89780001a0f59d",
+      "words": 1146,
+      "minutes": 4,
+      "initialViews": 153
     },
     {
       "title": "藝術的舞台，資本的演員 ~ 台北 當代 藝術博會 ~ 一場將『藝術馴化』的文化市集",
@@ -2158,10 +2671,13 @@ window.OP_CATALOG = {
       "body": "從西方馬克思主義和後現代主義的視角批判臺北當代藝術博覽會，指出其展覽設計如何反映資本邏輯，並將藝術轉化為富裕階級的文化消費品。文章分析展區劃分、青年藝術家困境、科技主題展覽的娛樂化以及藏家群體的階級屬性，揭示藝術如何成為可打卡、可複製的風格檔案，以及觀眾如何被納入商品化流程。",
       "date": "2025-05-11",
       "story": "68203d8cfd897800018bc75d",
-      "link": "https://vocus.cc/article/68203d8cfd897800018bc75d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68203d8cfd897800018bc75d.webp"
+      "photo": "assets/insight-photos/68203d8cfd897800018bc75d.webp",
+      "readId": "68203d8cfd897800018bc75d",
+      "words": 5456,
+      "minutes": 19,
+      "initialViews": 117
     },
     {
       "title": "人資/人妻/ 人母，三種角色一個身體：讓我們疼惜HR媽媽～她們從沒說出口的累",
@@ -2169,32 +2685,41 @@ window.OP_CATALOG = {
       "body": "這篇文章探討了身兼人資專業者、妻子與母親角色的女性（HR媽媽）所面臨的困境，她們在職場和家庭間蠟燭兩頭燒，承受巨大的壓力與挑戰。文章點出職場制度、社會觀念及伴侶理解等面向的問題，呼籲社會給予HR媽媽更多理解、支持與改變現狀。",
       "date": "2025-05-10",
       "story": "681ec5b9fd89780001429a17",
-      "link": "https://vocus.cc/article/681ec5b9fd89780001429a17",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/681ec5b9fd89780001429a17.webp"
+      "photo": "assets/insight-photos/681ec5b9fd89780001429a17.webp",
+      "readId": "681ec5b9fd89780001429a17",
+      "words": 1798,
+      "minutes": 6,
+      "initialViews": 220
     },
     {
       "title": "『職場PUA』高手常用的12種手法 ～【職場政治學】",
       "date": "2025-05-08",
-      "link": "https://vocus.cc/article/681b9af9fd89780001549ec2",
       "tag": "職場政治學",
       "body": "每次聽完主管的稱讚，你都得多接一份工作。拒絕一次，連過去的努力都遭到質疑。\n文章整理職場操控常見的十二種手法。比起憑一句話判斷一個人，值得觀察的是長期模式，尤其是當你提出不同意見時，對方是否仍願意談條件、尊重你的選擇。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/681b9af9fd89780001549ec2.webp",
-      "story": "681b9af9fd89780001549ec2"
+      "story": "681b9af9fd89780001549ec2",
+      "readId": "681b9af9fd89780001549ec2",
+      "words": 4323,
+      "minutes": 15,
+      "initialViews": 1250
     },
     {
       "title": "職場政治學之《裝傻力》：這不是笨，而是深謀遠慮的自保策略",
       "date": "2025-05-07",
-      "link": "https://vocus.cc/article/681a2dfafd8978000101cf0b",
       "tag": "職場政治學",
       "body": "看懂會議裡的暗示，是否就得當場替大家說破？\n「裝傻」考驗的是時機與分寸。有人想借你的嘴傳話，有人試探你願不願意表態。讀這篇文章時，不妨分清哪些事可以暫緩回應，哪些關係到自己的責任，必須當場問清楚。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/681a2dfafd8978000101cf0b.webp",
-      "story": "681a2dfafd8978000101cf0b"
+      "story": "681a2dfafd8978000101cf0b",
+      "readId": "681a2dfafd8978000101cf0b",
+      "words": 2673,
+      "minutes": 9,
+      "initialViews": 1149
     },
     {
       "title": "所謂人的差距，追根究底其實是『認知』的差距",
@@ -2202,10 +2727,13 @@ window.OP_CATALOG = {
       "body": "這篇文章探討「認知」在現代社會中的重要性，指出努力不代表成功，正確的認知與方向更為關鍵。文章以職場困境、教育體系、認知錯位等面向深入分析，並提供建立反思日誌、與異溫層互動、參與長時間討論等建議，幫助讀者提升認知，避免被時代淘汰。",
       "date": "2025-05-05",
       "story": "681877bbfd89780001d06b97",
-      "link": "https://vocus.cc/article/681877bbfd89780001d06b97",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/681877bbfd89780001d06b97.webp"
+      "photo": "assets/insight-photos/681877bbfd89780001d06b97.webp",
+      "readId": "681877bbfd89780001d06b97",
+      "words": 2466,
+      "minutes": 9,
+      "initialViews": 2003
     },
     {
       "title": "清水模：一種嚴肅的建築詩意",
@@ -2213,10 +2741,13 @@ window.OP_CATALOG = {
       "body": "清水模建築兼具美學與技術的挑戰，是建築界的赤裸詩。本文探討清水模的起源、設計理念、施工難度及材料創新，並比較其與粉刷牆面的差異，闡述清水模建築的真實與勇敢。",
       "date": "2025-05-05",
       "story": "68179cc7fd89780001986394",
-      "link": "https://vocus.cc/article/68179cc7fd89780001986394",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68179cc7fd89780001986394.webp"
+      "photo": "assets/insight-photos/68179cc7fd89780001986394.webp",
+      "readId": "68179cc7fd89780001986394",
+      "words": 1459,
+      "minutes": 5,
+      "initialViews": 1237
     },
     {
       "title": "HR如何建立『強者氣場』：不是要硬碰硬，而是讓人不敢輕忽",
@@ -2224,10 +2755,13 @@ window.OP_CATALOG = {
       "body": "這篇文章深入探討HR如何建立真正的「強者氣場」，強調氣場不是靠強勢壓人，而是來自內在穩定、自我主權與專業判斷。透過七個面向——穩定表達、沉默掌控、資訊策略、優雅拒絕、心理免疫、語言風格與情境預判，幫助HR從工具人蛻變為有分量、有影響力的制度設計者與文化守門人。",
       "date": "2025-05-04",
       "story": "68173edffd897800017e0054",
-      "link": "https://vocus.cc/article/68173edffd897800017e0054",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68173edffd897800017e0054.webp"
+      "photo": "assets/insight-photos/68173edffd897800017e0054.webp",
+      "readId": "68173edffd897800017e0054",
+      "words": 2543,
+      "minutes": 9,
+      "initialViews": 1365
     },
     {
       "title": "人生不是不夠自由，而是我們不懂如何『真正下班』",
@@ -2235,10 +2769,13 @@ window.OP_CATALOG = {
       "body": "許多人感到不自由，其實是沒有學會好好下班。文章探討如何有效下班，擺脫工作焦慮，找回生活平衡，並強調下班的技術比假期更重要。",
       "date": "2025-05-04",
       "story": "68171aa1fd897800017480dd",
-      "link": "https://vocus.cc/article/68171aa1fd897800017480dd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68171aa1fd897800017480dd.webp"
+      "photo": "assets/insight-photos/68171aa1fd897800017480dd.webp",
+      "readId": "68171aa1fd897800017480dd",
+      "words": 436,
+      "minutes": 2,
+      "initialViews": 258
     },
     {
       "title": "從『韌性管理』視角 : 解析手搖飲連鎖加盟企業的營運體質",
@@ -2246,10 +2783,13 @@ window.OP_CATALOG = {
       "body": "當一杯珍奶背後的風險，遠比你想像更複雜——原物料漲價、人才流失、顧客忠誠度流失，手搖飲不是賣茶那麼簡單。這篇從「韌性管理」視角深度拆解加盟品牌的營運挑戰，帶你看懂什麼才是真正能「扛得住」的體質。",
       "date": "2025-04-30",
       "story": "68106158fd897800016c45bf",
-      "link": "https://vocus.cc/article/68106158fd897800016c45bf",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68106158fd897800016c45bf.webp"
+      "photo": "assets/insight-photos/68106158fd897800016c45bf.webp",
+      "readId": "68106158fd897800016c45bf",
+      "words": 5113,
+      "minutes": 18,
+      "initialViews": 274
     },
     {
       "title": "解析 在職涯發展上 比求職力更重要的「求援力」",
@@ -2257,10 +2797,13 @@ window.OP_CATALOG = {
       "body": "在職場上，你是否常常獨自硬撐，卻不敢開口尋求幫助？其實，會求援不代表你不行，而是你更懂得運用資源、創造連結。本文帶你從心理實驗、真實案例到策略技巧，全面解析職涯發展中最被低估卻最關鍵的能力——求援力。讀完，你將學會怎麼讓高手願意回你訊息，甚至成為你職涯的助推者。想讓自己不再一個人苦撐？這篇不能錯過。",
       "date": "2025-04-25",
       "story": "6809fa54fd8978000189f87f",
-      "link": "https://vocus.cc/article/6809fa54fd8978000189f87f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6809fa54fd8978000189f87f.webp"
+      "photo": "assets/insight-photos/6809fa54fd8978000189f87f.webp",
+      "readId": "6809fa54fd8978000189f87f",
+      "words": 2531,
+      "minutes": 9,
+      "initialViews": 1612
     },
     {
       "title": "『戀愛前』契約說明書：男生篇《婚戀絮語》",
@@ -2268,10 +2811,13 @@ window.OP_CATALOG = {
       "body": "這篇文章以輕鬆詼諧的方式，列舉了11個在開始戀愛前需要注意的事項，提醒讀者應避免不健康的戀愛模式，並強調尊重、坦誠和界線的重要性。文章點出許多現代人容易忽略的愛情課題，例如試用期心態、情緒勒索、備胎等，並提出需彼此尊重和付出，才能經營長久穩定的關係。",
       "date": "2025-04-22",
       "story": "68078ed4fd89780001ee1869",
-      "link": "https://vocus.cc/article/68078ed4fd89780001ee1869",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68078ed4fd89780001ee1869.webp"
+      "photo": "assets/insight-photos/68078ed4fd89780001ee1869.webp",
+      "readId": "68078ed4fd89780001ee1869",
+      "words": 1600,
+      "minutes": 6,
+      "initialViews": 843
     },
     {
       "title": "『戀愛前』契約說明書：女生篇《婚戀絮語》",
@@ -2279,10 +2825,13 @@ window.OP_CATALOG = {
       "body": "本文探討現代愛情觀，並列出11個在開始一段感情前需要考慮的重點，強調成熟的愛情觀、互相尊重、獨立自主以及雙方共同經營的重要性，並非試圖尋找完美伴侶，而是期望能找到願意為關係付出且共同成長的對象。",
       "date": "2025-04-22",
       "story": "68078970fd89780001eca5f2",
-      "link": "https://vocus.cc/article/68078970fd89780001eca5f2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68078970fd89780001eca5f2.webp"
+      "photo": "assets/insight-photos/68078970fd89780001eca5f2.webp",
+      "readId": "68078970fd89780001eca5f2",
+      "words": 1841,
+      "minutes": 7,
+      "initialViews": 689
     },
     {
       "title": "曖昧期女生魅力守則【婚戀絮語】",
@@ -2290,10 +2839,13 @@ window.OP_CATALOG = {
       "body": "曖昧期的決勝關鍵在於情緒控場和自我節奏的掌握，而非一味討好或追逐。本文列舉10個特質，教你如何在曖昧期展現魅力，吸引對方並提升自我。",
       "date": "2025-04-21",
       "story": "68059ddafd89780001c10d9e",
-      "link": "https://vocus.cc/article/68059ddafd89780001c10d9e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/68059ddafd89780001c10d9e.webp"
+      "photo": "assets/insight-photos/68059ddafd89780001c10d9e.webp",
+      "readId": "68059ddafd89780001c10d9e",
+      "words": 1340,
+      "minutes": 5,
+      "initialViews": 1685
     },
     {
       "title": "成熟的人談戀愛，是什麼樣子？《婚戀絮語》",
@@ -2301,10 +2853,13 @@ window.OP_CATALOG = {
       "body": "成熟的戀愛是什麼樣子？這篇文章帶你探索成熟戀愛的十個特質，包括：敢愛敢說、不自我感動、不比較、會溝通、愛得甘願、彼此獨立、能獨處、不改造對方、勇敢表達需求、以及明白愛是選擇，而非戰鬥或交易。",
       "date": "2025-04-19",
       "story": "6803672afd89780001401d69",
-      "link": "https://vocus.cc/article/6803672afd89780001401d69",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6803672afd89780001401d69.webp"
+      "photo": "assets/insight-photos/6803672afd89780001401d69.webp",
+      "readId": "6803672afd89780001401d69",
+      "words": 713,
+      "minutes": 3,
+      "initialViews": 19453
     },
     {
       "title": "潛能為何總是漏光？—一場關於「心理漏水」的職場解剖",
@@ -2312,10 +2867,13 @@ window.OP_CATALOG = {
       "body": "你是否也曾覺得，明明有潛力卻總是發揮不出來？也許不是你不夠努力，而是你的潛能正在一點一滴地「漏水」。這篇文章透過一張水管的隱喻圖，帶你看清內心那些悄悄耗損自信的心理漏洞，從HR與職涯教練的視角深入剖析這些常見的自我懷疑，邀你一起「補漏」，真正活出應有的可能。",
       "date": "2025-04-18",
       "story": "65f5bedffd8978000174acff",
-      "link": "https://vocus.cc/article/65f5bedffd8978000174acff",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65f5bedffd8978000174acff.webp"
+      "photo": "assets/insight-photos/65f5bedffd8978000174acff.webp",
+      "readId": "65f5bedffd8978000174acff",
+      "words": 3040,
+      "minutes": 11,
+      "initialViews": 2931
     },
     {
       "title": "HR應該必修的『系統學習』觀：從知識堆疊到邏輯建構的轉化之路",
@@ -2323,10 +2881,13 @@ window.OP_CATALOG = {
       "body": "＃你是不是也曾困惑：學了這麼多HR課程、掌握了不少工具，為什麼在真正要提案、解決問題時，總覺得力不從心？ 問題往往不在學得不夠，而是在知識之間缺乏邏輯連結。這篇文章將帶你深入理解HR最該補上的那一課——「系統學習觀」。",
       "date": "2025-04-16",
       "story": "67ff9aaffd89780001aadd05",
-      "link": "https://vocus.cc/article/67ff9aaffd89780001aadd05",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67ff9aaffd89780001aadd05.webp"
+      "photo": "assets/insight-photos/67ff9aaffd89780001aadd05.webp",
+      "readId": "67ff9aaffd89780001aadd05",
+      "words": 2552,
+      "minutes": 9,
+      "initialViews": 2824
     },
     {
       "title": "企業主的『主奴情境』切換 : 黑格爾在創業現場的再現",
@@ -2334,32 +2895,41 @@ window.OP_CATALOG = {
       "body": "當老闆真的比較自由嗎？ 今天用一家成立五年之數位行銷新創公司的故事揭露企業主如何在現實與期待中，不斷切換「主」與「奴」的角色。 從黑格爾的主奴辯證出發，我們重新理解權力、控制與真實影響力的真義。 這篇文章獻給所有創業者、管理者與想當老闆的人——你以為你在主導，其實你早已被現實牽著走。",
       "date": "2025-04-13",
       "story": "67f7fa9afd89780001420c62",
-      "link": "https://vocus.cc/article/67f7fa9afd89780001420c62",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67f7fa9afd89780001420c62.webp"
+      "photo": "assets/insight-photos/67f7fa9afd89780001420c62.webp",
+      "readId": "67f7fa9afd89780001420c62",
+      "words": 3319,
+      "minutes": 12,
+      "initialViews": 2445
     },
     {
       "title": "【職場政治學】八個必修的『職場潛規則』",
       "date": "2025-04-12",
-      "link": "https://vocus.cc/article/67f90ef0fd897800017e7ce7",
       "tag": "職場政治學",
       "body": "新人手冊列得出請假流程，卻很少說明誰能改變一場會議的結論。\n作者整理八種工作現場常碰到的默契。挑一條對照自己的公司，看看它在什麼情況下成立，誰曾打破它又安然無事。例外往往最能說明規則究竟約束了誰。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67f90ef0fd897800017e7ce7.webp",
-      "story": "67f90ef0fd897800017e7ce7"
+      "story": "67f90ef0fd897800017e7ce7",
+      "readId": "67f90ef0fd897800017e7ce7",
+      "words": 2642,
+      "minutes": 9,
+      "initialViews": 1122
     },
     {
       "title": "【職場政治學】千萬別把『職場關係』當成『家庭關係』",
       "date": "2025-04-11",
-      "link": "https://vocus.cc/article/67f7fafbfd89780001421d1f",
       "tag": "職場政治學",
       "body": "當公司說「我們像一家人」，加班、調職和分紅還能不能攤開來談？\n同事情誼可以很深，雙方卻仍然各自握有不同的決定權。從職場的家庭比喻讀起，看看人情何時成了難以拒絕的義務，又有哪些承諾需要回到具體條件上確認。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67f7fafbfd89780001421d1f.webp",
-      "story": "67f7fafbfd89780001421d1f"
+      "story": "67f7fafbfd89780001421d1f",
+      "readId": "67f7fafbfd89780001421d1f",
+      "words": 2785,
+      "minutes": 10,
+      "initialViews": 345
     },
     {
       "title": "HR『有效溝通』的15個手法：那些說出口前的微妙選擇",
@@ -2367,10 +2937,13 @@ window.OP_CATALOG = {
       "body": "這篇文章探討HR如何在職場溝通中，以同理心、技巧與策略，化解衝突並促進合作。文章透過顧問與HR的對話，分享15個實用技巧，涵蓋溝通技巧、情緒管理、時間點選擇、以及後續追蹤等面向，讓HR能更有效地與員工、主管等溝通，建立良好的人際關係與工作氛圍。",
       "date": "2025-04-10",
       "story": "67f6b626fd8978000197c28d",
-      "link": "https://vocus.cc/article/67f6b626fd8978000197c28d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67f6b626fd8978000197c28d.webp"
+      "photo": "assets/insight-photos/67f6b626fd8978000197c28d.webp",
+      "readId": "67f6b626fd8978000197c28d",
+      "words": 2026,
+      "minutes": 7,
+      "initialViews": 2641
     },
     {
       "title": "Z世代拒絕晉升『擔任主管』的三大原因",
@@ -2378,10 +2951,13 @@ window.OP_CATALOG = {
       "body": "這篇短文帶你深入探討：Z世代拒當主管的三大核心理由。他們為何更重視個人品牌與彈性工作？又為何認為主管制度早該被翻修？透過情境對話與真實案例，你將看見一場職場價值觀劇烈的轉向。點擊閱讀，看懂這場「不想升官」的Z世代革命。",
       "date": "2025-04-01",
       "story": "67ebbe1efd89780001ec6a20",
-      "link": "https://vocus.cc/article/67ebbe1efd89780001ec6a20",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67ebbe1efd89780001ec6a20.webp"
+      "photo": "assets/insight-photos/67ebbe1efd89780001ec6a20.webp",
+      "readId": "67ebbe1efd89780001ec6a20",
+      "words": 2163,
+      "minutes": 8,
+      "initialViews": 714
     },
     {
       "title": "HR工作『提案學』之雛論",
@@ -2389,10 +2965,13 @@ window.OP_CATALOG = {
       "body": "你還在用報告口吻做提案，卻老是被一句「下次再討論」打發嗎？ 《HR工作提案學》雛論 不是教你怎麼做表格，而是教你怎麼讓決策者在3分鐘內點頭。從角色定位、語氣策略到敘事設計與畫面語言，這是一場嘗試讓人資從行政邊緣翻身為策略引導者的技術初步拆解。",
       "date": "2025-03-30",
       "story": "67e9655bfd8978000139d248",
-      "link": "https://vocus.cc/article/67e9655bfd8978000139d248",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67e9655bfd8978000139d248.webp"
+      "photo": "assets/insight-photos/67e9655bfd8978000139d248.webp",
+      "readId": "67e9655bfd8978000139d248",
+      "words": 2525,
+      "minutes": 9,
+      "initialViews": 597
     },
     {
       "title": "怎麼樣才叫做『三觀不合』《婚戀絮語》",
@@ -2400,10 +2979,13 @@ window.OP_CATALOG = {
       "body": "三觀不合並非喜好不同，而是彼此否定對方的選擇與價值。你吃西餐，我吃路邊攤沒問題，但若互相批評對方「裝」或「low」，那才是根本衝突。思想高度與經歷落差讓對話失焦，勉強融合只會內耗，尊重差異才是成熟。",
       "date": "2025-03-29",
       "story": "67e6ce62fd89780001af3a7c",
-      "link": "https://vocus.cc/article/67e6ce62fd89780001af3a7c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67e6ce62fd89780001af3a7c.webp"
+      "photo": "assets/insight-photos/67e6ce62fd89780001af3a7c.webp",
+      "readId": "67e6ce62fd89780001af3a7c",
+      "words": 2480,
+      "minutes": 9,
+      "initialViews": 5628
     },
     {
       "title": "企業『容錯力』的五個層次",
@@ -2411,10 +2993,13 @@ window.OP_CATALOG = {
       "body": "錯誤，是企業避之唯恐不及的地雷，還是邁向創新的門票？ 在這篇短文中，我們深入剖析「企業容錯力」的五個層次，從零容忍的壓抑文化，到以錯誤驅動創新的頂尖思維，結合實戰情境、對話片段與案例解析，層層揭露企業如何從懲罰錯誤，轉向擁抱錯誤、駕馭錯誤，最終讓錯誤成為成長與突破的推進器。",
       "date": "2025-03-28",
       "story": "67e6b263fd89780001a82ba6",
-      "link": "https://vocus.cc/article/67e6b263fd89780001a82ba6",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67e6b263fd89780001a82ba6.webp"
+      "photo": "assets/insight-photos/67e6b263fd89780001a82ba6.webp",
+      "readId": "67e6b263fd89780001a82ba6",
+      "words": 3872,
+      "minutes": 13,
+      "initialViews": 652
     },
     {
       "title": "職涯選擇：你是因為『個人偏好』，還是『個人判斷』？",
@@ -2422,10 +3007,13 @@ window.OP_CATALOG = {
       "body": "＃你選的工作，是因為「熱愛」，還是因為「理性」？ 職涯選擇是場心理拉鋸戰——跟隨個人偏好，可能誤入歧途；依靠市場判斷，又怕過得痛苦。 到底該如何找到熱情與生存之間的黃金交集？ 本文將帶你探索職涯選擇的盲點與策略，幫助你避開陷阱、做出最適合自己的決定。",
       "date": "2025-03-25",
       "story": "67e20a11fd89780001e7cd9f",
-      "link": "https://vocus.cc/article/67e20a11fd89780001e7cd9f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67e20a11fd89780001e7cd9f.webp"
+      "photo": "assets/insight-photos/67e20a11fd89780001e7cd9f.webp",
+      "readId": "67e20a11fd89780001e7cd9f",
+      "words": 1952,
+      "minutes": 7,
+      "initialViews": 458
     },
     {
       "title": "HR 工作價值的『複利效應』",
@@ -2433,10 +3021,13 @@ window.OP_CATALOG = {
       "body": "＃HR的未來_藏在每天1%的累積裡！ 你是否覺得自己的成長速度趕不上外部科技與環境的變化？AI 招募、人才發展、績效管理，每天都有新挑戰。 有一個也許大家都知道的有趣算式：如果每天進步 1%，一年後你會成長 37 倍！而停滯不前的人，則會被時代拋下。",
       "date": "2025-03-24",
       "story": "67e00ed6fd897800010ae95a",
-      "link": "https://vocus.cc/article/67e00ed6fd897800010ae95a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67e00ed6fd897800010ae95a.webp"
+      "photo": "assets/insight-photos/67e00ed6fd897800010ae95a.webp",
+      "readId": "67e00ed6fd897800010ae95a",
+      "words": 2994,
+      "minutes": 10,
+      "initialViews": 2249
     },
     {
       "title": "企業與員工間『最好的狀態』：每一位員工都覺知自己的重要性，同時任一員工的離任又不會影響組織",
@@ -2444,10 +3035,13 @@ window.OP_CATALOG = {
       "body": "＃企業人才管理的終極平衡，你的公司做到了嗎？ 員工覺得自己很重要，但企業不依賴個人，這才是管理的最高境界！ 💡 如何降低員工流失率，卻不讓組織陷入單點依賴？ 💡 如何讓員工發揮價值，同時提升團隊合作與創新？ 💡 如何打造抗風險、穩定成長的企業文化？",
       "date": "2025-03-22",
       "story": "660961b2fd897800012c3f72",
-      "link": "https://vocus.cc/article/660961b2fd897800012c3f72",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/660961b2fd897800012c3f72.webp"
+      "photo": "assets/insight-photos/660961b2fd897800012c3f72.webp",
+      "readId": "660961b2fd897800012c3f72",
+      "words": 4737,
+      "minutes": 16,
+      "initialViews": 306
     },
     {
       "title": "【外電編譯】UBI 給你「自動收入」～是趨勢還是空想？",
@@ -2455,10 +3049,13 @@ window.OP_CATALOG = {
       "body": "當機器取代人類，政府應該發錢讓你生存嗎？ 芬蘭試驗的結果：錢發下去了，真的有效嗎？ 2017 年 1 月，芬蘭政府啟動了一項全球矚目的實驗：從 2000 名失業者中隨機抽選，提供每人每月 560 歐元（約新台幣 19,000 元），無需工作、無須申請，這筆錢直接進入他們的銀行帳戶。",
       "date": "2025-03-21",
       "story": "67d8cf50fd897800014783a2",
-      "link": "https://vocus.cc/article/67d8cf50fd897800014783a2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67d8cf50fd897800014783a2.webp"
+      "photo": "assets/insight-photos/67d8cf50fd897800014783a2.webp",
+      "readId": "67d8cf50fd897800014783a2",
+      "words": 1723,
+      "minutes": 6,
+      "initialViews": 396
     },
     {
       "title": "我們跟 AI 之間，可能只差一個『洞見 INSIGHT』",
@@ -2466,10 +3063,13 @@ window.OP_CATALOG = {
       "body": "AI 很強_但你的洞見更重要！ AI 可以處理海量數據、找出模式，但目前它仍無法真正「理解」問題、更無法創造未來。 為什麼『洞見』才是人類最無可取代的能力？如何培養自己的『洞見力』，讓 AI 成為你的工具，而不是取代你的對手？這篇短文，將告訴你關鍵答案！",
       "date": "2025-03-20",
       "story": "67d95360fd89780001a61c44",
-      "link": "https://vocus.cc/article/67d95360fd89780001a61c44",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67d95360fd89780001a61c44.webp"
+      "photo": "assets/insight-photos/67d95360fd89780001a61c44.webp",
+      "readId": "67d95360fd89780001a61c44",
+      "words": 2481,
+      "minutes": 9,
+      "initialViews": 495
     },
     {
       "title": "HR如何避免陷入『無謂的焦慮』— 六大焦慮情景解析",
@@ -2477,21 +3077,27 @@ window.OP_CATALOG = {
       "body": "HR為何總是焦慮不安？其實你並不孤單！ 因為無論是突如其來的關鍵人才流失、主管不合理的要求，還是對未來的不確定性，HR的壓力無所不在。但焦慮不是無解的，你需要的是轉換心態，建立心理韌性！ 本篇深入解析六種HR常見焦慮陷阱，透過情境對話、思維轉變與實戰應對策略，幫助你從焦慮中解脫。",
       "date": "2025-03-18",
       "story": "67d8c844fd8978000145d491",
-      "link": "https://vocus.cc/article/67d8c844fd8978000145d491",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67d8c844fd8978000145d491.webp"
+      "photo": "assets/insight-photos/67d8c844fd8978000145d491.webp",
+      "readId": "67d8c844fd8978000145d491",
+      "words": 4197,
+      "minutes": 14,
+      "initialViews": 539
     },
     {
       "title": "HR與『惡意』的距離：不同職級HR，如何回應職場惡意？",
       "date": "2025-03-15",
-      "link": "https://vocus.cc/article/67d521f3fd8978000183e680",
       "tag": "職場政治學",
       "body": "同樣一句「這是人資決定的」，專員、經理和人資長能採取的行動差多少？\n從基層面對質疑到主管承接高層壓力，職級改變了手上的資源，也改變了要負的責任。這篇文章適合和團隊一起讀，先說清楚遇到誰的施壓時，該由哪個層級出面。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67d521f3fd8978000183e680.webp",
-      "story": "67d521f3fd8978000183e680"
+      "story": "67d521f3fd8978000183e680",
+      "readId": "67d521f3fd8978000183e680",
+      "words": 2630,
+      "minutes": 9,
+      "initialViews": 589
     },
     {
       "title": "什麼是愛情中的“能量吸血鬼”？",
@@ -2499,10 +3105,13 @@ window.OP_CATALOG = {
       "body": "愛情，應該是兩個人彼此滋養、共同成長的關係。但現實中，很多人卻發現自己在一段感情裡越來越累，情緒總是低落，甚至對生活失去熱情。這可能不是因為你不適合戀愛，而是你遇上了愛情中的“能量吸血鬼”。",
       "date": "2025-03-15",
       "story": "67d4f2cbfd8978000178b2b8",
-      "link": "https://vocus.cc/article/67d4f2cbfd8978000178b2b8",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67d4f2cbfd8978000178b2b8.webp"
+      "photo": "assets/insight-photos/67d4f2cbfd8978000178b2b8.webp",
+      "readId": "67d4f2cbfd8978000178b2b8",
+      "words": 1689,
+      "minutes": 6,
+      "initialViews": 801
     },
     {
       "title": "企業如何選擇一位合適的『特助』？",
@@ -2510,10 +3119,13 @@ window.OP_CATALOG = {
       "body": "特助選得對，CEO 省十年功！ CEO 總是忙得焦頭爛額，會議、決策、專案、行政瑣事應接不暇？特助不是「萬能」，而是要「對位」！到底該選戰略智囊、企業執行官、事務總管，還是行政助理？選錯了，累的還是自己。這篇文章讓你一次搞懂四種特助的關鍵區別。",
       "date": "2025-03-12",
       "story": "67d13ad8fd89780001c4ee00",
-      "link": "https://vocus.cc/article/67d13ad8fd89780001c4ee00",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67d13ad8fd89780001c4ee00.webp"
+      "photo": "assets/insight-photos/67d13ad8fd89780001c4ee00.webp",
+      "readId": "67d13ad8fd89780001c4ee00",
+      "words": 5062,
+      "minutes": 17,
+      "initialViews": 1281
     },
     {
       "title": "『男女互動關係』的心理鐵律：阿倫森效應（Aronson Effect）",
@@ -2521,10 +3133,13 @@ window.OP_CATALOG = {
       "body": "＃揭露心理學的愛情鐵律：為何一開始就「太好」的關係，反而容易變淡？ 你是否曾經在感情中全心投入，卻發現對方越來越冷淡？心理學家艾略特·阿倫森提出的「阿倫森效應」告訴我們：逐步增加的好感，比一開始就對對方超級好，更容易讓人著迷！",
       "date": "2025-03-10",
       "story": "67cee8b1fd8978000187c4d6",
-      "link": "https://vocus.cc/article/67cee8b1fd8978000187c4d6",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67cee8b1fd8978000187c4d6.webp"
+      "photo": "assets/insight-photos/67cee8b1fd8978000187c4d6.webp",
+      "readId": "67cee8b1fd8978000187c4d6",
+      "words": 2020,
+      "minutes": 7,
+      "initialViews": 1697
     },
     {
       "title": "三八婦女節：致敬女性人資工作者",
@@ -2532,10 +3147,13 @@ window.OP_CATALOG = {
       "body": "HR這個職業，真的比較適合女性嗎？還是我們一直被這個職場環境塑造成了，應該是這樣的模樣？ 每年三八婦女節，總是充滿各種對女性的讚美與祝福，但HR女性工作者在這一天，可能會產生許多複雜的情緒。 因為在職場上，HR的角色不只被視為「善於溝通」的管理者，還常常被簡化成「擅長處理人際關係」的人，甚至有媒",
       "date": "2025-03-08",
       "story": "67cc5539fd89780001e47e84",
-      "link": "https://vocus.cc/article/67cc5539fd89780001e47e84",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67cc5539fd89780001e47e84.webp"
+      "photo": "assets/insight-photos/67cc5539fd89780001e47e84.webp",
+      "readId": "67cc5539fd89780001e47e84",
+      "words": 1872,
+      "minutes": 7,
+      "initialViews": 121
     },
     {
       "title": "不要想用『轉職』來『翻篇』— 職涯發展 賦能系列",
@@ -2543,10 +3161,13 @@ window.OP_CATALOG = {
       "body": "🚨 轉職真的能解決問題？還是只是換個地方繼續受苦？🚨 很多人以為，換個工作就能擺脫不順遂的職場困境，但真正的問題其實是——如果不改變自己，問題只會跟著你跑！ 😨 這篇文章揭露「轉職迷思」，幫助你找到真正的翻篇關鍵，學會如何提升職場競爭力，讓你的職涯不再原地打轉！",
       "date": "2025-03-08",
       "story": "67ca967bfd89780001878acd",
-      "link": "https://vocus.cc/article/67ca967bfd89780001878acd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67ca967bfd89780001878acd.webp"
+      "photo": "assets/insight-photos/67ca967bfd89780001878acd.webp",
+      "readId": "67ca967bfd89780001878acd",
+      "words": 2024,
+      "minutes": 7,
+      "initialViews": 2074
     },
     {
       "title": "曖昧期的『權力與義務』：誰欠了誰？",
@@ -2554,10 +3175,13 @@ window.OP_CATALOG = {
       "body": "曖昧是一場權力遊戲，文中探討曖昧關係中的權力結構、義務與權利。擁有選擇權與退出權，但需誠實與尊重對方。掌握時間掌控權，避免過度投入，並設定界線。避免操控對方情緒，不讓自己受傷，尋找權力與義務的平衡點，享受不確定的時光。",
       "date": "2025-03-07",
       "story": "663f6352fd89780001ea6955",
-      "link": "https://vocus.cc/article/663f6352fd89780001ea6955",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/663f6352fd89780001ea6955.webp"
+      "photo": "assets/insight-photos/663f6352fd89780001ea6955.webp",
+      "readId": "663f6352fd89780001ea6955",
+      "words": 1763,
+      "minutes": 6,
+      "initialViews": 640
     },
     {
       "title": "企業『導師制』的核心思考：導師該是 資深績優員工，還是資淺學長姐？",
@@ -2565,10 +3189,13 @@ window.OP_CATALOG = {
       "body": "🚀 企業導師制該選誰？資深績優員工 vs. 資淺學長姐？ 🎯 企業導師制的關鍵不只是「找人帶新人」，而是打造一個能讓人才加速成長的機制！選擇錯誤的導師，可能讓新人成長停滯、甚至離職！到底該讓資深員工擔任導師，還是交給學長姐？哪種組合最有效？🔍 立即閱讀，讓你的企業導師制真正發揮價值！ 👇",
       "date": "2025-03-07",
       "story": "6655705bfd89780001247ea2",
-      "link": "https://vocus.cc/article/6655705bfd89780001247ea2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6655705bfd89780001247ea2.webp"
+      "photo": "assets/insight-photos/6655705bfd89780001247ea2.webp",
+      "readId": "6655705bfd89780001247ea2",
+      "words": 2024,
+      "minutes": 7,
+      "initialViews": 1125
     },
     {
       "title": "戀愛智商（愛商）偏低的行為表現，你中了幾項？",
@@ -2576,10 +3203,13 @@ window.OP_CATALOG = {
       "body": "戀愛智商（愛商）偏低的人，不懂經營健康親密關係，文中列舉15種愛商低的行為，例如：過度重視外貌、情緒依賴、玩欲擒故縱、冷暴力、逃避責任、過度佔有等，並說明其後果。也點出愛商高的人的特質，例如：理性看待愛情、會溝通、承擔責任、給予空間等。最後鼓勵讀者提升愛商，讓愛情帶來成長，而非痛苦。",
       "date": "2025-03-07",
       "story": "66782e00fd897800016cab5c",
-      "link": "https://vocus.cc/article/66782e00fd897800016cab5c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66782e00fd897800016cab5c.webp"
+      "photo": "assets/insight-photos/66782e00fd897800016cab5c.webp",
+      "readId": "66782e00fd897800016cab5c",
+      "words": 1685,
+      "minutes": 6,
+      "initialViews": 1580
     },
     {
       "title": "轉職者最危險的誘導 — 該不該『深談』前公司的秘辛或對前主管的不滿？",
@@ -2587,10 +3217,13 @@ window.OP_CATALOG = {
       "body": "轉職面試中，該不該談前公司內幕？小心，這可能是你的職場死穴！ 你是不是曾經在面試時，忍不住抱怨前主管的無能、公司內部的亂象？你以為自己在展現「洞察力」，但其實，面試官早已在心裡劃下紅線——「這人不能用！」為什麼企業最怕「大嘴巴」員工？如何巧妙回答「離職原因」不踩雷？",
       "date": "2025-03-06",
       "story": "67048c85fd89780001a1faff",
-      "link": "https://vocus.cc/article/67048c85fd89780001a1faff",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67048c85fd89780001a1faff.webp"
+      "photo": "assets/insight-photos/67048c85fd89780001a1faff.webp",
+      "readId": "67048c85fd89780001a1faff",
+      "words": 2034,
+      "minutes": 7,
+      "initialViews": 4411
     },
     {
       "title": "HR工作上容易遭受的四個『心理創傷』小解析",
@@ -2598,21 +3231,27 @@ window.OP_CATALOG = {
       "body": "HR的工作，表面上是橋樑，實際上卻是夾心餅乾——被員工質疑、被高層忽視，甚至在關鍵時刻被組織拋棄。 你有沒有感覺到自己的聲音被無視？努力推動公平卻換來冷嘲熱諷？這些職場傷害，長期累積會讓HR失去熱情，甚至懷疑自己的價值。 本文我們嘗試解析HR在工作中常見的『四大心理創傷』，幫助你看清內在問題。",
       "date": "2025-03-05",
       "story": "671b5e51fd8978000196d80d",
-      "link": "https://vocus.cc/article/671b5e51fd8978000196d80d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/671b5e51fd8978000196d80d.webp"
+      "photo": "assets/insight-photos/671b5e51fd8978000196d80d.webp",
+      "readId": "671b5e51fd8978000196d80d",
+      "words": 3752,
+      "minutes": 13,
+      "initialViews": 1691
     },
     {
       "title": "別讓「螃蟹文化」拖垮你的團隊！",
       "date": "2025-03-05",
-      "link": "https://vocus.cc/article/67c83600fd89780001edc21d",
       "tag": "職場政治學",
       "body": "有人剛提出新方法，旁邊就有人搶著證明他一定會失敗。久而久之，誰還願意先試？\n「螃蟹文化」描述同事彼此牽制的處境。沿著獎金、排名和功勞分配往回看，當幫同事成功會讓自己在考核上吃虧，主管光喊團隊合作能改變什麼？",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67c83600fd89780001edc21d.webp",
-      "story": "67c83600fd89780001edc21d"
+      "story": "67c83600fd89780001edc21d",
+      "readId": "67c83600fd89780001edc21d",
+      "words": 1908,
+      "minutes": 7,
+      "initialViews": 441
     },
     {
       "title": "HR的『善良』該有的邊界",
@@ -2620,10 +3259,13 @@ window.OP_CATALOG = {
       "body": "HR的善良，是力量，還是枷鎖？ 你曾經因為真心想幫助同事，卻反而被誤解、被利用嗎？曾經因為不忍拒絕，而讓自己的界線一次次被侵蝕嗎？ 做人資的你，總是在溫暖與理性之間徘徊，但當善良沒有邊界，它可能成為最沉重的負擔。這篇文章，讓你重新找回有原則的善良，讓你的溫暖不再讓你受傷，而是成為真正的力量。",
       "date": "2025-03-04",
       "story": "67c6af28fd89780001abc7bf",
-      "link": "https://vocus.cc/article/67c6af28fd89780001abc7bf",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67c6af28fd89780001abc7bf.webp"
+      "photo": "assets/insight-photos/67c6af28fd89780001abc7bf.webp",
+      "readId": "67c6af28fd89780001abc7bf",
+      "words": 1341,
+      "minutes": 5,
+      "initialViews": 881
     },
     {
       "title": "你不是有『拖延症』，而是碰到了『內阻力』！",
@@ -2631,21 +3273,27 @@ window.OP_CATALOG = {
       "body": "📖 《一生之敵》——你與夢想之間，最大的敵人是自己！ 你是否曾因拖延、完美主義或無止盡的忙碌，而無法真正開始最重要的事？《一生之敵》（The War of Art）揭露「內阻力」如何阻礙我們成長，並教你以職業選手的態度克服恐懼，真正行動！",
       "date": "2025-03-04",
       "story": "67c651aefd8978000188cd61",
-      "link": "https://vocus.cc/article/67c651aefd8978000188cd61",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67c651aefd8978000188cd61.webp"
+      "photo": "assets/insight-photos/67c651aefd8978000188cd61.webp",
+      "readId": "67c651aefd8978000188cd61",
+      "words": 2108,
+      "minutes": 8,
+      "initialViews": 592
     },
     {
       "title": "如何分辨與應對 職場上的『真伯樂』與『假伯樂』？",
       "date": "2025-03-02",
-      "link": "https://vocus.cc/article/67c42a79fd897800010550d3",
       "tag": "職場政治學",
       "body": "真心栽培你的人，和想把你留在身邊做事的人，起初都可能對你格外照顧。\n分辨兩者，可以從機會往哪裡流動看起。當你有機會接觸其他主管、獨立負責或轉往新團隊，對方是否仍然願意替你引薦？那些具體選擇比一句「我很看好你」更有參考價值。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67c42a79fd897800010550d3.webp",
-      "story": "67c42a79fd897800010550d3"
+      "story": "67c42a79fd897800010550d3",
+      "readId": "67c42a79fd897800010550d3",
+      "words": 4803,
+      "minutes": 17,
+      "initialViews": 588
     },
     {
       "title": "為什麼『一本書』每次讀都有不一樣的感受？～ 英加登的哲學闡述",
@@ -2653,10 +3301,13 @@ window.OP_CATALOG = {
       "body": "你有沒有想過，一本書上的文字為什麼能變成腦海裡的故事？當你讀到「森林裡住著一隻會說話的小狐狸」，你真的看到這隻狐狸了嗎？它存在在哪裡？這些問題，就是羅曼·英加登（Roman Witold Ingarden, 1893-1970） 研究了一輩子的事情！",
       "date": "2025-03-02",
       "story": "67c417a7fd89780001009810",
-      "link": "https://vocus.cc/article/67c417a7fd89780001009810",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67c417a7fd89780001009810.webp"
+      "photo": "assets/insight-photos/67c417a7fd89780001009810.webp",
+      "readId": "67c417a7fd89780001009810",
+      "words": 2241,
+      "minutes": 8,
+      "initialViews": 320
     },
     {
       "title": "如果我說：HR不需要『太在意』別人的看法，妳會不會很驚訝！",
@@ -2664,10 +3315,13 @@ window.OP_CATALOG = {
       "body": "HR真的需要迎合所有人的期待嗎？ 你是不是也曾經為了一封公告，猶豫再三，擔心主管不滿、員工抱怨？HR的價值，真的來自於「讓大家都開心」嗎？ 如果我說，HR不需要太在意別人的看法，妳會不會很驚訝？ 這篇文章，將顛覆你的認知，讓你學會 「選擇性忽略」，真正發揮HR的專業價值！",
       "date": "2025-03-02",
       "story": "67c3fe5cfd89780001fa0547",
-      "link": "https://vocus.cc/article/67c3fe5cfd89780001fa0547",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67c3fe5cfd89780001fa0547.webp"
+      "photo": "assets/insight-photos/67c3fe5cfd89780001fa0547.webp",
+      "readId": "67c3fe5cfd89780001fa0547",
+      "words": 1713,
+      "minutes": 6,
+      "initialViews": 1527
     },
     {
       "title": "『高 EQ 』之 HR 的職場行為表現：情境解析與應用指南",
@@ -2675,10 +3329,13 @@ window.OP_CATALOG = {
       "body": "「＃真正有影響力的HR，不是制訂規則，而是能夠讓每個人都願意參與規則制定。」 在企業裡，HR 不只是執行政策的角色，更是影響組織文化、員工體驗與決策推動的關鍵人物。但你是否曾想過，真正讓 HR 具備影響力的關鍵是什麼？答案也許就是「情緒智商（EQ）」？",
       "date": "2025-03-01",
       "story": "67c2d947fd89780001be08a1",
-      "link": "https://vocus.cc/article/67c2d947fd89780001be08a1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67c2d947fd89780001be08a1.webp"
+      "photo": "assets/insight-photos/67c2d947fd89780001be08a1.webp",
+      "readId": "67c2d947fd89780001be08a1",
+      "words": 3851,
+      "minutes": 13,
+      "initialViews": 764
     },
     {
       "title": "人生的三種樣態：站在場邊批評，用力描繪未來，還是捲起袖子行動？",
@@ -2686,32 +3343,41 @@ window.OP_CATALOG = {
       "body": "在這個世界上，大多數人花一輩子的時間站在批評者的長隊裡，指指點點，對別人的決定、行動、甚至夢想品頭論足。他們總是能夠挑出別人的問題，卻從未真正動手嘗試改變現狀。",
       "date": "2025-02-28",
       "story": "67c18f21fd89780001749751",
-      "link": "https://vocus.cc/article/67c18f21fd89780001749751",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67c18f21fd89780001749751.webp"
+      "photo": "assets/insight-photos/67c18f21fd89780001749751.webp",
+      "readId": "67c18f21fd89780001749751",
+      "words": 1743,
+      "minutes": 6,
+      "initialViews": 185
     },
     {
       "title": "【職場風險管理】如何辨識『不良職域』的跡象",
       "date": "2025-02-28",
-      "link": "https://vocus.cc/article/67c14d72fd89780001659094",
       "tag": "職場政治學",
       "body": "如果每次會議都沒人反對，散會後卻人人抱怨，這個職場究竟允許誰說真話？\n文章提供辨認工作環境風險的線索，從開會時的沉默到升遷條件的不透明。將反覆出現的模式寫下來，看看誰能安全提出異議，又有誰總得承擔後果。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67c14d72fd89780001659094.webp",
-      "story": "67c14d72fd89780001659094"
+      "story": "67c14d72fd89780001659094",
+      "readId": "67c14d72fd89780001659094",
+      "words": 4434,
+      "minutes": 15,
+      "initialViews": 387
     },
     {
       "title": "HR 在職場上有『真正的朋友』嗎？",
       "date": "2025-02-27",
-      "link": "https://vocus.cc/article/67c04e42fd89780001330bad",
       "tag": "職場政治學",
       "body": "當朋友問起調薪名單，你此刻代表的是交情，還是保管這份資料的職務？\n人資經常比其他同事先知道會影響彼此的消息。文章從友誼的難題談保密與信任。真正需要談清楚的，是哪些事可以傾聽、哪些消息不能透露，以及對方可以循什麼途徑詢問。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67c04e42fd89780001330bad.webp",
-      "story": "67c04e42fd89780001330bad"
+      "story": "67c04e42fd89780001330bad",
+      "readId": "67c04e42fd89780001330bad",
+      "words": 2496,
+      "minutes": 9,
+      "initialViews": 885
     },
     {
       "title": "為職涯增益的離職模式：『友善離職』",
@@ -2719,10 +3385,13 @@ window.OP_CATALOG = {
       "body": "「離職的方式，決定別人怎麼記得你。」 離職不是職涯的終點，而是下一次機會的起點。選擇「友善離職」，不僅能守住職場聲譽，更為未來鋪設可能的機會網絡。如何在離場時留下好印象，同時為職涯加分？這篇文章將帶你解析如何用最專業的方式告別，讓每一次再見，都成為下一次相遇的鋪墊。",
       "date": "2025-02-25",
       "story": "67bdcf2afd8978000101cb6d",
-      "link": "https://vocus.cc/article/67bdcf2afd8978000101cb6d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67bdcf2afd8978000101cb6d.webp"
+      "photo": "assets/insight-photos/67bdcf2afd8978000101cb6d.webp",
+      "readId": "67bdcf2afd8978000101cb6d",
+      "words": 2838,
+      "minutes": 10,
+      "initialViews": 475
     },
     {
       "title": "何謂『主權AI 』：關於AI的地緣政治解析",
@@ -2730,21 +3399,27 @@ window.OP_CATALOG = {
       "body": "全球正掀起一場AI競賽，而「主權AI」成為各國爭相投入的核心戰略。美國以科技巨頭領航，中國靠龐大數據推進，歐洲則以法規保障數據主權。在這場數位冷戰中，台灣憑藉半導體優勢掌握硬體話語權，卻在軟體與數據掌控上處於劣勢。",
       "date": "2025-02-25",
       "story": "67bdb397fd89780001fb4894",
-      "link": "https://vocus.cc/article/67bdb397fd89780001fb4894",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67bdb397fd89780001fb4894.webp"
+      "photo": "assets/insight-photos/67bdb397fd89780001fb4894.webp",
+      "readId": "67bdb397fd89780001fb4894",
+      "words": 3077,
+      "minutes": 11,
+      "initialViews": 2110
     },
     {
       "title": "職場『風險管理』之核心 ~ 勤記錄 ~ 【職場政治學】系列",
       "date": "2025-02-24",
-      "link": "https://vocus.cc/article/67b3f801fd897800012cd24f",
       "tag": "職場政治學",
       "body": "主管口頭改了優先順序，兩週後卻追問進度。你能找回當時改動的理由嗎？\n工作紀錄的用處，在於讓參與者能回到同一個決策現場。這篇文章從承諾、責任到貢獻歸屬，帶讀者檢查一份紀錄是否留下日期、決定、分工，還有後續變更。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67b3f801fd897800012cd24f.webp",
-      "story": "67b3f801fd897800012cd24f"
+      "story": "67b3f801fd897800012cd24f",
+      "readId": "67b3f801fd897800012cd24f",
+      "words": 5278,
+      "minutes": 18,
+      "initialViews": 315
     },
     {
       "title": "找到進入人資圈的『最佳途徑』：喬哈里之窗 × 人資小週末",
@@ -2752,10 +3427,13 @@ window.OP_CATALOG = {
       "body": "＃你了解自己適不適合人資嗎？ ～「我想轉職做人資，但不知道從哪開始…」 ～「我不是人資相關科系出身，真的能進這行嗎？」 上面兩個問題大概是每個想踏入人資領域的人最常問的問題。 ＃但這裡有一個關鍵： 你看得到自己的優勢和盲點嗎？",
       "date": "2025-02-23",
       "story": "67bac385fd89780001102a47",
-      "link": "https://vocus.cc/article/67bac385fd89780001102a47",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67bac385fd89780001102a47.webp"
+      "photo": "assets/insight-photos/67bac385fd89780001102a47.webp",
+      "readId": "67bac385fd89780001102a47",
+      "words": 1673,
+      "minutes": 6,
+      "initialViews": 147
     },
     {
       "title": "中年HR的『職業洞見』—那些走到職涯中途，才真正明白的生存法則",
@@ -2763,10 +3441,13 @@ window.OP_CATALOG = {
       "body": "走過職涯半場，你會發現：努力不等於回報，情緒是最大的破綻，人性才是管理的核心。 《中年HR的洞見》揭露HR最殘酷的生存法則——不是幫助每個人，而是平衡組織利益與風險。 如果你想看透職場潛規則、學會駕馭人性，走出職場迷宮，點擊閱讀。",
       "date": "2025-02-22",
       "story": "67b98332fd89780001c54e7e",
-      "link": "https://vocus.cc/article/67b98332fd89780001c54e7e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b98332fd89780001c54e7e.webp"
+      "photo": "assets/insight-photos/67b98332fd89780001c54e7e.webp",
+      "readId": "67b98332fd89780001c54e7e",
+      "words": 2640,
+      "minutes": 9,
+      "initialViews": 832
     },
     {
       "title": "有可能找到一個與『靈魂相契』的工作嗎？",
@@ -2774,10 +3455,13 @@ window.OP_CATALOG = {
       "body": "你還在苦苦尋找「靈魂相契」的工作嗎？ 為什麼總覺得換了工作卻依舊空虛？是工作錯了，還是期待錯了？其實，你追尋的不是夢想工作，而是內心的完整。這篇文章將揭開「夢想職涯」的真相，告訴你如何不再盲目外求，而是找到真正與靈魂契合的職涯之路。",
       "date": "2025-02-22",
       "story": "67b87105fd897800018e6212",
-      "link": "https://vocus.cc/article/67b87105fd897800018e6212",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b87105fd897800018e6212.webp"
+      "photo": "assets/insight-photos/67b87105fd897800018e6212.webp",
+      "readId": "67b87105fd897800018e6212",
+      "words": 2904,
+      "minutes": 10,
+      "initialViews": 333
     },
     {
       "title": "《表揚》是一個技術活～『策略性表揚』全解析",
@@ -2785,10 +3469,13 @@ window.OP_CATALOG = {
       "body": "「誇獎」這件事，其實很危險。誇得好，團隊衝刺加倍；誇錯人，整個部門瞬間內鬨。表揚不是拍馬屁的藝術，而是一場精準的心理戰！策略性表揚，讓你一句話撩動人心、激發績效、甚至讓老闆偷偷給你加薪。想知道怎麼誇得巧、誇得妙、還能誇出團隊戰鬥力？點進來，教你表揚這門神技！",
       "date": "2025-02-21",
       "story": "67b750e3fd897800018e071f",
-      "link": "https://vocus.cc/article/67b750e3fd897800018e071f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b750e3fd897800018e071f.webp"
+      "photo": "assets/insight-photos/67b750e3fd897800018e071f.webp",
+      "readId": "67b750e3fd897800018e071f",
+      "words": 2695,
+      "minutes": 9,
+      "initialViews": 540
     },
     {
       "title": "什麼是「人間清醒」的人資工作者？",
@@ -2796,10 +3483,13 @@ window.OP_CATALOG = {
       "body": "你是「人間清醒」的HR嗎？ HR的日常，常在老闆與員工之間拉扯，在制度與人性之間權衡。你是否曾困惑，該堅持專業，還是順應現實？真正厲害的HR，從不只是一個執行者，而是能看透人性、掌握企業本質的高段位玩家！ 📌 不討好老闆，也不委屈自己 📌 識人，不聽話術，看行為 📌 不迷信制度，而是解決問題",
       "date": "2025-02-18",
       "story": "67b3f158fd897800012ad491",
-      "link": "https://vocus.cc/article/67b3f158fd897800012ad491",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b3f158fd897800012ad491.webp"
+      "photo": "assets/insight-photos/67b3f158fd897800012ad491.webp",
+      "readId": "67b3f158fd897800012ad491",
+      "words": 1959,
+      "minutes": 7,
+      "initialViews": 1093
     },
     {
       "title": "HR如何判斷求職者的『到職意願』？八大行為信號 全面解析",
@@ -2807,10 +3497,13 @@ window.OP_CATALOG = {
       "body": "📢 求才不易？HR 最怕的就是錄取後「幽靈求職者」！ 求職者在面試時熱情滿滿，結果發出 offer 後態度轉冷？入職前一天突然消失，電話不接簡訊不回？這些狀況不只是個案，而是可以從行為模式提早識別的。HR 如何判斷求職者的『到職意願』？",
       "date": "2025-02-18",
       "story": "67b34fb9fd897800010b5342",
-      "link": "https://vocus.cc/article/67b34fb9fd897800010b5342",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b34fb9fd897800010b5342.webp"
+      "photo": "assets/insight-photos/67b34fb9fd897800010b5342.webp",
+      "readId": "67b34fb9fd897800010b5342",
+      "words": 3373,
+      "minutes": 12,
+      "initialViews": 2692
     },
     {
       "title": "當遠距工作者成為『裁員首選』— 某跨國科技公司台灣遠端員工的生存困境《採訪文》",
@@ -2818,10 +3511,13 @@ window.OP_CATALOG = {
       "body": "🔥 遠距工作真的是未來趨勢，還是一場高風險賭局？ 🔥 當全球科技公司大規模裁員，遠端員工卻成為最先被砍的對象！沒有內部影響力、缺乏勞基法保障，一封 Email 就可能讓你失去工作與收入。 這篇文章揭露跨國科技公司裁員的殘酷現實，讓你重新思考：你的職場安全感，真的來自自由工作模式嗎？",
       "date": "2025-02-17",
       "story": "67b292fafd89780001d79e7d",
-      "link": "https://vocus.cc/article/67b292fafd89780001d79e7d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b292fafd89780001d79e7d.webp"
+      "photo": "assets/insight-photos/67b292fafd89780001d79e7d.webp",
+      "readId": "67b292fafd89780001d79e7d",
+      "words": 1937,
+      "minutes": 7,
+      "initialViews": 260
     },
     {
       "title": "【職涯輔導 對話錄】個人品牌行銷篇：先有雞，還是先有蛋？",
@@ -2829,10 +3525,13 @@ window.OP_CATALOG = {
       "body": "你是不是也覺得，自己明明有實力，卻總是被忽略？市場不獎勵低調的高手，它只會注意那些懂得行銷自己的人。 但問題來了——是先有能力才能行銷，還是行銷自己才能獲得機會提升能力？ 如果你還在等著「變得更厲害」才開始，機會早就被別人搶走了。與其等待，不如主動創造自己的價值！",
       "date": "2025-02-16",
       "story": "67b1931cfd89780001a31b6e",
-      "link": "https://vocus.cc/article/67b1931cfd89780001a31b6e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b1931cfd89780001a31b6e.webp"
+      "photo": "assets/insight-photos/67b1931cfd89780001a31b6e.webp",
+      "readId": "67b1931cfd89780001a31b6e",
+      "words": 2001,
+      "minutes": 7,
+      "initialViews": 250
     },
     {
       "title": "《工作文化》：如何上承『企業文化』，下塑員工『工作風格』",
@@ -2840,10 +3539,13 @@ window.OP_CATALOG = {
       "body": "企業文化決定了一家公司的核心價值，但真正影響員工行為的，是如何透過工作文化將這些價值轉化為日常運作模式。 當企業文化只是高層的宣言，而沒有具體落地機制，員工的行為就會偏離預期，導致組織內部產生矛盾與低效。",
       "date": "2025-02-16",
       "story": "67b0bb39fd897800017dd4b7",
-      "link": "https://vocus.cc/article/67b0bb39fd897800017dd4b7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b0bb39fd897800017dd4b7.webp"
+      "photo": "assets/insight-photos/67b0bb39fd897800017dd4b7.webp",
+      "readId": "67b0bb39fd897800017dd4b7",
+      "words": 4444,
+      "minutes": 15,
+      "initialViews": 657
     },
     {
       "title": "HR 應該理解的企業『組織力』之十面向",
@@ -2851,10 +3553,13 @@ window.OP_CATALOG = {
       "body": "本文探討HR如何強化組織力，從組織力的核心定義、組織形態、HR的角色轉變、交易成本、激勵機制、內部制衡、組織適應力、CEO決策力、辦公環境設計到HR未來的角色發展等十個面向，深入分析HR如何成為企業的策略夥伴，推動組織變革與發展。",
       "date": "2025-02-15",
       "story": "67b00a69fd897800015615aa",
-      "link": "https://vocus.cc/article/67b00a69fd897800015615aa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67b00a69fd897800015615aa.webp"
+      "photo": "assets/insight-photos/67b00a69fd897800015615aa.webp",
+      "readId": "67b00a69fd897800015615aa",
+      "words": 6865,
+      "minutes": 23,
+      "initialViews": 912
     },
     {
       "title": "愛情失敗者的自我反思～在情人節的低語",
@@ -2862,10 +3567,13 @@ window.OP_CATALOG = {
       "body": "💔 情人節，不該只是愛情的競技場！ 💔 社群媒體讓我們誤以為，愛情需要驚喜、需要轟轟烈烈，否則就不夠真。但真正讓感情長久的，是每天的微小回應，而不是一次性的浪漫儀式。我們的愛，該回歸現實，而不是被演算法操控！",
       "date": "2025-02-14",
       "story": "67af1afcfd897800012b3a91",
-      "link": "https://vocus.cc/article/67af1afcfd897800012b3a91",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67af1afcfd897800012b3a91.webp"
+      "photo": "assets/insight-photos/67af1afcfd897800012b3a91.webp",
+      "readId": "67af1afcfd897800012b3a91",
+      "words": 1936,
+      "minutes": 7,
+      "initialViews": 521
     },
     {
       "title": "讓人又愛又怕的『分類/標籤』：從「I人」vs.「內向的人」談起",
@@ -2873,21 +3581,27 @@ window.OP_CATALOG = {
       "body": "你也是 I 人嗎？還是害怕被貼上「內向」標籤？ 為什麼「我是 I 人」聽起來很酷，但說「我是內向的人」卻讓人遲疑？標籤讓我們更理解自己，還是反過來綁住我們？這篇文章帶你拆解「分類 vs. 標籤」的心理學秘密，讓你學會如何運用標籤，而不是被標籤控制！",
       "date": "2025-02-13",
       "story": "67ad8e0afd89780001a30c95",
-      "link": "https://vocus.cc/article/67ad8e0afd89780001a30c95",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67ad8e0afd89780001a30c95.webp"
+      "photo": "assets/insight-photos/67ad8e0afd89780001a30c95.webp",
+      "readId": "67ad8e0afd89780001a30c95",
+      "words": 2123,
+      "minutes": 8,
+      "initialViews": 389
     },
     {
       "title": "HR 在職場上遭受攻擊時，如何優雅且有力地應對？",
       "date": "2025-02-12",
-      "link": "https://vocus.cc/article/67a9889cfd89780001ace05a",
       "tag": "職場政治學",
       "body": "「你到底站公司還是站員工？」這個問題一出口，人資很容易連解釋制度的機會都失去。\n先辨認對方在爭取什麼，再決定要補充事實、釐清權限，或要求停止人身攻擊。讀這篇文章，可以試著把一句逼人選邊的質問，拆成幾個雙方能共同核實的問題。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67a9889cfd89780001ace05a.webp",
-      "story": "67a9889cfd89780001ace05a"
+      "story": "67a9889cfd89780001ace05a",
+      "readId": "67a9889cfd89780001ace05a",
+      "words": 5791,
+      "minutes": 20,
+      "initialViews": 823
     },
     {
       "title": "年輕HR的專業進化論：如何透過「刻意練習」突破職場成長瓶頸？",
@@ -2895,10 +3609,13 @@ window.OP_CATALOG = {
       "body": "🔍 想成為頂尖HR？別讓年資限制你的成長！ 🔍 許多HR工作多年，卻始終停留在基礎行政，而真正脫穎而出的人，靠的不是時間，而是刻意練習！💡 本文深入解析五大HR進化策略，從招聘技巧、數據分析、薪酬設計、職能發展到回饋機制，幫助你突破職場瓶頸，快速升級！🚀",
       "date": "2025-02-10",
       "story": "67a9aeeafd89780001b64a95",
-      "link": "https://vocus.cc/article/67a9aeeafd89780001b64a95",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a9aeeafd89780001b64a95.webp"
+      "photo": "assets/insight-photos/67a9aeeafd89780001b64a95.webp",
+      "readId": "67a9aeeafd89780001b64a95",
+      "words": 3490,
+      "minutes": 12,
+      "initialViews": 695
     },
     {
       "title": "【工作分析】的前世今生～非人資人士必懂的職場核心知識",
@@ -2906,21 +3623,27 @@ window.OP_CATALOG = {
       "body": "《工作分析的前世今生》深入探討工作分析如何影響薪資、升遷、績效評估與職涯發展，強調這不僅是HR的工作，而是每位職場人都應理解的核心知識。從泰勒（Frederick Winslow Taylor）的科學管理到現代職位描述與職位規格，工作分析協助企業制定合理的薪資與發展路徑。",
       "date": "2025-02-09",
       "story": "67a85289fd8978000171b67e",
-      "link": "https://vocus.cc/article/67a85289fd8978000171b67e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a85289fd8978000171b67e.webp"
+      "photo": "assets/insight-photos/67a85289fd8978000171b67e.webp",
+      "readId": "67a85289fd8978000171b67e",
+      "words": 4005,
+      "minutes": 14,
+      "initialViews": 611
     },
     {
       "title": "HR 工作者的『黑色幽默』：揭開你不知道的幾條人性潛規則",
       "date": "2025-02-09",
-      "link": "https://vocus.cc/article/67a81ebafd8978000167fdeb",
       "tag": "職場政治學",
       "body": "公司裡常有兩種版本的規則，一種寫進辦法，另一種等到有人申請例外時才會出現。\n作者用黑色幽默寫人資工作的日常矛盾。笑點過後，值得追問的往往是誰有權破例、誰負責向同事解釋，以及誰要承擔先例留下的麻煩。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67a81ebafd8978000167fdeb.webp",
-      "story": "67a81ebafd8978000167fdeb"
+      "story": "67a81ebafd8978000167fdeb",
+      "readId": "67a81ebafd8978000167fdeb",
+      "words": 1842,
+      "minutes": 7,
+      "initialViews": 11372
     },
     {
       "title": "如何在職場創造 職涯的『槓桿效益』",
@@ -2928,21 +3651,27 @@ window.OP_CATALOG = {
       "body": "職場上，努力並不等於成功，關鍵在於是否善用槓桿效益（Leverage Effect）。槓桿思維能讓有限資源創造最大價值，區分高效與無效勞動者。文章解析三大槓桿：時間槓桿、人脈槓桿、系統槓桿。掌握槓桿，讓你用一半的努力，創造十倍價值，不再被工作壓榨，而是成為掌控職場規則的人。",
       "date": "2025-02-09",
       "story": "67a76cd0fd89780001490fe5",
-      "link": "https://vocus.cc/article/67a76cd0fd89780001490fe5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a76cd0fd89780001490fe5.webp"
+      "photo": "assets/insight-photos/67a76cd0fd89780001490fe5.webp",
+      "readId": "67a76cd0fd89780001490fe5",
+      "words": 3719,
+      "minutes": 13,
+      "initialViews": 1015
     },
     {
       "title": "【人資對話錄】影響力的藝術——顧問與HR的深度對話",
       "date": "2025-02-08",
-      "link": "https://vocus.cc/article/67a70b74fd897800013200e3",
       "tag": "職場政治學",
       "body": "人資提案明明有數據，也有主管支持，為何到了要各部門出人時就談不下去？\n一場顧問與年輕人資的對話，帶出互惠、信任與說服的不同做法。把自己最近一次提案拿來對照，看看你向對方要了什麼，又替他解決了什麼問題。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67a70b74fd897800013200e3.webp",
-      "story": "67a70b74fd897800013200e3"
+      "story": "67a70b74fd897800013200e3",
+      "readId": "67a70b74fd897800013200e3",
+      "words": 6016,
+      "minutes": 21,
+      "initialViews": 976
     },
     {
       "title": "如何徵選有『感恩之心』的人？企業成功的關鍵選才之一",
@@ -2950,21 +3679,27 @@ window.OP_CATALOG = {
       "body": "這篇文章探討職場中「感恩」的重要性，並提供如何在招聘、面試、企業文化建立等方面篩選及培養員工的感恩心態。文章以案例分析、心理學理論、面試技巧和企業文化建設等多個面向闡述，如何透過面試問題、心理測驗、公開感謝機制、感恩日記制度等方法，提升企業的感恩文化，並藉此提升員工忠誠度、降低離職率和提高工作效率。",
       "date": "2025-02-07",
       "story": "67a5f875fd89780001fbadcf",
-      "link": "https://vocus.cc/article/67a5f875fd89780001fbadcf",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a5f875fd89780001fbadcf.webp"
+      "photo": "assets/insight-photos/67a5f875fd89780001fbadcf.webp",
+      "readId": "67a5f875fd89780001fbadcf",
+      "words": 4146,
+      "minutes": 14,
+      "initialViews": 1803
     },
     {
       "title": "從『安靜辭職』到『咖啡打卡』——美國職場的權力天平正在糾結",
       "date": "2025-02-07",
-      "link": "https://vocus.cc/article/67a4e396fd89780001c388f1",
       "tag": "職場政治學",
       "body": "公司要求員工回辦公室，員工刷完卡、喝完咖啡就離開。這場角力究竟在爭什麼？\n從美國職場的出勤爭議，觀察主管怎麼確認工作有在推進，員工又怎麼捍衛自主安排時間的空間。當考核只剩到場紀錄，人們自然會想辦法把那筆紀錄做好看。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67a4e396fd89780001c388f1.webp",
-      "story": "67a4e396fd89780001c388f1"
+      "story": "67a4e396fd89780001c388f1",
+      "readId": "67a4e396fd89780001c388f1",
+      "words": 2116,
+      "minutes": 8,
+      "initialViews": 1091
     },
     {
       "title": "解析新創企業該如何為『業務人員』設計薪資架構",
@@ -2972,10 +3707,13 @@ window.OP_CATALOG = {
       "body": "📢 新創業務薪資攻略：高底薪 vs. 高獎金，怎麼選？ 🚀 薪資不只是數字，而是企業戰略！ 不同成長階段，業務薪資模式也不同： ✅ 創業期：低底薪+高獎金，吸引「獵人型」業務開拓市場 ✅ 成長期：中底薪+穩定獎金，讓「農夫型」業務深耕客戶 ✅ 成熟期：高底薪+長期獎勵，強化品牌與客戶關係",
       "date": "2025-02-06",
       "story": "67a096fbfd89780001294ec0",
-      "link": "https://vocus.cc/article/67a096fbfd89780001294ec0",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a096fbfd89780001294ec0.webp"
+      "photo": "assets/insight-photos/67a096fbfd89780001294ec0.webp",
+      "readId": "67a096fbfd89780001294ec0",
+      "words": 1841,
+      "minutes": 7,
+      "initialViews": 1367
     },
     {
       "title": "我如何面對與應對我自己的『冒牌者症候群』？",
@@ -2983,10 +3721,13 @@ window.OP_CATALOG = {
       "body": "你是否曾經像我一樣，長期在工作中、專業領域，甚至日常生活中，懷疑自己不配擁有現在的成績？ 總覺得自己不夠好，害怕被他人發現自己「其實沒那麼厲害」？ 這種難以言喻的焦慮與不安，曾讓我懷疑自己是否真的有能力，甚至開始害怕新的機會與挑戰。",
       "date": "2025-02-05",
       "story": "67a365b8fd8978000162ea2f",
-      "link": "https://vocus.cc/article/67a365b8fd8978000162ea2f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a365b8fd8978000162ea2f.webp"
+      "photo": "assets/insight-photos/67a365b8fd8978000162ea2f.webp",
+      "readId": "67a365b8fd8978000162ea2f",
+      "words": 2519,
+      "minutes": 9,
+      "initialViews": 872
     },
     {
       "title": "面試最後「你有問題要問嗎？」—— 千萬別提問這 5 類「笨問題」！",
@@ -2994,9 +3735,12 @@ window.OP_CATALOG = {
       "body": "🔥 面試成功關鍵，就在最後一問！ 🔥 別讓「你有問題要問嗎？」這句話成為你的 扣分陷阱！這篇文章教你避開 5 類笨提問，並提供 高分關鍵問法，讓面試官對你印象深刻、提高錄取機率！📈 立即收藏，讓你的面試更有競爭力！ #面試技巧 #職場攻略 #求職必看",
       "date": "2025-02-05",
       "story": "67a238e9fd897800012e2c3c",
-      "link": "https://vocus.cc/article/67a238e9fd897800012e2c3c",
       "byline": "盧世安（世安哥）",
-      "series": ""
+      "series": "",
+      "readId": "67a238e9fd897800012e2c3c",
+      "words": 1514,
+      "minutes": 6,
+      "initialViews": 440
     },
     {
       "title": "人資工作者的『英雄之旅』——在組織戰場上成長與突破的十二階段",
@@ -3004,10 +3748,13 @@ window.OP_CATALOG = {
       "body": "本文以「英雄之旅」框架解析人資工作者的職涯成長歷程，將 HR 的挑戰比喻為史詩級冒險。從初入行的迷惘，到遭遇組織變革的召喚，再到面對阻力與突破瓶頸，HR 必須培養戰略思維，找到盟友，克服敵人，最終成為組織變革的推動者。",
       "date": "2025-02-04",
       "story": "67a1ebacfd897800011bb01a",
-      "link": "https://vocus.cc/article/67a1ebacfd897800011bb01a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a1ebacfd897800011bb01a.webp"
+      "photo": "assets/insight-photos/67a1ebacfd897800011bb01a.webp",
+      "readId": "67a1ebacfd897800011bb01a",
+      "words": 3686,
+      "minutes": 13,
+      "initialViews": 989
     },
     {
       "title": "對員工『大聲講話』也算霸凌嗎？(*_*)",
@@ -3015,10 +3762,13 @@ window.OP_CATALOG = {
       "body": "主管對員工大聲說話是否構成霸凌？本文探討主管言語霸凌的界線，並提出「霸凌333要件」：三個月內，三人同步證詞，三個不同事件，作為判斷依據。作者建議主管避免大聲斥責，改進溝通方式，並於2025/02/14線上課程分享實戰技巧。",
       "date": "2025-02-04",
       "story": "67a0f67afd897800013fdade",
-      "link": "https://vocus.cc/article/67a0f67afd897800013fdade",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a0f67afd897800013fdade.webp"
+      "photo": "assets/insight-photos/67a0f67afd897800013fdade.webp",
+      "readId": "67a0f67afd897800013fdade",
+      "words": 1762,
+      "minutes": 6,
+      "initialViews": 1504
     },
     {
       "title": "我的『社群人脈觀』：只有連結，沒有經營",
@@ -3026,10 +3776,13 @@ window.OP_CATALOG = {
       "body": "人際關係不該是刻意「經營」，而是自然的「連結」。真正穩固的人脈來自長期的信任、價值交換，而非短期的請客送禮。我的KPI不是有多少人認識我，而是我認識的人彼此是否有價值連結。此外，懂得「成功麻煩別人」，反而能強化人際關係。最重要的是，提升自身價值，自然會吸引對的人。",
       "date": "2025-02-03",
       "story": "67a04c3dfd897800011900bc",
-      "link": "https://vocus.cc/article/67a04c3dfd897800011900bc",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a04c3dfd897800011900bc.webp"
+      "photo": "assets/insight-photos/67a04c3dfd897800011900bc.webp",
+      "readId": "67a04c3dfd897800011900bc",
+      "words": 1943,
+      "minutes": 7,
+      "initialViews": 214
     },
     {
       "title": "機器人供應鏈：你的職涯地圖與求職指南",
@@ -3037,10 +3790,13 @@ window.OP_CATALOG = {
       "body": "這篇文章針對機器人供應鏈圖表，從求職者角度出發，分析其價值與意義，並提供如何善用圖表資訊進行職涯規劃、企業選擇及面試準備等建議。文章涵蓋產業趨勢、技能匹配、目標企業研究、面試技巧等面向，並鼓勵求職者結合個人興趣與產業熱點，克服進入高科技產業的挑戰。",
       "date": "2025-02-03",
       "story": "67a04206fd8978000116e7fa",
-      "link": "https://vocus.cc/article/67a04206fd8978000116e7fa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67a04206fd8978000116e7fa.webp"
+      "photo": "assets/insight-photos/67a04206fd8978000116e7fa.webp",
+      "readId": "67a04206fd8978000116e7fa",
+      "words": 1938,
+      "minutes": 7,
+      "initialViews": 407
     },
     {
       "title": "怎麼判斷一個男人是否『假裝愛你』？ ～ 以人資視角，解析愛情的10大警訊",
@@ -3048,10 +3804,13 @@ window.OP_CATALOG = {
       "body": "愛情就像一場職場競爭，我們需要找到真正願意長期投入的伴侶。本文以人力資源管理的專業角度，分析愛情中的十大警訊，教你如何識別「假愛情」，避免情感詐騙，找到適合你的真愛。",
       "date": "2025-02-02",
       "story": "679f846afd89780001f6b5c1",
-      "link": "https://vocus.cc/article/679f846afd89780001f6b5c1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/679f846afd89780001f6b5c1.webp"
+      "photo": "assets/insight-photos/679f846afd89780001f6b5c1.webp",
+      "readId": "679f846afd89780001f6b5c1",
+      "words": 5027,
+      "minutes": 17,
+      "initialViews": 9092
     },
     {
       "title": "2026 的自己，給2025 現在的我 的一封信 (*^__^*)",
@@ -3059,21 +3818,27 @@ window.OP_CATALOG = {
       "body": "這篇文章是寫給未來一年的自己，反思過去一年的創作歷程，提醒自己不要只是成為「內容產出機器」，要保有學習熱情，建立核心競爭力，累積護城河，並提醒自己保有對學習的熱情，以及提升個人品牌價值。",
       "date": "2025-01-31",
       "story": "679c6957fd8978000152d49f",
-      "link": "https://vocus.cc/article/679c6957fd8978000152d49f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/679c6957fd8978000152d49f.webp"
+      "photo": "assets/insight-photos/679c6957fd8978000152d49f.webp",
+      "readId": "679c6957fd8978000152d49f",
+      "words": 1017,
+      "minutes": 4,
+      "initialViews": 934
     },
     {
       "title": "『貶低』：職場中無聲的權力遊戲與隱藏的政治手段 ～【職場政治學】系列",
       "date": "2025-01-27",
-      "link": "https://vocus.cc/article/6796fabafd89780001687f25",
       "tag": "職場政治學",
       "body": "「這麼簡單也要問？」一句話，就能把討論從工作問題轉成對提問者能力的審判。\n貶低常常藏在玩笑、比較或看似善意的指導裡。閱讀時可以留意誰因此失去發言機會，再想想如何把問題帶回具體標準，要求對方說明哪個步驟需要修正。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6796fabafd89780001687f25.webp",
-      "story": "6796fabafd89780001687f25"
+      "story": "6796fabafd89780001687f25",
+      "readId": "6796fabafd89780001687f25",
+      "words": 2495,
+      "minutes": 9,
+      "initialViews": 734
     },
     {
       "title": "【HR日常 對話錄】關於年後『離職潮』",
@@ -3081,21 +3846,27 @@ window.OP_CATALOG = {
       "body": "本文探討年後離職潮的現象，從HR和管理者的角度深入分析員工離職的深層原因，並提出解決方案。文章以職場對話的形式，引導讀者思考離職背後隱藏的問題，以及如何建立更健康的組織文化，提升員工的留任率。",
       "date": "2025-01-26",
       "story": "679611b9fd8978000143ef5f",
-      "link": "https://vocus.cc/article/679611b9fd8978000143ef5f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/679611b9fd8978000143ef5f.webp"
+      "photo": "assets/insight-photos/679611b9fd8978000143ef5f.webp",
+      "readId": "679611b9fd8978000143ef5f",
+      "words": 5391,
+      "minutes": 18,
+      "initialViews": 831
     },
     {
       "title": "從『越級溝通』談『職場倫理』的眉角 ~ 【職場政治學】系列",
       "date": "2025-01-25",
-      "link": "https://vocus.cc/article/6794a954fd897800010d4656",
       "tag": "職場政治學",
       "body": "大主管直接交代任務，還說「不用麻煩你主管」。答應以後，原本的工作誰來重新排序？\n越級溝通有時能節省時間，也可能讓執行者夾在兩條指揮線之間。作者談扁平組織裡依舊存在的權責與分寸，尤其是誰需要知情、誰能調動資源，以及成果要向誰回報。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6794a954fd897800010d4656.webp",
-      "story": "6794a954fd897800010d4656"
+      "story": "6794a954fd897800010d4656",
+      "readId": "6794a954fd897800010d4656",
+      "words": 1924,
+      "minutes": 7,
+      "initialViews": 739
     },
     {
       "title": "企業支持員工「Gap Year」：人才投資還是高風險豪賭？",
@@ -3103,10 +3874,13 @@ window.OP_CATALOG = {
       "body": "企業支持員工暫停工作一年，進行個人探索或學習的「Gap Year」概念正逐漸興起。本文探討Gap Year 的定義、價值、對不同年齡層員工的影響，以及企業實施Gap Year可能面臨的挑戰與解決方案，並強調其作為提升員工幸福感及企業文化的重要策略。",
       "date": "2025-01-18",
       "story": "678bc4b0fd8978000113b6f8",
-      "link": "https://vocus.cc/article/678bc4b0fd8978000113b6f8",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/678bc4b0fd8978000113b6f8.webp"
+      "photo": "assets/insight-photos/678bc4b0fd8978000113b6f8.webp",
+      "readId": "678bc4b0fd8978000113b6f8",
+      "words": 2349,
+      "minutes": 8,
+      "initialViews": 173
     },
     {
       "title": "AI時代的關鍵職能：『提問力』 ～ 以行動學習為起點",
@@ -3114,10 +3888,13 @@ window.OP_CATALOG = {
       "body": "提問力，在AI時代已成為核心競爭力。本文深入探討提問力的三個層次：個人、組織和趨勢，並以實際案例說明如何透過提問力解決問題、創造商機。文章也介紹行動學習方法，作為培養提問力的有效工具，並強調建立提問導向的企業文化的重要性。",
       "date": "2025-01-16",
       "story": "6788f7abfd89780001a8239b",
-      "link": "https://vocus.cc/article/6788f7abfd89780001a8239b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6788f7abfd89780001a8239b.webp"
+      "photo": "assets/insight-photos/6788f7abfd89780001a8239b.webp",
+      "readId": "6788f7abfd89780001a8239b",
+      "words": 4045,
+      "minutes": 14,
+      "initialViews": 759
     },
     {
       "title": "如何徵選『業務員』：情境式面談的運用與範例解析【面談秘笈系列】",
@@ -3125,10 +3902,13 @@ window.OP_CATALOG = {
       "body": "本文探討如何透過情境式面談，有效甄選具備抗壓性、適應力與堅毅品格的業務人才。以「敲門十次」的案例，說明情境式面談如何模擬真實工作情境，評估應徵者的反應與特質，並分析其優缺點。",
       "date": "2025-01-14",
       "story": "6785c08dfd897800018b32b5",
-      "link": "https://vocus.cc/article/6785c08dfd897800018b32b5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6785c08dfd897800018b32b5.webp"
+      "photo": "assets/insight-photos/6785c08dfd897800018b32b5.webp",
+      "readId": "6785c08dfd897800018b32b5",
+      "words": 2067,
+      "minutes": 7,
+      "initialViews": 783
     },
     {
       "title": "求職面試時「不該說的話」與「該說的話」",
@@ -3136,9 +3916,12 @@ window.OP_CATALOG = {
       "body": "如何避免踩雷，讓身為求職者的你的表現的更專業、更自信，在面試中，回答方式直接影響到面試官對你的印象。有時一句話看似無害，但可能揭露你的準備不足、自信問題，甚至不適合該角色。 以下我們將逐一解析十一個常見的「不該說的話」，並提供替代方案，助你避免陷阱、脫穎而出。",
       "date": "2025-01-08",
       "story": "677e6c9dfd8978000198110d",
-      "link": "https://vocus.cc/article/677e6c9dfd8978000198110d",
       "byline": "盧世安（世安哥）",
-      "series": ""
+      "series": "",
+      "readId": "677e6c9dfd8978000198110d",
+      "words": 2204,
+      "minutes": 8,
+      "initialViews": 245
     },
     {
       "title": "以賽亞·柏林（Isaiah Berlin）哲學思考在21世紀的價值與啟示",
@@ -3146,10 +3929,13 @@ window.OP_CATALOG = {
       "body": "本文探討以賽亞·柏林自由哲學在21世紀的價值，特別是他提出的「消極自由」、「積極自由」和「多元價值主義」。在社群媒體和人工智慧高度發展的時代，柏林的思想有助於我們理解自由的矛盾性，以及如何在資訊爆炸和監控科技的環境中保護個人自由。文章也分析了柏林的思想在全球政治、數位時代和新右翼思潮中的應用和挑戰。",
       "date": "2025-01-07",
       "story": "677c7bd3fd8978000177a0bb",
-      "link": "https://vocus.cc/article/677c7bd3fd8978000177a0bb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/677c7bd3fd8978000177a0bb.webp"
+      "photo": "assets/insight-photos/677c7bd3fd8978000177a0bb.webp",
+      "readId": "677c7bd3fd8978000177a0bb",
+      "words": 2581,
+      "minutes": 9,
+      "initialViews": 506
     },
     {
       "title": "『行動學習 x 職涯輔導』：打破框架，開啟職涯探索的新可能",
@@ -3157,10 +3943,13 @@ window.OP_CATALOG = {
       "body": "「行動學習」結合職涯輔導，引導個案在不確定性中探索職涯方向，打破傳統職涯輔導的限制，培養個案的動態適應和問題解決能力。課程強調自我認識、動態適應、多元選擇和行動落地，並透過小組多元視角的交互作用，激發創造性思維。",
       "date": "2025-01-05",
       "story": "677909e5fd897800014c5db9",
-      "link": "https://vocus.cc/article/677909e5fd897800014c5db9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/677909e5fd897800014c5db9.webp"
+      "photo": "assets/insight-photos/677909e5fd897800014c5db9.webp",
+      "readId": "677909e5fd897800014c5db9",
+      "words": 2587,
+      "minutes": 9,
+      "initialViews": 528
     },
     {
       "title": "淺談『內容產業』的核心價值與進化之路 ～ 從 生產結構、消費結構與社會結構三者來看",
@@ -3168,10 +3957,13 @@ window.OP_CATALOG = {
       "body": "本文探討線上課程市場的「紅海」現象，並以出版業和唱片業的成功經驗為例，分析如何突破困境，創造新的價值。文章指出，內容產業的核心價值並非產品本身，而是其背後所蘊含的意義、學習體驗及行為改變，強調內容產業需注重多元媒介融合、社群經營以及創造成果感。",
       "date": "2025-01-04",
       "story": "6778d152fd89780001492f06",
-      "link": "https://vocus.cc/article/6778d152fd89780001492f06",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6778d152fd89780001492f06.webp"
+      "photo": "assets/insight-photos/6778d152fd89780001492f06.webp",
+      "readId": "6778d152fd89780001492f06",
+      "words": 2801,
+      "minutes": 10,
+      "initialViews": 478
     },
     {
       "title": "啟蒙，其實仍然是一個『現在進行式』......",
@@ -3179,10 +3971,13 @@ window.OP_CATALOG = {
       "body": "啟蒙運動並未終結，反而在現代社會以更複雜的方式持續進行。本文探討了現代社會中資訊爆炸、數位化困境、以及啟蒙的分層現象（被啟蒙者、半啟蒙者、未啟蒙者），並分析科技、教育和社會行動在現代啟蒙中的作用。",
       "date": "2024-12-30",
       "story": "67722fdffd897800017078e2",
-      "link": "https://vocus.cc/article/67722fdffd897800017078e2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67722fdffd897800017078e2.webp"
+      "photo": "assets/insight-photos/67722fdffd897800017078e2.webp",
+      "readId": "67722fdffd897800017078e2",
+      "words": 2706,
+      "minutes": 10,
+      "initialViews": 212
     },
     {
       "title": "當正義成為一種武器：『正義魔人』小解析",
@@ -3190,10 +3985,13 @@ window.OP_CATALOG = {
       "body": "正義魔人現象在社群媒體時代日益嚴重，文章探討其心理機制、社群媒體放大效應，以及與道德相對主義的衝突。正義魔人的問題不在於評判尺度，而在於強迫他人認同，呼籲反思正義的本質，應尊重多元價值，以對話解決問題而非情緒化批判。",
       "date": "2024-12-28",
       "story": "676fc82dfd8978000150d18d",
-      "link": "https://vocus.cc/article/676fc82dfd8978000150d18d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/676fc82dfd8978000150d18d.webp"
+      "photo": "assets/insight-photos/676fc82dfd8978000150d18d.webp",
+      "readId": "676fc82dfd8978000150d18d",
+      "words": 2335,
+      "minutes": 8,
+      "initialViews": 811
     },
     {
       "title": "【行動學習 Action Learning】的歷史溯源：從一個『提問』到全球解決方案的革命",
@@ -3201,10 +3999,13 @@ window.OP_CATALOG = {
       "body": "行動學習（Action Learning）源於英國煤礦業的困境，其核心是透過提問、行動和反思來解決真實問題。文章詳細探討其發展歷程，並以煤礦業、比利時工業項目、MIT MBA課程、英國NHS以及芬蘭教育為例，說明行動學習在各個領域的成功應用。",
       "date": "2024-12-27",
       "story": "676d9d8afd89780001367a14",
-      "link": "https://vocus.cc/article/676d9d8afd89780001367a14",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/676d9d8afd89780001367a14.webp"
+      "photo": "assets/insight-photos/676d9d8afd89780001367a14.webp",
+      "readId": "676d9d8afd89780001367a14",
+      "words": 5076,
+      "minutes": 17,
+      "initialViews": 906
     },
     {
       "title": "『系統排列』是解開人生謎題的鑰匙，還是另一個無解的謎？",
@@ -3212,21 +4013,27 @@ window.OP_CATALOG = {
       "body": "系統排列是一種由德國心理治療師伯特·海寧格創立的心理療法，旨在透過身體位置和情感反應探索家庭系統中的隱藏動力。雖然其支持者認為這是一種有效的療癒工具，能引導情感釋放與重建人際關係，但缺乏科學證據及專業規範的問題引發了廣泛的爭議。",
       "date": "2024-12-24",
       "story": "676a1952fd897800012daea3",
-      "link": "https://vocus.cc/article/676a1952fd897800012daea3",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/676a1952fd897800012daea3.webp"
+      "photo": "assets/insight-photos/676a1952fd897800012daea3.webp",
+      "readId": "676a1952fd897800012daea3",
+      "words": 3594,
+      "minutes": 12,
+      "initialViews": 1252
     },
     {
       "title": "【做一個HR，不應該盲目崇拜CEO】：蘭老師在2024最後一堂課的啟示",
       "date": "2024-12-23",
-      "link": "https://vocus.cc/article/67697204fd89780001265032",
       "tag": "職場政治學",
       "body": "執行長已經表態，人資還能提出一份和他期待不同的建議嗎？\n從一堂課上的觀察出發，作者談人資與最高主管之間的信任和專業距離。若每份分析都只替既定結論尋找理由，等到決策出了問題，公司又能從誰那裡聽到事前就存在的警訊？",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67697204fd89780001265032.webp",
-      "story": "67697204fd89780001265032"
+      "story": "67697204fd89780001265032",
+      "readId": "67697204fd89780001265032",
+      "words": 1629,
+      "minutes": 6,
+      "initialViews": 109
     },
     {
       "title": "解析【ARCI 當責模型】：讓責任分配化繁為簡的利器",
@@ -3234,10 +4041,13 @@ window.OP_CATALOG = {
       "body": "在當前企業環境中，明確的責任分配至關重要。ARCI 模型 能有效化解職場中的責任模糊問題，提升專案執行效率。本文探討了 ARCI 模型的歷史、發展及其在企業中的實際應用，並通過實例說明如何透過角色清晰化實現更強的團隊合作與組織文化變革。",
       "date": "2024-12-23",
       "story": "67692ed4fd89780001228dd9",
-      "link": "https://vocus.cc/article/67692ed4fd89780001228dd9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67692ed4fd89780001228dd9.webp"
+      "photo": "assets/insight-photos/67692ed4fd89780001228dd9.webp",
+      "readId": "67692ed4fd89780001228dd9",
+      "words": 5050,
+      "minutes": 17,
+      "initialViews": 1179
     },
     {
       "title": "2024代表字：「腦腐 Brain Rot」：數位時代的心智挑戰",
@@ -3245,10 +4055,13 @@ window.OP_CATALOG = {
       "body": "在數位時代，短影音和社群媒體的誘惑讓我們的注意力與思維能力逐漸退化，形成「腦腐」的現象。本文探討了「腦腐」的成因與影響，並提供實用的建議幫助讀者重新掌控生活，擺脫數位產品的馴化。透過改善生活習慣、增強深度思考的能力，讓我們在快節奏的時代中找到屬於自己的心靈自由。",
       "date": "2024-12-22",
       "story": "676789a3fd897800010a784c",
-      "link": "https://vocus.cc/article/676789a3fd897800010a784c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/676789a3fd897800010a784c.webp"
+      "photo": "assets/insight-photos/676789a3fd897800010a784c.webp",
+      "readId": "676789a3fd897800010a784c",
+      "words": 2786,
+      "minutes": 10,
+      "initialViews": 643
     },
     {
       "title": "求職履歷的本質：不是『經歷』，而是『技能』",
@@ -3256,10 +4069,13 @@ window.OP_CATALOG = {
       "body": "履歷的成功關鍵在於技能，而非僅僅是工作經歷的長度。雖然過往經歷提供了背景，但真正吸引面試官是應聘者在這些經歷中獲得的技能和實際成果。本文探討如何有效地將技能融入履歷中，包括量化成果、關鍵詞匹配和運用STAR法則，以提升在求職市場中的競爭力。透過這些方法，求職者能夠清晰地展示其能為未來職位帶來的價值。",
       "date": "2024-12-20",
       "story": "67653569fd89780001f1e316",
-      "link": "https://vocus.cc/article/67653569fd89780001f1e316",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67653569fd89780001f1e316.webp"
+      "photo": "assets/insight-photos/67653569fd89780001f1e316.webp",
+      "readId": "67653569fd89780001f1e316",
+      "words": 2005,
+      "minutes": 7,
+      "initialViews": 695
     },
     {
       "title": "新創『策略經營』的企業文化三角基石：合理性、透明度與目標感",
@@ -3267,10 +4083,13 @@ window.OP_CATALOG = {
       "body": "新創企業的成功關鍵不僅在於創新和資金，更在於構建穩固的文化基石：合理性、透明度與目標感。這三者在策略經營中相輔相成，合理性是穩定發展的根基，透明度是協作的橋樑，目標感是驅動成長的動力。當新創企業將這些文化價值融入策略，便能在資源有限的情況下高效運作，吸引人才與資本，實現短期突破與長期成功。",
       "date": "2024-12-18",
       "story": "6762ab84fd89780001f222a7",
-      "link": "https://vocus.cc/article/6762ab84fd89780001f222a7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6762ab84fd89780001f222a7.webp"
+      "photo": "assets/insight-photos/6762ab84fd89780001f222a7.webp",
+      "readId": "6762ab84fd89780001f222a7",
+      "words": 2347,
+      "minutes": 8,
+      "initialViews": 389
     },
     {
       "title": "創業家如何解析自己『真正擅長』的事？",
@@ -3278,10 +4097,13 @@ window.OP_CATALOG = {
       "body": "創業是一條充滿挑戰的道路，能否成功不僅取決於市場、產品或資金，更重要的是創業家是否能發揮自己的核心能力。但如何清楚知道自己真正擅長什麼？以下將從不同角度解析創業家如何挖掘自身優勢，讓天賦為創業之路添磚加瓦。",
       "date": "2024-12-15",
       "story": "675dc59afd89780001f09060",
-      "link": "https://vocus.cc/article/675dc59afd89780001f09060",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/675dc59afd89780001f09060.webp"
+      "photo": "assets/insight-photos/675dc59afd89780001f09060.webp",
+      "readId": "675dc59afd89780001f09060",
+      "words": 1622,
+      "minutes": 6,
+      "initialViews": 147
     },
     {
       "title": "解決管理的糾結：『新派/舊派』管理模式與『人才九宮格』的配對之道",
@@ -3289,10 +4111,13 @@ window.OP_CATALOG = {
       "body": "本文探討了新派管理與舊派管理之間的動態平衡，強調穩定性和創新性在企業運營中的重要性。隨著Z世代對自由與自主的需求增加，許多公司選擇混搭管理策略，成功結合兩者以提升整體效率。透過明斯基的管理哲學，企業需在風險與穩定之間找到最佳解，以實現長期可持續發展。",
       "date": "2024-12-14",
       "story": "675be786fd89780001d3ec88",
-      "link": "https://vocus.cc/article/675be786fd89780001d3ec88",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/675be786fd89780001d3ec88.webp"
+      "photo": "assets/insight-photos/675be786fd89780001d3ec88.webp",
+      "readId": "675be786fd89780001d3ec88",
+      "words": 5678,
+      "minutes": 19,
+      "initialViews": 997
     },
     {
       "title": "【人資焦點 對話錄】HR自身之KPI的新思考",
@@ -3300,10 +4125,13 @@ window.OP_CATALOG = {
       "body": "開場：KPI是期待，還是壓力？ 蘭老師：「佳慧，我問你一個直球問題。你覺得你現在工作的KPI，是一種對自我產出的期待，還是單純為了考績而做的？」 佳慧：「說實話喔？其實一半一半。考績當然重要啊，這是直接影響年終獎金的東西嘛！但我又常常覺得，這些KPI不是我真正在乎的，我想做點有意義的事，可現",
       "date": "2024-12-12",
       "story": "6759be46fd897800018f5c39",
-      "link": "https://vocus.cc/article/6759be46fd897800018f5c39",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6759be46fd897800018f5c39.webp"
+      "photo": "assets/insight-photos/6759be46fd897800018f5c39.webp",
+      "readId": "6759be46fd897800018f5c39",
+      "words": 2233,
+      "minutes": 8,
+      "initialViews": 263
     },
     {
       "title": "【啟發洞見 對話錄】川普如何贏得2024美國總統大選～從『傳播學』角度深度剖析",
@@ -3311,10 +4139,13 @@ window.OP_CATALOG = {
       "body": "本文探討川普在2024年美國總統大選中的成功策略，強調他如何利用情感連結、心理學原理及媒體操作，進一步分析數據與直覺之間的對抗。研究顯示，川普贏得選民支持的關鍵在於他塑造的領導形象和能激發選民情感的口號。透過馬斯克的支持以及精準的情感內容設計，他進一步拓展了自己的支持基盤，展現非傳統政治的說服力。",
       "date": "2024-12-10",
       "story": "675820e7fd89780001f614ff",
-      "link": "https://vocus.cc/article/675820e7fd89780001f614ff",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/675820e7fd89780001f614ff.webp"
+      "photo": "assets/insight-photos/675820e7fd89780001f614ff.webp",
+      "readId": "675820e7fd89780001f614ff",
+      "words": 6862,
+      "minutes": 23,
+      "initialViews": 426
     },
     {
       "title": "【職場賦能 對話錄】解析強化『社交職能』的四個歷程",
@@ -3322,10 +4153,13 @@ window.OP_CATALOG = {
       "body": "“天下沒有陌生人，只有尚未認識的朋友。” 前言：社交，從恐懼到成長的旅程 你是否曾在聚會中悄悄躲到角落，害怕與陌生人交談？是否在會議中明明有想法，卻因擔心說錯而選擇沉默？事實上，社交能力並非天生，有些人擅長與人交流，是因為他們掌握了方法並經歷了持續的練習。而那些因為過往經歷而對社交產生恐懼的人，",
       "date": "2024-12-09",
       "story": "6752fccdfd897800017d7de4",
-      "link": "https://vocus.cc/article/6752fccdfd897800017d7de4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6752fccdfd897800017d7de4.webp"
+      "photo": "assets/insight-photos/6752fccdfd897800017d7de4.webp",
+      "readId": "6752fccdfd897800017d7de4",
+      "words": 6650,
+      "minutes": 23,
+      "initialViews": 598
     },
     {
       "title": "『職涯規劃』應該是立基於對『產業發展』的理解",
@@ -3333,10 +4167,13 @@ window.OP_CATALOG = {
       "body": "今天受邀到東海管院『高齡健康與運動學系』分享。我做了一些『客製化』的內容安排。三個小時的課程，除了該有的求職履歷與面談實務重點外，我主要想提醒這群大四的同學們三件事： 1.職涯規劃其實並不只是畫出一張時間表 真正的核心是對於產業發展的深刻理解。以高齡健康產業來說，這個領域看似尚未成熟，充滿著",
       "date": "2024-12-05",
       "story": "6751b523fd89780001626c89",
-      "link": "https://vocus.cc/article/6751b523fd89780001626c89",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6751b523fd89780001626c89.webp"
+      "photo": "assets/insight-photos/6751b523fd89780001626c89.webp",
+      "readId": "6751b523fd89780001626c89",
+      "words": 566,
+      "minutes": 2,
+      "initialViews": 82
     },
     {
       "title": "【工作賦能 對話錄】壓力轉化的契機：關於『心理韌性』的闡述",
@@ -3344,10 +4181,13 @@ window.OP_CATALOG = {
       "body": "情境說明 麥克是某家大型企業的中階主管，最近面臨極大的職場壓力。他所屬的部門肩負著推動公司業績增長的核心任務，然而高層頻繁調整策略，卻未提供足夠資源支持，導致基層員工怨聲載道。麥克被夾在高層與基層之間，不僅要滿足上級的高期望，還要安撫員工的情緒，結果身心俱疲。",
       "date": "2024-12-04",
       "story": "674fce8dfd89780001b94e26",
-      "link": "https://vocus.cc/article/674fce8dfd89780001b94e26",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/674fce8dfd89780001b94e26.webp"
+      "photo": "assets/insight-photos/674fce8dfd89780001b94e26.webp",
+      "readId": "674fce8dfd89780001b94e26",
+      "words": 4649,
+      "minutes": 16,
+      "initialViews": 666
     },
     {
       "title": "【管理思維 對話錄】如何避開『決策』的四大陷阱",
@@ -3355,21 +4195,27 @@ window.OP_CATALOG = {
       "body": "本文透過真實案例——1996年珠穆朗瑪峰登山悲劇，剖析決策中的四大陷阱：誤導性經驗（依賴過去成功模式）、誤導性預判（先入為主忽略替代方案）、不適當的個人利益（短期利益影響判斷）、不適當的情感依附（情感干擾理性），並針對這些陷阱，提出四大防禦策略。",
       "date": "2024-11-30",
       "story": "674a83e1fd89780001037034",
-      "link": "https://vocus.cc/article/674a83e1fd89780001037034",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/674a83e1fd89780001037034.webp"
+      "photo": "assets/insight-photos/674a83e1fd89780001037034.webp",
+      "readId": "674a83e1fd89780001037034",
+      "words": 4881,
+      "minutes": 17,
+      "initialViews": 440
     },
     {
       "title": "職場上『微霸凌、霸凌、性騷擾』三者的距離，比您想像的要短得多",
       "date": "2024-11-25",
-      "link": "https://vocus.cc/article/6744805afd89780001e63a00",
       "tag": "職場政治學",
       "body": "開玩笑的人握有排班權，聽的人還能自在地說「我不喜歡」嗎？\n從細微的羞辱到持續的權力濫用，這篇文章關注主管掌握職務和資源時，下屬表達拒絕的代價。讀者可以從自己的工作現場檢查，當事人有哪些能繞開利害關係人的反映管道。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6744805afd89780001e63a00.webp",
-      "story": "6744805afd89780001e63a00"
+      "story": "6744805afd89780001e63a00",
+      "readId": "6744805afd89780001e63a00",
+      "words": 2229,
+      "minutes": 8,
+      "initialViews": 888
     },
     {
       "title": "【策略人資 對話錄】傳產企業的人資挑戰與難題",
@@ -3377,10 +4223,13 @@ window.OP_CATALOG = {
       "body": "「在資源有限的情況下，能否找到答案，從來不取決於困難的大小，而取決於合作的深度。」 前言：傳產企業人資挑戰的真實縮影 在傳產中小企業內，資源有限卻挑戰無窮，特別是在新部門成立時，常伴隨著資源分配的爭議與內部矛盾。",
       "date": "2024-11-24",
       "story": "67431a30fd89780001a8797c",
-      "link": "https://vocus.cc/article/67431a30fd89780001a8797c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67431a30fd89780001a8797c.webp"
+      "photo": "assets/insight-photos/67431a30fd89780001a8797c.webp",
+      "readId": "67431a30fd89780001a8797c",
+      "words": 4740,
+      "minutes": 16,
+      "initialViews": 689
     },
     {
       "title": "【職涯輔導 對話錄】：如何用『職涯金字塔』構思自我發展藍圖框架",
@@ -3388,10 +4237,13 @@ window.OP_CATALOG = {
       "body": "全文摘要：本文記錄了一場職涯輔導對話，講述資深職涯顧問老孫如何運用「職涯金字塔」幫助迷茫的歷史系畢業生丹丹找到職涯方向。對話從丹丹的迷茫開場，逐步引導她理解金字塔的三層結構：甜蜜區（熱愛、擅長與市場需求的交集）、尖峰點（核心競爭力）、以及影響力（職場與社會價值）。",
       "date": "2024-11-22",
       "story": "673ff7c5fd897800017474d7",
-      "link": "https://vocus.cc/article/673ff7c5fd897800017474d7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/673ff7c5fd897800017474d7.webp"
+      "photo": "assets/insight-photos/673ff7c5fd897800017474d7.webp",
+      "readId": "673ff7c5fd897800017474d7",
+      "words": 6213,
+      "minutes": 21,
+      "initialViews": 567
     },
     {
       "title": "【職涯輔導 對話錄】職場的底層邏輯是什麼？~以BD專員為例",
@@ -3399,10 +4251,13 @@ window.OP_CATALOG = {
       "body": "第一章：困惑的來訪者 午後的陽光透過窗戶灑進辦公室，25歲的阿勇坐在職涯顧問李顧問的對面，顯得局促不安。他的語氣中透著掩不住的失落。",
       "date": "2024-11-21",
       "story": "673dd2ccfd89780001f38029",
-      "link": "https://vocus.cc/article/673dd2ccfd89780001f38029",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/673dd2ccfd89780001f38029.webp"
+      "photo": "assets/insight-photos/673dd2ccfd89780001f38029.webp",
+      "readId": "673dd2ccfd89780001f38029",
+      "words": 4153,
+      "minutes": 14,
+      "initialViews": 643
     },
     {
       "title": "【培訓規劃 對話錄】行動學習 vs. 領導力",
@@ -3410,10 +4265,13 @@ window.OP_CATALOG = {
       "body": "個案緣起 麥克，一位在HR領域打拼了十餘年的資深人資經理，二個多月前剛剛承接了一個重大挑戰——從一家外商公司被獵頭挖角到一家有900多名員工的中型傳產企業擔任人資部門的主管職務。這家公司，曾經是行業中的佼佼者，但隨著市場的變化和內部管理結構的老化，特別是中基層管理層的斷層，企業的競爭力逐漸下滑。",
       "date": "2024-11-17",
       "story": "6738b38bfd897800016bf235",
-      "link": "https://vocus.cc/article/6738b38bfd897800016bf235",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6738b38bfd897800016bf235.webp"
+      "photo": "assets/insight-photos/6738b38bfd897800016bf235.webp",
+      "readId": "6738b38bfd897800016bf235",
+      "words": 8133,
+      "minutes": 28,
+      "initialViews": 279
     },
     {
       "title": "【人資焦點 對話錄】初探企業文化建構～從『潛意識』與『無意識』出發",
@@ -3421,10 +4279,13 @@ window.OP_CATALOG = {
       "body": "情境描述：在一個寬敞而靜謐的會議室裡，陽光透過半拉開的窗簾照射進來，彷彿為這場對話增添了一絲溫暖的氛圍。企業文化建構顧問老趙坐在桌子一側，手中握著一杯冒著熱氣的咖啡，他的目光柔和而專注地看著對面的年輕人——企業二代小何。這個家族企業擁有五十家直營分店，小何在接手管理權後，卻感受到企業文化問題如同沉重",
       "date": "2024-11-15",
       "story": "67376725fd8978000159a2fe",
-      "link": "https://vocus.cc/article/67376725fd8978000159a2fe",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67376725fd8978000159a2fe.webp"
+      "photo": "assets/insight-photos/67376725fd8978000159a2fe.webp",
+      "readId": "67376725fd8978000159a2fe",
+      "words": 7290,
+      "minutes": 25,
+      "initialViews": 571
     },
     {
       "title": "【啟發洞見 對話錄】關於『懷疑論』的小解析",
@@ -3432,10 +4293,13 @@ window.OP_CATALOG = {
       "body": "那天，陽光灑滿了校園的每個角落，豆子抱著一本厚厚的哲學通論信步走在校園裡，腦袋裡充滿了各種念頭，似乎在思考著一些問題。自從上了陳老師的哲學概論課，他就像被打開了一扇新世界的大門。尤其是關於「懷疑論」的主題，讓他越想越著迷，但也越想越糊塗。",
       "date": "2024-11-14",
       "story": "6735bee7fd897800013cdbbf",
-      "link": "https://vocus.cc/article/6735bee7fd897800013cdbbf",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6735bee7fd897800013cdbbf.webp"
+      "photo": "assets/insight-photos/6735bee7fd897800013cdbbf.webp",
+      "readId": "6735bee7fd897800013cdbbf",
+      "words": 4090,
+      "minutes": 14,
+      "initialViews": 472
     },
     {
       "title": "【培訓規劃 對話錄】初探行動學習 Action Learning 的世界：重新定義學習與成長",
@@ -3443,10 +4307,13 @@ window.OP_CATALOG = {
       "body": "在當今快速變遷的職場環境中，行動學習作為一種「做中學」的模式，不僅能解決實際問題，還能促進團隊成長。本文透過丹尼與教練查爾斯的對話，深入探討行動學習的運作機制及其與傳統培訓的差異，並且揭示如何成為一位合格的行動學習教練。行動學習不僅幫助個體能力提升，更能塑造開放合作的團隊文化。",
       "date": "2024-11-13",
       "story": "67349a70fd89780001ca087e",
-      "link": "https://vocus.cc/article/67349a70fd89780001ca087e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67349a70fd89780001ca087e.webp"
+      "photo": "assets/insight-photos/67349a70fd89780001ca087e.webp",
+      "readId": "67349a70fd89780001ca087e",
+      "words": 5221,
+      "minutes": 18,
+      "initialViews": 659
     },
     {
       "title": "【培訓規劃 對話錄】如何運用『垃圾桶理論』設計一個有感/有用的『新人到職訓練』",
@@ -3454,10 +4321,13 @@ window.OP_CATALOG = {
       "body": "『在混亂中找到秩序，在隨機中抓住機會。』 - 詹姆斯·G·馬奇 (James G. March) 情境描述：陽光透過寬大的玻璃窗灑進辦公室，管理顧問老孫坐在桌前，面前是一杯冒著熱氣的茶。年輕的HR小許懷著滿腔困惑和一絲期待走進來。這場對話將圍繞如何設計出有感且有用的新員工到職訓練而展開，並深入探討",
       "date": "2024-11-12",
       "story": "67336109fd897800018bfef5",
-      "link": "https://vocus.cc/article/67336109fd897800018bfef5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67336109fd897800018bfef5.webp"
+      "photo": "assets/insight-photos/67336109fd897800018bfef5.webp",
+      "readId": "67336109fd897800018bfef5",
+      "words": 4069,
+      "minutes": 14,
+      "initialViews": 283
     },
     {
       "title": "【職涯輔導 對話錄】避免職場玻璃心——『高敏感特質』的小真篇",
@@ -3465,10 +4335,13 @@ window.OP_CATALOG = {
       "body": "本文探討一位高敏感族群的年輕女性，在職場中面對焦慮和不安的情況。透過輔導過程，她學會了情緒管理、自我價值重建和改善人際關係的策略。文章包含情緒筆記、主動互動和耐心自我肯定等具體步驟，幫助類似處境的人減少工作壓力，並增強社交信心。每一個小進步都值得被鼓勵，並提醒讀者在困難中尋找成長的契機。",
       "date": "2024-11-11",
       "story": "673206d9fd8978000189736d",
-      "link": "https://vocus.cc/article/673206d9fd8978000189736d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/673206d9fd8978000189736d.webp"
+      "photo": "assets/insight-photos/673206d9fd8978000189736d.webp",
+      "readId": "673206d9fd8978000189736d",
+      "words": 4655,
+      "minutes": 16,
+      "initialViews": 708
     },
     {
       "title": "【觀點交鋒 虛擬辯論會】主題：關於HRBP的『真實』與『形式』",
@@ -3476,10 +4349,13 @@ window.OP_CATALOG = {
       "body": "在關於HRBP（人力資源業務夥伴）制度是否應適用於所有企業的辯論中，支持方強調其戰略價值與長期效益，而反對方則認為成本負擔及文化不適應性使其不具普適性。本文深入探討了HRBP作用於不同企業的優缺點，並提出靈活調整HR策略的必要性。",
       "date": "2024-11-11",
       "story": "6731dbd3fd897800018691f0",
-      "link": "https://vocus.cc/article/6731dbd3fd897800018691f0",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6731dbd3fd897800018691f0.webp"
+      "photo": "assets/insight-photos/6731dbd3fd897800018691f0.webp",
+      "readId": "6731dbd3fd897800018691f0",
+      "words": 7314,
+      "minutes": 25,
+      "initialViews": 563
     },
     {
       "title": "【徵選面談 對話錄】如何找出『有抗壓力』的人選",
@@ -3487,10 +4363,13 @@ window.OP_CATALOG = {
       "body": "本文探討了在招聘過程中如何有效評估應聘者的抗壓能力，通過與專家的對話，分析了抗壓力的多層面定義，包括情緒管理、應變能力、自我調節等，並提供了針對這些能力的面試問題設計建議。透過具體案例，幫助招聘者在短時間內準確辨識真實的抗壓特質，從而找到適合的候選人。",
       "date": "2024-11-10",
       "story": "6730cf7efd8978000173f245",
-      "link": "https://vocus.cc/article/6730cf7efd8978000173f245",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6730cf7efd8978000173f245.webp"
+      "photo": "assets/insight-photos/6730cf7efd8978000173f245.webp",
+      "readId": "6730cf7efd8978000173f245",
+      "words": 4436,
+      "minutes": 15,
+      "initialViews": 1055
     },
     {
       "title": "【啟發洞見 對話錄】學習如何『學習』的底層邏輯：結合元認知與設計思考",
@@ -3498,10 +4377,13 @@ window.OP_CATALOG = {
       "body": "在當今競爭激烈的市場環境中，職業講師需要不斷調整教學策略以提升學員的學習效果。本文章探討小趙轉行成為講師的過程，如何將元認知和設計思考相結合，以實現真正的行為改變。透過模擬情境、反饋機制及具挑戰性的目標設定，幫助學員從被動接受者轉變為主動學習者，最終促進持續的成長與反思。",
       "date": "2024-11-08",
       "story": "672d9411fd89780001ff295f",
-      "link": "https://vocus.cc/article/672d9411fd89780001ff295f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/672d9411fd89780001ff295f.webp"
+      "photo": "assets/insight-photos/672d9411fd89780001ff295f.webp",
+      "readId": "672d9411fd89780001ff295f",
+      "words": 4319,
+      "minutes": 15,
+      "initialViews": 455
     },
     {
       "title": "【職涯輔導 對話錄】解析『敏捷式』職涯輔導模式~以採購專員為例",
@@ -3509,10 +4391,13 @@ window.OP_CATALOG = {
       "body": "在當今快變的職場環境中，許多人面對職涯的停滯與焦慮。本文透過小許的故事，介紹敏捷式職涯輔導如何幫助職場人士找到突破的方法。從垂直發展、橫向拓展到產業轉型，逐步制定行動計劃與反饋機制，再透過小範圍實驗檢視結果，協助職場人士在不斷變化的環境中找到合適的發展方向。",
       "date": "2024-11-07",
       "story": "672c645cfd8978000176de73",
-      "link": "https://vocus.cc/article/672c645cfd8978000176de73",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/672c645cfd8978000176de73.webp"
+      "photo": "assets/insight-photos/672c645cfd8978000176de73.webp",
+      "readId": "672c645cfd8978000176de73",
+      "words": 5501,
+      "minutes": 19,
+      "initialViews": 493
     },
     {
       "title": "【觀點交鋒 虛擬辯論會】主題：『遠距工作』的得與失",
@@ -3520,10 +4405,13 @@ window.OP_CATALOG = {
       "body": "本文探討了關於遠距工作的辯論，涉及支持者與反對者對其不同的觀點。支持派認為遠距工作提升了員工的自由度與工作效率，促進了全球化合作及心理健康，而反對派則指出了其對企業文化、員工生產力及心理健康的負面影響。通過分析這些觀點，本文揭示了遠距工作的多面性以及在未來職場中的潛在發展趨勢。",
       "date": "2024-11-07",
       "story": "672c4bd7fd8978000174e01a",
-      "link": "https://vocus.cc/article/672c4bd7fd8978000174e01a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/672c4bd7fd8978000174e01a.webp"
+      "photo": "assets/insight-photos/672c4bd7fd8978000174e01a.webp",
+      "readId": "672c4bd7fd8978000174e01a",
+      "words": 9349,
+      "minutes": 32,
+      "initialViews": 268
     },
     {
       "title": "【面談徵選 對話錄】如何找出具有『意志力』的人",
@@ -3531,10 +4419,13 @@ window.OP_CATALOG = {
       "body": "情境描述：在一個秋高氣爽的午後，杜小姐特地約了沈經理來到市中心的一家咖啡廳。這家咖啡廳以手沖咖啡聞名，環境安靜，座位舒適，是許多職場人士交換想法的熱門聚集地。杜小姐今天帶著一肚子的疑問而來，她最近在公司負責一個重要的招募專案——為業務部徵選一位高階主管。",
       "date": "2024-11-06",
       "story": "672ae834fd8978000116c59e",
-      "link": "https://vocus.cc/article/672ae834fd8978000116c59e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/672ae834fd8978000116c59e.webp"
+      "photo": "assets/insight-photos/672ae834fd8978000116c59e.webp",
+      "readId": "672ae834fd8978000116c59e",
+      "words": 5799,
+      "minutes": 20,
+      "initialViews": 1102
     },
     {
       "title": "【新創人資 啟示錄】新創人資 vs. 傳統人資：CEO與顧問的晨間對談",
@@ -3542,10 +4433,13 @@ window.OP_CATALOG = {
       "body": "新創公司面臨的管理挑戰，往往都是人力資源管理上的難題。透過小趙和老徐的對話，本文深入分析了在快速變動的環境中，如何有效應對多工職能需求、即戰力要求及組織結構的靈活調整。提供了建立標準作業流程(SOP)與模組化組織設計的策略，協助創業者理解人資管理是公司成長的基石，更是提升整體管理能力的重要課題。",
       "date": "2024-11-05",
       "story": "67299027fd89780001d3f8cd",
-      "link": "https://vocus.cc/article/67299027fd89780001d3f8cd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67299027fd89780001d3f8cd.webp"
+      "photo": "assets/insight-photos/67299027fd89780001d3f8cd.webp",
+      "readId": "67299027fd89780001d3f8cd",
+      "words": 6821,
+      "minutes": 23,
+      "initialViews": 292
     },
     {
       "title": "【新創人資 啟示錄】新創企業組織發展的邏輯與風險～以家事外包服務公司為例",
@@ -3553,10 +4447,13 @@ window.OP_CATALOG = {
       "body": "情境描述：夜已經很深了，街道上只剩下零星的幾盞路燈，柔和的燈光透過小酒館的玻璃窗，映照在小方疲憊的臉上。他手邊的筆記本上寫滿了計劃、目標和各種繁瑣的細節，這些都是他為了公司發展不斷思索的成果。就在幾天前，小方剛剛獲得了一筆投資，這筆資金讓他夢寐以求的擴展計劃成為現實。然而，興奮過後，他逐漸感到壓力和",
       "date": "2024-11-02",
       "story": "6725e11bfd89780001a07c0b",
-      "link": "https://vocus.cc/article/6725e11bfd89780001a07c0b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6725e11bfd89780001a07c0b.webp"
+      "photo": "assets/insight-photos/6725e11bfd89780001a07c0b.webp",
+      "readId": "6725e11bfd89780001a07c0b",
+      "words": 7908,
+      "minutes": 27,
+      "initialViews": 112
     },
     {
       "title": "【工作賦能 對話錄】解析『業務型溝通』鐵三角",
@@ -3564,21 +4461,27 @@ window.OP_CATALOG = {
       "body": "在當今競爭激烈的商業環境中，業務溝通不僅僅是達成交易，而是關係的延續。本文通過小邱與業務溝通教練老孫的對話，探討如何將業務溝通視為無限遊戲，重視關係的培養，而非單一的成交。掌握開放性問題、具體目標設定和建設性跟進等策略，能有效提升溝通效能，並為未來的合作機會鋪平道路。",
       "date": "2024-11-01",
       "story": "6724f227fd89780001943b5b",
-      "link": "https://vocus.cc/article/6724f227fd89780001943b5b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6724f227fd89780001943b5b.webp"
+      "photo": "assets/insight-photos/6724f227fd89780001943b5b.webp",
+      "readId": "6724f227fd89780001943b5b",
+      "words": 4199,
+      "minutes": 14,
+      "initialViews": 670
     },
     {
       "title": "【職場江湖 對話錄】關於職場真話的討論～迎向個人『真話品牌』？！",
       "date": "2024-10-31",
-      "link": "https://vocus.cc/article/67235ee6fd897800016f1ac2",
       "tag": "職場政治學",
       "body": "同樣是把實情說出來，為什麼有人因此取得信任，有人卻從此聽不到真消息？\n從財務工作者佳慧與職涯顧問的對話，看說真話的名聲如何累積。這裡有個值得帶走的問題，當你開口指出風險，聽的人知道你準備和他一起解決哪一件事嗎？",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/67235ee6fd897800016f1ac2.webp",
-      "story": "67235ee6fd897800016f1ac2"
+      "story": "67235ee6fd897800016f1ac2",
+      "readId": "67235ee6fd897800016f1ac2",
+      "words": 6225,
+      "minutes": 21,
+      "initialViews": 459
     },
     {
       "title": "【管理思維 對話錄】面對風險：要如何理解與決策呢？~一個二代接班的情境",
@@ -3586,10 +4489,13 @@ window.OP_CATALOG = {
       "body": "情境描述：在這場關於風險管理議題的對話開始前，讓我們先把目光拉回到大衛所面臨的現實場景～一位年輕的企業繼承人，肩負著家族事業的未來，卻在接手之後發現公司內外潛伏著各種隱患——數據洩漏的威脅、法規合規的挑戰、供應鏈中的脆弱環節。他感覺自己站在懸崖邊，面對的是未知的風暴和深不可測的海洋。",
       "date": "2024-10-30",
       "story": "6721c5e1fd89780001ec1d77",
-      "link": "https://vocus.cc/article/6721c5e1fd89780001ec1d77",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6721c5e1fd89780001ec1d77.webp"
+      "photo": "assets/insight-photos/6721c5e1fd89780001ec1d77.webp",
+      "readId": "6721c5e1fd89780001ec1d77",
+      "words": 6484,
+      "minutes": 22,
+      "initialViews": 194
     },
     {
       "title": "【招募面談 對話錄】如何面談經理級主管 下集～互動篇",
@@ -3597,10 +4503,13 @@ window.OP_CATALOG = {
       "body": "場景描述：米雪兒坐在會議室裡，桌上擺著筆記本和準備好的問題。今天，她要面試一位具備豐富行銷經驗的候選人——Tina，她曾帶領中型團隊完成優秀的業績，且擁有15年的行銷經驗，尤其是在數位行銷上頗有建樹。對於這場面試，米雪兒感到既興奮又有些壓力，因為這是她第一次獨立進行這樣高層次的面試。",
       "date": "2024-10-29",
       "story": "6720f96dfd89780001dd80cb",
-      "link": "https://vocus.cc/article/6720f96dfd89780001dd80cb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6720f96dfd89780001dd80cb.webp"
+      "photo": "assets/insight-photos/6720f96dfd89780001dd80cb.webp",
+      "readId": "6720f96dfd89780001dd80cb",
+      "words": 5439,
+      "minutes": 19,
+      "initialViews": 113
     },
     {
       "title": "【人資焦點 對話錄】如何面談經理級主管 上集～指導篇",
@@ -3608,10 +4517,13 @@ window.OP_CATALOG = {
       "body": "場景設定：一家擁有超過1000名員工的大型企業正在招聘一位行銷部門的經理級主管。候選人 Tina 是一位有著15年行銷經歷、曾管理中型公司行銷團隊且業績優異的專業人才。 面對這樣的資深候選人，剛加入公司、具有五年資歷的人資專員米雪兒感到有些壓力，因為這是她第一次面試這麼高層次的管理職位。",
       "date": "2024-10-29",
       "story": "6720d79bfd8978000163a2f0",
-      "link": "https://vocus.cc/article/6720d79bfd8978000163a2f0",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6720d79bfd8978000163a2f0.webp"
+      "photo": "assets/insight-photos/6720d79bfd8978000163a2f0.webp",
+      "readId": "6720d79bfd8978000163a2f0",
+      "words": 5282,
+      "minutes": 18,
+      "initialViews": 219
     },
     {
       "title": "【啟發洞見 對話錄】關於培養『洞見力』的辯證",
@@ -3619,10 +4531,13 @@ window.OP_CATALOG = {
       "body": "情境描述：午後，小吳懷著煩躁的心情來到了徐老師的辦公室。對他來說，這是一個既陌生又讓人充滿期待的地方。這是他第一次見徐老師，透過好朋友小方的介紹，得知徐老師是一位非常資深的洞見指導顧問，曾經幫助多家企業在關鍵決策上找到突破點，尤其擅長於指導企業高管在複雜的商業情境中找到潛藏的洞見。",
       "date": "2024-10-28",
       "story": "671f6bc5fd89780001dc54fd",
-      "link": "https://vocus.cc/article/671f6bc5fd89780001dc54fd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/671f6bc5fd89780001dc54fd.webp"
+      "photo": "assets/insight-photos/671f6bc5fd89780001dc54fd.webp",
+      "readId": "671f6bc5fd89780001dc54fd",
+      "words": 8632,
+      "minutes": 29,
+      "initialViews": 519
     },
     {
       "title": "【新創人資 啟示錄】企業激勵員工必修的第三種『驅動力』",
@@ -3630,10 +4545,13 @@ window.OP_CATALOG = {
       "body": "本文探討新創企業主小方在管理中面臨的挑戰，特別是員工遲到與積極性不足的問題。資深管理顧問老徐指出，傳統的獎懲制度已經無法激發員工的內在動力，並提出以丹尼爾·平克的「第三種驅動力」為核心的管理哲學。透過增加員工的自主性、提供專精機會及塑造有意義的目標，企業能夠激發員工的內在動力，提升工作效率與滿意度。",
       "date": "2024-10-27",
       "story": "671de134fd89780001bdd8eb",
-      "link": "https://vocus.cc/article/671de134fd89780001bdd8eb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/671de134fd89780001bdd8eb.webp"
+      "photo": "assets/insight-photos/671de134fd89780001bdd8eb.webp",
+      "readId": "671de134fd89780001bdd8eb",
+      "words": 7637,
+      "minutes": 26,
+      "initialViews": 310
     },
     {
       "title": "【職涯輔導 對話錄】職涯的核心是『建構系統』，而非只有『設定目標』",
@@ -3641,10 +4559,13 @@ window.OP_CATALOG = {
       "body": "場景描述：在市區一家靜謐的咖啡館裡，午後的陽光透過大窗，灑在木質桌面和小林的筆記本上，顯得溫暖而平靜。行銷規劃師小林坐在窗邊，正靜靜等待著資深職涯顧問的到來。進入行銷圈三年來，他不乏熱情和努力，也接觸過不少專案，但心中始終有著一股難解的困惑：他熱愛行銷，卻無法確定自己在這個廣闊領域中的定位。",
       "date": "2024-10-25",
       "story": "671b691cfd8978000197bcfb",
-      "link": "https://vocus.cc/article/671b691cfd8978000197bcfb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/671b691cfd8978000197bcfb.webp"
+      "photo": "assets/insight-photos/671b691cfd8978000197bcfb.webp",
+      "readId": "671b691cfd8978000197bcfb",
+      "words": 9563,
+      "minutes": 32,
+      "initialViews": 578
     },
     {
       "title": "【啟發洞見 對話錄】什麼是有用的『故事思維』框架",
@@ -3652,10 +4573,13 @@ window.OP_CATALOG = {
       "body": "場景描述：週五午後，陽光透過咖啡廳的大窗戶，灑在桌面上。小美，一位工作資歷五年的美編設計師，坐在一位故事教練老徐面前。她最近在工作中遇到了一些瓶頸，特地來向教練請教，希望能透過學習故事思維來提升自己的職場競爭力。",
       "date": "2024-10-25",
       "story": "671b35edfd8978000192d006",
-      "link": "https://vocus.cc/article/671b35edfd8978000192d006",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/671b35edfd8978000192d006.webp"
+      "photo": "assets/insight-photos/671b35edfd8978000192d006.webp",
+      "readId": "671b35edfd8978000192d006",
+      "words": 7416,
+      "minutes": 25,
+      "initialViews": 392
     },
     {
       "title": "【訓練規劃 對話錄】管理挑戰與『批評性思考』的導入解析",
@@ -3663,21 +4587,27 @@ window.OP_CATALOG = {
       "body": "＃情境：在瞬息萬變的商業環境中，經驗一直被視為領導決策的基石，但越來越多的實例告訴我們，單純依賴經驗並不足夠，尤其當問題的複雜性和不確定性與日俱增時，經驗往往成為一種限制，讓我們忽略了背後潛在的風險。",
       "date": "2024-10-24",
       "story": "6719e944fd8978000150389a",
-      "link": "https://vocus.cc/article/6719e944fd8978000150389a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6719e944fd8978000150389a.webp"
+      "photo": "assets/insight-photos/6719e944fd8978000150389a.webp",
+      "readId": "6719e944fd8978000150389a",
+      "words": 5376,
+      "minutes": 18,
+      "initialViews": 550
     },
     {
       "title": "為什麼在職場上，當你的老闆換人時，你要當成換了一份新工作？【職場政治學】對話錄",
       "date": "2024-10-24",
-      "link": "https://vocus.cc/article/671998c7fd89780001481778",
       "tag": "職場政治學",
       "body": "部門沒換、職稱沒變，主管換了人，過去五年累積的工作默契還剩下多少？\n跟著一位小主管面對新上司的對話，重新檢查哪些決定能自行處理、什麼情況要先回報，以及主管如何認定一件事做得好。很多交接只交資料，沒交代這些判斷標準。",
       "series": "職場政治專題",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/671998c7fd89780001481778.webp",
-      "story": "671998c7fd89780001481778"
+      "story": "671998c7fd89780001481778",
+      "readId": "671998c7fd89780001481778",
+      "words": 8952,
+      "minutes": 30,
+      "initialViews": 3091
     },
     {
       "title": "【啟發洞見 對話錄】在數據分析時代，你還需要學習『個案研究』",
@@ -3685,10 +4615,13 @@ window.OP_CATALOG = {
       "body": "「數據分析描繪的是過去的總結，個案研究揭示的則是未來的洞察。」 場景：一個安靜的下午，小林 — 一位在一家新創公司擔任行銷企劃的年輕人，坐在他的小辦公室裡，陷入深思。公司最近要求所有部門進行數據驅動的策略轉型，而他每天都被一大堆的數據報告淹沒，但心裡卻總有一種說不出的困惑...........",
       "date": "2024-10-23",
       "story": "6718f3b6fd897800013dbf82",
-      "link": "https://vocus.cc/article/6718f3b6fd897800013dbf82",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6718f3b6fd897800013dbf82.webp"
+      "photo": "assets/insight-photos/6718f3b6fd897800013dbf82.webp",
+      "readId": "6718f3b6fd897800013dbf82",
+      "words": 6202,
+      "minutes": 21,
+      "initialViews": 394
     },
     {
       "title": "【訓練規劃 對談錄】年度『訓練計畫書』規劃的指導",
@@ -3696,10 +4629,13 @@ window.OP_CATALOG = {
       "body": "每當年終時刻，制定下一年度的訓練計畫，總是成為人資部門的核心議題之一。特別是在零售業這樣瞬息萬變的市場環境下，訓練計畫能否有效連結企業的業績目標，對於達成來年的營收增長與毛利率提升有著至關重要的影響。此次對話記錄了公司人資長與訓練經理之間，針對年度策略目標的討論。",
       "date": "2024-10-22",
       "story": "6717c193fd8978000127c77d",
-      "link": "https://vocus.cc/article/6717c193fd8978000127c77d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6717c193fd8978000127c77d.webp"
+      "photo": "assets/insight-photos/6717c193fd8978000127c77d.webp",
+      "readId": "6717c193fd8978000127c77d",
+      "words": 4607,
+      "minutes": 16,
+      "initialViews": 650
     },
     {
       "title": "【新創人資 啟示錄】給予員工『獎勵和表揚』的最佳方式",
@@ -3707,10 +4643,13 @@ window.OP_CATALOG = {
       "body": "在快速變化的商業世界裡，新創企業經常面臨資源有限、人力不足、制度尚未成熟等各種挑戰。而在這些挑戰中，員工的留任與激勵問題往往是最容易被忽視的一環。隨著公司規模的擴大，創業者和管理層經常會發現，單靠物質獎勵已經無法滿足員工的需求，尤其是在競爭激烈的市場環境中，優秀人才的流失",
       "date": "2024-10-22",
       "story": "6716e91afd897800013e3d20",
-      "link": "https://vocus.cc/article/6716e91afd897800013e3d20",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6716e91afd897800013e3d20.webp"
+      "photo": "assets/insight-photos/6716e91afd897800013e3d20.webp",
+      "readId": "6716e91afd897800013e3d20",
+      "words": 7018,
+      "minutes": 24,
+      "initialViews": 787
     },
     {
       "title": "【人資焦點 對話錄】一個關於『教練式領導』主管培訓規劃的討論",
@@ -3718,10 +4657,13 @@ window.OP_CATALOG = {
       "body": "場景設定：小林是公司人資部訓練科科長，負責推動一項針對基層主管的教練式領導培訓計畫。由於客服部績效持續下滑，員工工作積極性不足，客服部經理老王與小林進行了一次深入討論。這次公司特別聘請了企業教練顧問陳顧問，協助老王理解和執行教練式領導培訓。然而，老王對此計畫抱持懷疑態度，認為這種新的管理方式是無效的",
       "date": "2024-10-21",
       "story": "67152c74fd897800011fc637",
-      "link": "https://vocus.cc/article/67152c74fd897800011fc637",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67152c74fd897800011fc637.webp"
+      "photo": "assets/insight-photos/67152c74fd897800011fc637.webp",
+      "readId": "67152c74fd897800011fc637",
+      "words": 8359,
+      "minutes": 28,
+      "initialViews": 222
     },
     {
       "title": "HR轉得了嗎？人資工作者『轉職』的挑戰與困境",
@@ -3729,10 +4671,13 @@ window.OP_CATALOG = {
       "body": "本文緣起 應人資夥伴的要求，今天趕出這篇文章給大家參考∩__∩y 。 在人力資源領域工作了六到八年後，如果工作的不順與不愉快，很多HR專業人士就容易進入『職涯疑惑期』，開始思考職業轉型的可能性。這是一個自然發生的過程，但對於HR這個高度專業化的領域來說，轉職並不像其他職業那麼容易。人資職位的職能",
       "date": "2024-10-19",
       "story": "6713489dfd89780001fc1d13",
-      "link": "https://vocus.cc/article/6713489dfd89780001fc1d13",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6713489dfd89780001fc1d13.webp"
+      "photo": "assets/insight-photos/6713489dfd89780001fc1d13.webp",
+      "readId": "6713489dfd89780001fc1d13",
+      "words": 6048,
+      "minutes": 21,
+      "initialViews": 1230
     },
     {
       "title": "《哲思小記》權力與人性的試煉：從柏拉圖談魔戒的哲學起源",
@@ -3740,10 +4685,13 @@ window.OP_CATALOG = {
       "body": "深受全球書迷與影迷喜愛的《魔戒》，其實有一個源自對權力深層疑問的哲學內核。誠如大家所知的，透過「至尊魔戒」，我們看到每個接觸它的人都無法逃脫墮落的命運，這不僅是魔戒的魔力，而更是人性在面對『無限權力』時的脆弱。",
       "date": "2024-10-18",
       "story": "671252a7fd89780001ed2016",
-      "link": "https://vocus.cc/article/671252a7fd89780001ed2016",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/671252a7fd89780001ed2016.webp"
+      "photo": "assets/insight-photos/671252a7fd89780001ed2016.webp",
+      "readId": "671252a7fd89780001ed2016",
+      "words": 868,
+      "minutes": 3,
+      "initialViews": 578
     },
     {
       "title": "【職涯輔導 對話錄】：求職者的面試心法",
@@ -3751,10 +4699,13 @@ window.OP_CATALOG = {
       "body": "這篇文章探討求職者在面試中的正確心態。面試應視為雙向選擇，而非單向審判。求職者應主動提問，了解工作內容、公司文化和發展機會，確保與自己期望匹配。強調第一次轉職的重要性，求職者不應急於接受不合適的工作，而應用提問來降低選錯工作的風險。改變心態，從被動應對轉變為主動選擇，才能找到適合長期發展的工作環境。",
       "date": "2024-10-18",
       "story": "67120c11fd89780001e7a96f",
-      "link": "https://vocus.cc/article/67120c11fd89780001e7a96f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67120c11fd89780001e7a96f.webp"
+      "photo": "assets/insight-photos/67120c11fd89780001e7a96f.webp",
+      "readId": "67120c11fd89780001e7a96f",
+      "words": 4678,
+      "minutes": 16,
+      "initialViews": 463
     },
     {
       "title": "如何以『冷讀術』強化面談洞察力",
@@ -3762,10 +4713,13 @@ window.OP_CATALOG = {
       "body": "冷讀術是一種透過觀察肢體語言、表情和語氣來推測他人心理的技巧，常被應用於占卜、心理學和招募面談中。文章探討了冷讀術的基本原理，如巴納姆效應、模糊性陳述和高概率推測，並提供了實際面談中的應用範例，展示面試官如何利用這些技巧深入了解應徵者的真實能力和性格。",
       "date": "2024-10-17",
       "story": "6710ea08fd89780001d3a558",
-      "link": "https://vocus.cc/article/6710ea08fd89780001d3a558",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6710ea08fd89780001d3a558.webp"
+      "photo": "assets/insight-photos/6710ea08fd89780001d3a558.webp",
+      "readId": "6710ea08fd89780001d3a558",
+      "words": 6094,
+      "minutes": 21,
+      "initialViews": 887
     },
     {
       "title": "【人才發展 對談錄】人是可以被塑造的嗎？從『窈窕淑女效應』談人才發展",
@@ -3773,10 +4727,13 @@ window.OP_CATALOG = {
       "body": "這篇文章透過訓練主管與訓練專員的對話，討論了「窈窕淑女效應」對人才發展的啟示。文章強調，正確的期望和支持能夠影響員工的表現與潛力，並通過實際案例說明如何逐步設置挑戰，激發員工的成長心態。結論指出，培養人才需要長期的耐心與智慧，期望和持續反饋能夠幫助員工發揮最大的潛能，實現從平凡到卓越的蛻變。",
       "date": "2024-10-16",
       "story": "670faddcfd89780001cc71d4",
-      "link": "https://vocus.cc/article/670faddcfd89780001cc71d4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/670faddcfd89780001cc71d4.webp"
+      "photo": "assets/insight-photos/670faddcfd89780001cc71d4.webp",
+      "readId": "670faddcfd89780001cc71d4",
+      "words": 8114,
+      "minutes": 28,
+      "initialViews": 186
     },
     {
       "title": "【職涯輔導 對話錄】如何『設計』自己的職涯人生",
@@ -3784,10 +4741,13 @@ window.OP_CATALOG = {
       "body": "這篇文章描述了一位資深職涯顧問與困惑的年輕人資工作者之間的對話，透過設計思維的方法，引導她重新審視自己的職業選擇與生活平衡。顧問強調設計思維中的試錯與探索過程，幫助個案找到自己真正喜愛並有意義的工作內容。",
       "date": "2024-10-16",
       "story": "670f7e76fd89780001c8c728",
-      "link": "https://vocus.cc/article/670f7e76fd89780001c8c728",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/670f7e76fd89780001c8c728.webp"
+      "photo": "assets/insight-photos/670f7e76fd89780001c8c728.webp",
+      "readId": "670f7e76fd89780001c8c728",
+      "words": 6409,
+      "minutes": 22,
+      "initialViews": 568
     },
     {
       "title": "課後心得：科技人資先修班 之《人資數據庫建構》",
@@ -3795,10 +4755,13 @@ window.OP_CATALOG = {
       "body": "很開心有機會參加這堂由蔡逸軒老師主講的「人資數據庫建構」，在上過課程後，我對於現代人力資源管理中的數據化運作有了更深刻的理解。當初對於「數據庫」這個名詞的印象，僅限於資訊技術中的一部分，但這次課程讓我了解到，數據庫並不僅僅是技術層面上的操作，更是人資專業的一項核心資源。",
       "date": "2024-10-16",
       "story": "670f5c3efd89780001c50dd4",
-      "link": "https://vocus.cc/article/670f5c3efd89780001c50dd4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/670f5c3efd89780001c50dd4.webp"
+      "photo": "assets/insight-photos/670f5c3efd89780001c50dd4.webp",
+      "readId": "670f5c3efd89780001c50dd4",
+      "words": 1927,
+      "minutes": 7,
+      "initialViews": 182
     },
     {
       "title": "【人資對話錄】：從稻盛和夫的《干法》看人資管理",
@@ -3806,10 +4769,13 @@ window.OP_CATALOG = {
       "body": "本文透過一位人資前輩與後進的對話，深入探討稻盛和夫的《干法》理念在選、育、用、留四個人資管理環節的應用。稻盛認為，工作的核心在於心志的修煉，選人時重視內在驅動力，培養員工的價值觀，善用人才的興趣，以至於維持企業文化的凝聚力。對於幫助員工找到工作意義、提升道德及心志的討論，激發出對人資工作的更深層理解",
       "date": "2024-10-15",
       "story": "670e6d3cfd89780001b3ea6d",
-      "link": "https://vocus.cc/article/670e6d3cfd89780001b3ea6d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/670e6d3cfd89780001b3ea6d.webp"
+      "photo": "assets/insight-photos/670e6d3cfd89780001b3ea6d.webp",
+      "readId": "670e6d3cfd89780001b3ea6d",
+      "words": 7352,
+      "minutes": 25,
+      "initialViews": 367
     },
     {
       "title": "【面談徵選 對話錄】一場關於如何徵選『有格局』主管的討論",
@@ -3817,10 +4783,13 @@ window.OP_CATALOG = {
       "body": "人資專員（坐在會議桌前，表情有些焦急）: 「主管，您知道我們最近在進行營運部小主管的招募徵選，可是我是越談越覺得難以分辨誰才真的適合這個職位。因為許多候選人說得都很漂亮，但我總覺得，單從表面的話術很難看出他們的真正實力與潛力，特別是您上次特別提醒人資部的，要挖掘出候選人如何看事情的‘格局’。",
       "date": "2024-10-13",
       "story": "670b93ccfd897800018a8bdb",
-      "link": "https://vocus.cc/article/670b93ccfd897800018a8bdb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/670b93ccfd897800018a8bdb.webp"
+      "photo": "assets/insight-photos/670b93ccfd897800018a8bdb.webp",
+      "readId": "670b93ccfd897800018a8bdb",
+      "words": 4010,
+      "minutes": 14,
+      "initialViews": 299
     },
     {
       "title": "人資『戀愛應用』學 (文長慎入)",
@@ -3828,21 +4797,27 @@ window.OP_CATALOG = {
       "body": "本文以兩位HR人士的對話為主線，深度探討在感情追求中的心態調整和策略。透過資深人資A的指導，年輕人資B學會如何在追求中掌握節奏、創造情感波動，並摒棄自卑情緒，以自信的姿態進行互動。文章強調了選擇正確的心態、逐步培養情感、以及如何有效管理互動，最終為成功的感情基礎打下穩固的基礎。",
       "date": "2024-10-10",
       "story": "6707dc97fd897800014eea79",
-      "link": "https://vocus.cc/article/6707dc97fd897800014eea79",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6707dc97fd897800014eea79.webp"
+      "photo": "assets/insight-photos/6707dc97fd897800014eea79.webp",
+      "readId": "6707dc97fd897800014eea79",
+      "words": 8871,
+      "minutes": 30,
+      "initialViews": 679
     },
     {
       "title": "【人資厚黑學】績效管理推動篇",
       "date": "2024-10-08",
-      "link": "https://vocus.cc/article/6705548efd89780001eb3ad8",
       "tag": "職場政治學",
       "body": "公司第一次要替員工打考績，最擔心評分表的人，可能正是得拿著它向部屬解釋的主管。\n這場主管與人資專員的對話，讓制度推行的阻力具體起來。誰有權打分、誰要解釋結果、誰能要求複核？把問題放回不同角色的處境，才知道正式公告之前還缺哪些討論。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/6705548efd89780001eb3ad8.webp",
-      "story": "6705548efd89780001eb3ad8"
+      "story": "6705548efd89780001eb3ad8",
+      "readId": "6705548efd89780001eb3ad8",
+      "words": 3596,
+      "minutes": 12,
+      "initialViews": 1079
     },
     {
       "title": "HR如何在工作中建立『信任』？",
@@ -3850,10 +4825,13 @@ window.OP_CATALOG = {
       "body": "HR在企業內的角色獨特而挑戰重重，尤其是在建立與員工信任方面。本文探討了HR如何利用「人資之友」這一角色，透過跨部門合作與有效溝通，促進政策推動和解決衝突。隨著HR被要求在企業與員工之間架起橋樑，這種合作夥伴關係將成為信任建立的關鍵，並促進HR的成功。瞭解這些策略能幫助企業提升員工滿意度與合作氛圍。",
       "date": "2024-10-08",
       "story": "67048b48fd89780001a1e165",
-      "link": "https://vocus.cc/article/67048b48fd89780001a1e165",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67048b48fd89780001a1e165.webp"
+      "photo": "assets/insight-photos/67048b48fd89780001a1e165.webp",
+      "readId": "67048b48fd89780001a1e165",
+      "words": 2219,
+      "minutes": 8,
+      "initialViews": 228
     },
     {
       "title": "【新創人資 對話錄】：「經理人模式」為什麼是一種『騙子』！？",
@@ -3861,10 +4839,13 @@ window.OP_CATALOG = {
       "body": "本文緣起 之前聽一位新創主談他聘用了一位學經歷俱佳的高階主管，來幫助他管理團隊，但經過一年多之後，卻讓公司的氛圍變成了他非常討厭的那種『大公司病』，因此有感而發，虛擬了下面這段對話。",
       "date": "2024-10-07",
       "story": "67038b06fd89780001905b42",
-      "link": "https://vocus.cc/article/67038b06fd89780001905b42",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67038b06fd89780001905b42.webp"
+      "photo": "assets/insight-photos/67038b06fd89780001905b42.webp",
+      "readId": "67038b06fd89780001905b42",
+      "words": 4285,
+      "minutes": 15,
+      "initialViews": 528
     },
     {
       "title": "中國式內捲 vs. 台灣式內捲",
@@ -3872,10 +4853,13 @@ window.OP_CATALOG = {
       "body": "本文探討了當代中國與臺灣社會中盛行的「內捲」現象，揭示了其起源、表現形式及對年輕人的影響。透過分析教育體系、職場文化及房地產市場的競爭，加深理解兩地年輕人面對的壓力與挑戰。此外，本文也提出了應對內捲的可能方法，包括教育改革、職場文化調整及多元價值觀的建立，以協助年輕人走出競爭的困境。",
       "date": "2024-10-07",
       "story": "67037b92fd897800018ed42d",
-      "link": "https://vocus.cc/article/67037b92fd897800018ed42d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67037b92fd897800018ed42d.webp"
+      "photo": "assets/insight-photos/67037b92fd897800018ed42d.webp",
+      "readId": "67037b92fd897800018ed42d",
+      "words": 3417,
+      "minutes": 12,
+      "initialViews": 2599
     },
     {
       "title": "【訓練規劃 對話錄】『訓練效益』解析篇",
@@ -3883,10 +4867,13 @@ window.OP_CATALOG = {
       "body": "這篇對話探討了員工培訓的效益及其影響因素，通過對話揭示了訓練過程中常見的挑戰與解決策略。透過主管的指導，新人瞭解到訓練不僅需密切與工作實際結合，還需創造支持性環境及提升學習動機，最終確保訓練能夠真正轉化為工作效益。強調了需求分析、持續跟進及績效評估的重要性，並為人資專業人士提供了可行的最佳實踐方法。",
       "date": "2024-10-06",
       "story": "67022fa6fd89780001765b81",
-      "link": "https://vocus.cc/article/67022fa6fd89780001765b81",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/67022fa6fd89780001765b81.webp"
+      "photo": "assets/insight-photos/67022fa6fd89780001765b81.webp",
+      "readId": "67022fa6fd89780001765b81",
+      "words": 4095,
+      "minutes": 14,
+      "initialViews": 634
     },
     {
       "title": "【觀點交鋒 虛擬辯論會】主題：績效考核『強迫分配』的對與錯",
@@ -3894,10 +4881,13 @@ window.OP_CATALOG = {
       "body": "本文以辯論會模式探討了強迫分配製度在績效管理中的有效性與弊端。支持者認為該制度能促進內部競爭，提升整體表現；反對者則指出其可能導致不公平評價，打擊員工士氣。透過正方與反方的辯論，讀者可以深入理解何謂有效的績效管理，及其對企業文化和長期發展的影響。本文旨在讓企業考慮績效管理的長期效果與員工的協作精神。",
       "date": "2024-10-05",
       "story": "6700dafcfd8978000161b4c9",
-      "link": "https://vocus.cc/article/6700dafcfd8978000161b4c9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6700dafcfd8978000161b4c9.webp"
+      "photo": "assets/insight-photos/6700dafcfd8978000161b4c9.webp",
+      "readId": "6700dafcfd8978000161b4c9",
+      "words": 6006,
+      "minutes": 21,
+      "initialViews": 996
     },
     {
       "title": "『積分思維 vs. 短板思維』：打破企業選才的盲點",
@@ -3905,10 +4895,13 @@ window.OP_CATALOG = {
       "body": "在人才招聘過程中，企業常常面臨積分思維與短板思維之間的矛盾。前者強調候選人的整體潛力和多元能力，而後者則關注某些核心技能的絕對要求。本文深入探討這兩種思維模式的特點與應用，並提供如何根據企業需求靈活運用四象限人才模型的策略，幫助企業在選才過程中更有效地找到合適的人才，以支持長期發展目標。",
       "date": "2024-10-03",
       "story": "66fe5518fd8978000144ebd5",
-      "link": "https://vocus.cc/article/66fe5518fd8978000144ebd5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66fe5518fd8978000144ebd5.webp"
+      "photo": "assets/insight-photos/66fe5518fd8978000144ebd5.webp",
+      "readId": "66fe5518fd8978000144ebd5",
+      "words": 5773,
+      "minutes": 20,
+      "initialViews": 311
     },
     {
       "title": "應該怎麼理解這句話：『有85%的工作現在還沒出現，有85%的工作未來將會消失。』",
@@ -3916,10 +4909,13 @@ window.OP_CATALOG = {
       "body": "快速變遷的科技時代中，許多工作正在消失，而新的職位也在不斷出現。本文探討了舊工作消失的速度、新工作的演變過程，以及如何為未來的職場環境做好準備。讀者將瞭解到新工作如何從附加責任逐漸成為獨立職位，同時提供應對變化的建議，讓自己在未來的工作市場中不至於被淘汰。",
       "date": "2024-10-02",
       "story": "66fce8affd897800012a9b37",
-      "link": "https://vocus.cc/article/66fce8affd897800012a9b37",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66fce8affd897800012a9b37.webp"
+      "photo": "assets/insight-photos/66fce8affd897800012a9b37.webp",
+      "readId": "66fce8affd897800012a9b37",
+      "words": 3065,
+      "minutes": 11,
+      "initialViews": 542
     },
     {
       "title": "『雷尼爾效應』與DEI：打造友善職場的心法",
@@ -3927,10 +4923,13 @@ window.OP_CATALOG = {
       "body": "為什麼有些人寧願放棄高薪的工作機會，也要留在一個風景如畫的城市，過著收入相對低一點的生活？這背後其實隱藏著一個有趣的現象，叫做雷尼爾效應（Rainier Effect）。",
       "date": "2024-09-30",
       "story": "66f8d496fd89780001459549",
-      "link": "https://vocus.cc/article/66f8d496fd89780001459549",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66f8d496fd89780001459549.webp"
+      "photo": "assets/insight-photos/66f8d496fd89780001459549.webp",
+      "readId": "66f8d496fd89780001459549",
+      "words": 6226,
+      "minutes": 21,
+      "initialViews": 1496
     },
     {
       "title": "什麼是『工作樣態』：從工業時代到數位時代的五大進化",
@@ -3938,10 +4937,13 @@ window.OP_CATALOG = {
       "body": "本文緣起 在幾百年前，人們在工廠裡工作，往往是時間固定、地點固定、任務固定。這就是工業革命所帶來的典型工作模式，完全以資本主義最大化生產效率為目標。然而，隨著科技的飛速發展，時至今天的工作樣態已經變得多樣化、靈活化，並且更重視員工的幸福感和心理健康。",
       "date": "2024-09-26",
       "story": "66f57661fd897800010d605e",
-      "link": "https://vocus.cc/article/66f57661fd897800010d605e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66f57661fd897800010d605e.webp"
+      "photo": "assets/insight-photos/66f57661fd897800010d605e.webp",
+      "readId": "66f57661fd897800010d605e",
+      "words": 3267,
+      "minutes": 11,
+      "initialViews": 832
     },
     {
       "title": "何謂『積極主動』的員工？從定義的歷史脈絡到實際的行為解析",
@@ -3949,10 +4951,13 @@ window.OP_CATALOG = {
       "body": "在職場上，你一定見過這樣的人：他們總是提前一步，問題還沒冒出來，他們就已經開始想辦法解決了。還有些人總是能讓整個團隊運作更順利，感覺他們就像團隊裡的推進器一樣，永遠在前面帶著大家往前進。",
       "date": "2024-09-25",
       "story": "66f29278fd89780001d9f6e9",
-      "link": "https://vocus.cc/article/66f29278fd89780001d9f6e9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66f29278fd89780001d9f6e9.webp"
+      "photo": "assets/insight-photos/66f29278fd89780001d9f6e9.webp",
+      "readId": "66f29278fd89780001d9f6e9",
+      "words": 3590,
+      "minutes": 12,
+      "initialViews": 1409
     },
     {
       "title": "從《不再安靜辭職》這本書，看職涯輔導應有的深度/廣度與細膩度",
@@ -3960,10 +4965,13 @@ window.OP_CATALOG = {
       "body": "「離職學」這個名詞或許對很多人來說是新鮮的，但在作者佐野創太的筆下，它不僅僅是一個創新的術語，更是一個對職涯輔導領域的新視角。佐野創太在書中深入探討了離職這一過程對個人職業生涯的長期影響，並將其視為一個需要慎重對待的轉折點。",
       "date": "2024-09-22",
       "story": "66ef9c4ffd89780001406af2",
-      "link": "https://vocus.cc/article/66ef9c4ffd89780001406af2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66ef9c4ffd89780001406af2.webp"
+      "photo": "assets/insight-photos/66ef9c4ffd89780001406af2.webp",
+      "readId": "66ef9c4ffd89780001406af2",
+      "words": 3321,
+      "minutes": 12,
+      "initialViews": 141
     },
     {
       "title": "『月暈效應』番外篇：行銷大神的破滅——張總的教訓",
@@ -3971,10 +4979,13 @@ window.OP_CATALOG = {
       "body": "故事 張總是一家服務型新創公司創辦人，他的公司正處在快速成長的關鍵階段，但公司的品牌知名度卻始終未能突破瓶頸。眼看競爭對手的市場份額不斷攀升，張總深感壓力，一直希望能夠找到一位行銷品牌高手來助陣。正當他焦頭爛額時，有朋友介紹了一位「行銷大神」——王小天（化名）給他。",
       "date": "2024-09-21",
       "story": "66ee652cfd897800012c591e",
-      "link": "https://vocus.cc/article/66ee652cfd897800012c591e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66ee652cfd897800012c591e.webp"
+      "photo": "assets/insight-photos/66ee652cfd897800012c591e.webp",
+      "readId": "66ee652cfd897800012c591e",
+      "words": 3142,
+      "minutes": 11,
+      "initialViews": 588
     },
     {
       "title": "在企業徵選時，什麼樣才叫『選對人』了？",
@@ -3982,10 +4993,13 @@ window.OP_CATALOG = {
       "body": "選對人這件事，說來簡單，做起來卻充滿挑戰。企業選才不只是填補職缺的過程，更是為未來找尋合適的夥伴。想像一下，一個適合的人不僅能在工作上達成績效，更能夠融入團隊、推動公司文化，甚至成為企業長期發展的中堅力量。",
       "date": "2024-09-17",
       "story": "66e9735ffd89780001cd1a5a",
-      "link": "https://vocus.cc/article/66e9735ffd89780001cd1a5a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66e9735ffd89780001cd1a5a.webp"
+      "photo": "assets/insight-photos/66e9735ffd89780001cd1a5a.webp",
+      "readId": "66e9735ffd89780001cd1a5a",
+      "words": 4128,
+      "minutes": 14,
+      "initialViews": 537
     },
     {
       "title": "面試官『盲點解析』之二～月暈(光環)效應：如何不被外表蒙蔽",
@@ -3993,10 +5007,13 @@ window.OP_CATALOG = {
       "body": "本文探討了面試中的月暈效應，這種心理偏差常導致面試官在評估應徵者時過度關注外在特質而忽視真實能力。透過結構化面試、多人面試及專業培訓等策略，企業可有效降低月暈效應的影響，提升招聘質量。同時也提供了在績效考核等其他應用場合的應對方法，使企業能更客觀地評估各類人才。學會識別並解決此偏差是企業成功的關鍵。",
       "date": "2024-09-16",
       "story": "66e822b0fd89780001bb0212",
-      "link": "https://vocus.cc/article/66e822b0fd89780001bb0212",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66e822b0fd89780001bb0212.webp"
+      "photo": "assets/insight-photos/66e822b0fd89780001bb0212.webp",
+      "readId": "66e822b0fd89780001bb0212",
+      "words": 4945,
+      "minutes": 17,
+      "initialViews": 438
     },
     {
       "title": "解析晉升人資主管的3+1種路徑：勇氣VS.責任",
@@ -4004,10 +5021,13 @@ window.OP_CATALOG = {
       "body": "在當前職場環境中，越來越多年輕世代對於擔任主管的意願降低，形成了所謂的「躺平世代」。本文深入分析年輕人不願意擔任主管的原因，包括個人價值的追求、責任的逃避以及對於工作生活平衡的重視。同時也探討了仍然有不少年輕人追求主管職位的原因，並分析了不同的晉升路徑。成功不僅需專業能力，更需勇氣與承擔責任的心態。",
       "date": "2024-09-15",
       "story": "66e6bdddfd89780001a2aa51",
-      "link": "https://vocus.cc/article/66e6bdddfd89780001a2aa51",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66e6bdddfd89780001a2aa51.webp"
+      "photo": "assets/insight-photos/66e6bdddfd89780001a2aa51.webp",
+      "readId": "66e6bdddfd89780001a2aa51",
+      "words": 3975,
+      "minutes": 14,
+      "initialViews": 990
     },
     {
       "title": "被問了超過千次的問題：『什麼樣的人，適合做人資？』",
@@ -4015,10 +5035,13 @@ window.OP_CATALOG = {
       "body": "這篇文章深入探討了人資領域的工作特質，強調了適合做人資的人不必被刻板印象限制，而是應著重於發展潛力。透過金字塔式的能力模型，提供了HR專業人士所需的人際溝通、敏感度和策略思維等特質，幫助新人認識HR工作的多元發展機會。最終，無論背景如何，只要具備學習和創造力，皆能在人資世界中找到自我定位。",
       "date": "2024-09-12",
       "story": "66e2cf62fd8978000164eb67",
-      "link": "https://vocus.cc/article/66e2cf62fd8978000164eb67",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66e2cf62fd8978000164eb67.webp"
+      "photo": "assets/insight-photos/66e2cf62fd8978000164eb67.webp",
+      "readId": "66e2cf62fd8978000164eb67",
+      "words": 4056,
+      "minutes": 14,
+      "initialViews": 1679
     },
     {
       "title": "什麼是人資工作的「斷捨離」：精簡繁忙，重塑價值",
@@ -4026,21 +5049,27 @@ window.OP_CATALOG = {
       "body": "本文探討了由日本作家山下英子提出的「斷捨離」概念在HR工作中的應用，特別是在員工關係管理中的影響。通過斷掉不必要的糾紛、捨去無法改變的事情，以及離開對完美的執著，HR可以更專注於高價值的任務。此外，結合減法原則，簡化處理流程，更有助於提升工作效率和員工滿意度。",
       "date": "2024-09-11",
       "story": "66e14470fd897800010eba59",
-      "link": "https://vocus.cc/article/66e14470fd897800010eba59",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66e14470fd897800010eba59.webp"
+      "photo": "assets/insight-photos/66e14470fd897800010eba59.webp",
+      "readId": "66e14470fd897800010eba59",
+      "words": 3694,
+      "minutes": 13,
+      "initialViews": 1306
     },
     {
       "title": "為什麼不要成為一個『容易被欺負』的HR ～ 解析HR被欺負的十個場景",
       "date": "2024-09-09",
-      "link": "https://vocus.cc/article/66de9921fd89780001794380",
       "tag": "職場政治學",
       "body": "人資在決策前沒有發言權，決策後卻得站在第一線收拾局面。這個角色怎麼走到這一步？\n原文列出十種人資容易吃虧的場景。挑一個團隊最熟悉的例子，畫出建議、決策和執行三個環節，看看專業意見在哪裡中斷、責任最後落到誰身上。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/66de9921fd89780001794380.webp",
-      "story": "66de9921fd89780001794380"
+      "story": "66de9921fd89780001794380",
+      "readId": "66de9921fd89780001794380",
+      "words": 3933,
+      "minutes": 14,
+      "initialViews": 4050
     },
     {
       "title": "跨越轉職HR的『專業及格線』— 你準備好了嗎？",
@@ -4048,10 +5077,13 @@ window.OP_CATALOG = {
       "body": "在轉職到人力資源（HR）領域的過程中，即使沒有相關背景，也有辦法成功進入這個職業。瞭解「專業及格線」的概念，並運用三大關鍵策略：專業研習、建構人脈及實習經驗，可以有效增加認可度。透過這些方式，即使來自非HR背景，依然能在這個領域找到自己的位置，實現職業轉型的目標。",
       "date": "2024-09-08",
       "story": "66dd4473fd897800015eadea",
-      "link": "https://vocus.cc/article/66dd4473fd897800015eadea",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66dd4473fd897800015eadea.webp"
+      "photo": "assets/insight-photos/66dd4473fd897800015eadea.webp",
+      "readId": "66dd4473fd897800015eadea",
+      "words": 3051,
+      "minutes": 11,
+      "initialViews": 607
     },
     {
       "title": "為什麼『自信心』其實是一種『刻意練習』！？",
@@ -4059,10 +5091,13 @@ window.OP_CATALOG = {
       "body": "今天我想跟大家探討自信心的建立過程，特別是國立大學與私立大學學生在競爭環境中的差異。我也分享了自己設計的信心育成指導方案，強調透過小目標的設定和成功經驗的累積來培養自信，並提出了四個具體方法，幫助學員逐步建立自信心。個人認為自信一項後天可培養的能力，不斷挑戰最終能突破自信的臨界點，實現內在自我超越。",
       "date": "2024-09-07",
       "story": "66dc0f23fd897800014b339b",
-      "link": "https://vocus.cc/article/66dc0f23fd897800014b339b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66dc0f23fd897800014b339b.webp"
+      "photo": "assets/insight-photos/66dc0f23fd897800014b339b.webp",
+      "readId": "66dc0f23fd897800014b339b",
+      "words": 2306,
+      "minutes": 8,
+      "initialViews": 650
     },
     {
       "title": "如何對應『虛假型職缺』和『炫耀型職缺』？",
@@ -4070,10 +5105,13 @@ window.OP_CATALOG = {
       "body": "這次在探討關於『虛假型職缺』和『炫耀型職缺』在求職市場中的普遍問題。虛假型職缺是企業不真實的招聘信息，通常用於數據收集或市場操控；而炫耀型職缺則是企業透過誇大的薪資和福利來提升形象。 兩種職缺不僅迷惑求職者，也容易損害企業的信譽。在當今競爭激烈的環境下，誠實招聘成為企業長期成功的基石。",
       "date": "2024-09-06",
       "story": "66dae32cfd89780001387f67",
-      "link": "https://vocus.cc/article/66dae32cfd89780001387f67",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66dae32cfd89780001387f67.webp"
+      "photo": "assets/insight-photos/66dae32cfd89780001387f67.webp",
+      "readId": "66dae32cfd89780001387f67",
+      "words": 3223,
+      "minutes": 11,
+      "initialViews": 425
     },
     {
       "title": "面試官盲點解析之一：「洞察力不對稱錯覺」",
@@ -4081,10 +5119,13 @@ window.OP_CATALOG = {
       "body": "本文旨在深入探討面試官在招聘過程中常見的盲點，特別是「洞察力不對稱錯覺」的影響。透過分析面試官的過度自信、經驗陷阱和權力錯覺，揭示這些心理因素如何導致錯誤的判斷與選擇。此外，本文提供了一系列的建議，幫助面試官避免這些盲點並提升招聘的準確性與公正性。",
       "date": "2024-09-04",
       "story": "66d84fd6fd89780001977072",
-      "link": "https://vocus.cc/article/66d84fd6fd89780001977072",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66d84fd6fd89780001977072.webp"
+      "photo": "assets/insight-photos/66d84fd6fd89780001977072.webp",
+      "readId": "66d84fd6fd89780001977072",
+      "words": 4342,
+      "minutes": 15,
+      "initialViews": 967
     },
     {
       "title": "『商業型桌遊』對參與者而言，真的能提升其『經營管理』的思維與職能嗎？",
@@ -4092,10 +5133,13 @@ window.OP_CATALOG = {
       "body": "商業型桌遊是一種結合娛樂與教育的工具，旨在提升企業管理團隊的決策能力和策略思維。這篇文章探討了商業型桌遊如何在模擬環境中幫助員工學習與實踐，並強調選擇合適的遊戲對於HR的關鍵性。此外，文章還介紹了BTS的電腦模擬如何提供深刻的商業洞察，促進學習與行動轉化，確保企業在培訓上的投資獲得回報。",
       "date": "2024-09-01",
       "story": "66d46dacfd89780001310268",
-      "link": "https://vocus.cc/article/66d46dacfd89780001310268",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66d46dacfd89780001310268.webp"
+      "photo": "assets/insight-photos/66d46dacfd89780001310268.webp",
+      "readId": "66d46dacfd89780001310268",
+      "words": 2268,
+      "minutes": 8,
+      "initialViews": 332
     },
     {
       "title": "『隱形潛能』與『職能管理』：激發員工內在力量的關鍵",
@@ -4103,10 +5147,13 @@ window.OP_CATALOG = {
       "body": "本文分析了Adam Grant的《隱形潛能》與職能管理的關聯，強調職能管理固然重要，但隱形潛能的激發更能促進個體與組織的成長。文章深入探討了職能管理的限制以及隱形潛能在職場中的重要性，指出如何從挫折中尋找機會，並提出兩者應該相輔相成，共創未來的雙贏局面。",
       "date": "2024-08-31",
       "story": "66d29994fd897800010fb01e",
-      "link": "https://vocus.cc/article/66d29994fd897800010fb01e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66d29994fd897800010fb01e.webp"
+      "photo": "assets/insight-photos/66d29994fd897800010fb01e.webp",
+      "readId": "66d29994fd897800010fb01e",
+      "words": 2829,
+      "minutes": 10,
+      "initialViews": 345
     },
     {
       "title": "找到自己的「第二曲線」～新書《我的興趣靠副業實踐》推薦序",
@@ -4114,10 +5161,13 @@ window.OP_CATALOG = {
       "body": "『對我來說，副業帶給我的不只是實質報酬，更多的是精神上的豐盛。』～摘自《我的興趣靠副業實踐》作者自序 本書介紹了如何開始和發展副業的具體方法，包括如何找出自身的技能、聽取客觀評價、從低價開始、找親友試用、改進服務、提供多種價格，以及逐步提高價格等。這些方法是作者多年來的實踐總結，具有很強的操作性。",
       "date": "2024-08-30",
       "story": "66d11b8afd89780001f692a6",
-      "link": "https://vocus.cc/article/66d11b8afd89780001f692a6",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66d11b8afd89780001f692a6.webp"
+      "photo": "assets/insight-photos/66d11b8afd89780001f692a6.webp",
+      "readId": "66d11b8afd89780001f692a6",
+      "words": 1182,
+      "minutes": 4,
+      "initialViews": 214
     },
     {
       "title": "何謂職涯發展『最適狀態』？",
@@ -4125,10 +5175,13 @@ window.OP_CATALOG = {
       "body": "在職涯發展的過程中，維持最佳狀態不僅是關鍵選擇，更是職場自信的象徵。本文探討瞭如何透過建立專業基礎、拓展人脈以及持續學習來達到職涯最適狀態，並強調心態調整在面對職場挑戰中的重要性。這是一個持續自我反思和成長的過程，旨在激勵讀者勇敢追求自己的職涯目標。",
       "date": "2024-08-28",
       "story": "66cf1d3cfd897800012d910c",
-      "link": "https://vocus.cc/article/66cf1d3cfd897800012d910c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66cf1d3cfd897800012d910c.webp"
+      "photo": "assets/insight-photos/66cf1d3cfd897800012d910c.webp",
+      "readId": "66cf1d3cfd897800012d910c",
+      "words": 2365,
+      "minutes": 8,
+      "initialViews": 756
     },
     {
       "title": "績效表上的數字，與績效表外的人才 ：談脈絡性績效與360度評鑑",
@@ -4136,10 +5189,13 @@ window.OP_CATALOG = {
       "body": "隨著外部環境的快速變化，傳統的績效評估已不足以捕捉員工的真正價值。脈絡性績效是評估員工貢獻的重要指標，而360度評鑑則能提供多面向的反饋，幫助HR識別未來潛力。本文探討瞭如何以信任和文化敏感性推動有效的360度評鑑，並提出中小企業也能靈活應用的方法。",
       "date": "2024-08-25",
       "story": "66cb3687fd8978000170d5d2",
-      "link": "https://vocus.cc/article/66cb3687fd8978000170d5d2",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66cb3687fd8978000170d5d2.webp"
+      "photo": "assets/insight-photos/66cb3687fd8978000170d5d2.webp",
+      "readId": "66cb3687fd8978000170d5d2",
+      "words": 7282,
+      "minutes": 25,
+      "initialViews": 917
     },
     {
       "title": "擺脫『偽勤勞』：從忙碌到高效的轉變",
@@ -4147,10 +5203,13 @@ window.OP_CATALOG = {
       "body": "在現代社會中，偽勤勞成為許多人面臨的挑戰。這次我想為大家探討偽勤勞的定義、表現及其對個人和職業生涯的影響，並提供實用策略以擺脫這種陷阱。比如透過設定可衡量的目標、定期反思和學以致用，個人可以從忙碌的假象中解放出來，專注於實質性成果，實現更高效且有意義的工作生活。這不僅僅是時間管理，更是心態的轉變。",
       "date": "2024-08-24",
       "story": "66c9e8ccfd897800015b1231",
-      "link": "https://vocus.cc/article/66c9e8ccfd897800015b1231",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66c9e8ccfd897800015b1231.webp"
+      "photo": "assets/insight-photos/66c9e8ccfd897800015b1231.webp",
+      "readId": "66c9e8ccfd897800015b1231",
+      "words": 3320,
+      "minutes": 12,
+      "initialViews": 388
     },
     {
       "title": "新創人資管理芻議一",
@@ -4158,10 +5217,13 @@ window.OP_CATALOG = {
       "body": "新創企業的人資管理是一場戰略性的博弈，需針對其獨特的需求與靈活性進行調整。面對市場競爭與資源有限的挑戰，新創企業必須在招募與文化建設上尋求創新解決方案。透過成功案例，我們可以看到深入瞭解HR策略對企業成長的重要性。理解如何在不斷變化的環境中維持團隊穩定，並強調以人為本的管理精神，促進企業創新與發展。",
       "date": "2024-08-24",
       "story": "66c8b5f1fd897800014836e7",
-      "link": "https://vocus.cc/article/66c8b5f1fd897800014836e7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66c8b5f1fd897800014836e7.webp"
+      "photo": "assets/insight-photos/66c8b5f1fd897800014836e7.webp",
+      "readId": "66c8b5f1fd897800014836e7",
+      "words": 2520,
+      "minutes": 9,
+      "initialViews": 195
     },
     {
       "title": "我為什麼愛用『分類』來詮釋",
@@ -4169,10 +5231,13 @@ window.OP_CATALOG = {
       "body": "「唯一不變的就是變化。」 ～希臘古哲人 赫拉克利特（Heraclitus） 很多人都知道我很愛用『分類』來說事。分類，對於我來說，並不僅僅是一種整理與歸納資訊的手段。我認為它是一種深刻的認知工具，幫助我在混亂與複雜中找到秩序，並且能夠進一步提供一個框架，讓我能夠理解世界的運作模式。",
       "date": "2024-08-22",
       "story": "66c6956ffd8978000111311b",
-      "link": "https://vocus.cc/article/66c6956ffd8978000111311b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66c6956ffd8978000111311b.webp"
+      "photo": "assets/insight-photos/66c6956ffd8978000111311b.webp",
+      "readId": "66c6956ffd8978000111311b",
+      "words": 3395,
+      "minutes": 12,
+      "initialViews": 159
     },
     {
       "title": "『數位遊牧者』與『零工經濟接案者』的現代職場新風貌",
@@ -4180,10 +5245,13 @@ window.OP_CATALOG = {
       "body": "本文探討了『數位遊牧者』與『零工經濟接案者』兩種新興工作樣態之間的異同，並分析其對現代職場的影響。數位遊牧者尋求地理自由與生活體驗，而零工經濟接案者則面對短期工作的挑戰。背後有不同的生活方式與動機，反映了當代勞動市場的多樣化。如何在自由與保障之間找到平衡，並展望未來工作形態的發展，則是本文的小結論。",
       "date": "2024-08-20",
       "story": "66c49726fd89780001736f4e",
-      "link": "https://vocus.cc/article/66c49726fd89780001736f4e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66c49726fd89780001736f4e.webp"
+      "photo": "assets/insight-photos/66c49726fd89780001736f4e.webp",
+      "readId": "66c49726fd89780001736f4e",
+      "words": 4870,
+      "minutes": 17,
+      "initialViews": 606
     },
     {
       "title": "聽說 818 是『人資節』！？",
@@ -4191,10 +5259,13 @@ window.OP_CATALOG = {
       "body": "818是HR的專屬節日，從2005年開始，旨在提升人力資源管理的價值。目前HR的挑戰是要如何化人才為企業競爭力的核心，應對數位轉型及新世代員工管理的挑戰。HR的角色不僅是處理行政事務，已是成為企業的策略性資產，負責打造企業文化與員工發展，因為企業要成功的要素之一就，是要聚焦於人才的重視與培養。",
       "date": "2024-08-18",
       "story": "66c16d0bfd897800015d3a56",
-      "link": "https://vocus.cc/article/66c16d0bfd897800015d3a56",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66c16d0bfd897800015d3a56.webp"
+      "photo": "assets/insight-photos/66c16d0bfd897800015d3a56.webp",
+      "readId": "66c16d0bfd897800015d3a56",
+      "words": 980,
+      "minutes": 4,
+      "initialViews": 729
     },
     {
       "title": "功利主義式『職涯觀』新解",
@@ -4202,10 +5273,13 @@ window.OP_CATALOG = {
       "body": "這篇文章探討了兩種不同的功利主義理論——大方向功利主義與小方向功利主義，並分析它們在職涯發展中的應用。文章強調了面對快速變動的就業市場，如何在短期獲益與長期價值之間找到平衡。透過對道德、效益和個人心理的深入探討，讀者將能更好理解各自的職涯選擇，並且如何制定有效的決策策略以促進其長遠發展。",
       "date": "2024-08-16",
       "story": "66bf17f9fd897800013330da",
-      "link": "https://vocus.cc/article/66bf17f9fd897800013330da",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66bf17f9fd897800013330da.webp"
+      "photo": "assets/insight-photos/66bf17f9fd897800013330da.webp",
+      "readId": "66bf17f9fd897800013330da",
+      "words": 3910,
+      "minutes": 14,
+      "initialViews": 1140
     },
     {
       "title": "AI發展與『工作異化』",
@@ -4213,10 +5287,13 @@ window.OP_CATALOG = {
       "body": "『工人的異化源自於失去對勞動的掌控。』～ 卡爾·馬克思 目前談到人工智慧（AI）的快速發展，越來越無法忽視的是：它對工作環境帶來的深遠影響。從一方面來看，AI賦予企業更高的效率與創新能力，另一方面，也引發了關於「工作異化」的激烈討論。究竟，AI如何影響工作異化？這背後又蘊藏著哪些社會與經濟的衝突？",
       "date": "2024-08-14",
       "story": "66bcae9bfd89780001d2a9d7",
-      "link": "https://vocus.cc/article/66bcae9bfd89780001d2a9d7",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66bcae9bfd89780001d2a9d7.webp"
+      "photo": "assets/insight-photos/66bcae9bfd89780001d2a9d7.webp",
+      "readId": "66bcae9bfd89780001d2a9d7",
+      "words": 1821,
+      "minutes": 7,
+      "initialViews": 643
     },
     {
       "title": "什麼是『怠職』",
@@ -4224,10 +5301,13 @@ window.OP_CATALOG = {
       "body": "『怠職』是指員工在履行職務時,未盡責任或疏於執行應盡的職責。本文將針對『怠職』的定義和表現進行詳細解釋。",
       "date": "2024-08-05",
       "story": "66b0807bfd89780001859709",
-      "link": "https://vocus.cc/article/66b0807bfd89780001859709",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66b0807bfd89780001859709.webp"
+      "photo": "assets/insight-photos/66b0807bfd89780001859709.webp",
+      "readId": "66b0807bfd89780001859709",
+      "words": 325,
+      "minutes": 2,
+      "initialViews": 191
     },
     {
       "title": "介紹一位很特別的心理學家：詹姆斯·霍蘭（James Houran）",
@@ -4235,10 +5315,13 @@ window.OP_CATALOG = {
       "body": "在心理學的領域，詹姆斯·霍蘭（James Houran）是一個備受矚目的名字。他的研究涵蓋了從『名人崇拜』到『超自然現象』的廣泛領域，並在這些充滿爭議的領域中，通過科學的方法提供了新的視角和見解。",
       "date": "2024-07-21",
       "story": "669cd8c0fd89780001f99b4d",
-      "link": "https://vocus.cc/article/669cd8c0fd89780001f99b4d",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/669cd8c0fd89780001f99b4d.webp"
+      "photo": "assets/insight-photos/669cd8c0fd89780001f99b4d.webp",
+      "readId": "669cd8c0fd89780001f99b4d",
+      "words": 1979,
+      "minutes": 7,
+      "initialViews": 293
     },
     {
       "title": "您能想像一位會計工作者不懂怎麼做分錄帳管理嗎",
@@ -4246,10 +5329,13 @@ window.OP_CATALOG = {
       "body": "會計工作的核心在於準確記錄和管理財務數據，而這其中最核心且基本的一環就是分錄帳管理。分錄帳管理是會計記錄的基礎，沒有這項技能，會計工作者將無法正確記錄企業的財務狀況，導致財務報表的錯誤，甚至可能引發嚴重的財務風險。同樣的道理，人力資源管理者若不具備職能管理的知識和技能，就如同會計工作者不懂分錄帳管理",
       "date": "2024-07-14",
       "story": "6693dda3fd89780001b9a108",
-      "link": "https://vocus.cc/article/6693dda3fd89780001b9a108",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6693dda3fd89780001b9a108.webp"
+      "photo": "assets/insight-photos/6693dda3fd89780001b9a108.webp",
+      "readId": "6693dda3fd89780001b9a108",
+      "words": 3972,
+      "minutes": 14,
+      "initialViews": 459
     },
     {
       "title": "希臘推動一周工作六天制：經濟振興的雙刃劍《HR Times 現代人資》",
@@ -4257,10 +5343,13 @@ window.OP_CATALOG = {
       "body": "希臘政府實施了一項新的工作制法案，允許特定行業的員工每週工作時間由40小時增加到48小時。這項政策的背後動機是希望通過提高工人的勞動積極性來提升國家的經濟競爭力。該政策引發了諸多爭議和質疑，需要從經濟、勞工以及企業管理的角度來仔細分析。",
       "date": "2024-07-04",
       "story": "66865995fd897800018c1267",
-      "link": "https://vocus.cc/article/66865995fd897800018c1267",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66865995fd897800018c1267.webp"
+      "photo": "assets/insight-photos/66865995fd897800018c1267.webp",
+      "readId": "66865995fd897800018c1267",
+      "words": 1534,
+      "minutes": 6,
+      "initialViews": 215
     },
     {
       "title": "什麼是(驅動力)MD測評? 一個有趣視角的小解析",
@@ -4268,10 +5357,13 @@ window.OP_CATALOG = {
       "body": "什麼是MD測評? MD測評是一種用於評估個人和團隊驅動力的工具，通過問卷測量成就、權力、協作和安全感等驅動因素。最早在荷蘭開發，旨在幫助領導者理解管理風格及其對團隊的影響。MD測評與MBTI、DISC等工具不同，專注於驅動力分析，幫助管理者在團隊建設中做出更有針對性的決策。有助於提升團隊協作效能。",
       "date": "2024-06-23",
       "story": "66782e01fd897800016cab6a",
-      "link": "https://vocus.cc/article/66782e01fd897800016cab6a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66782e01fd897800016cab6a.webp"
+      "photo": "assets/insight-photos/66782e01fd897800016cab6a.webp",
+      "readId": "66782e01fd897800016cab6a",
+      "words": 4119,
+      "minutes": 14,
+      "initialViews": 827
     },
     {
       "title": "探索『結構色』的奧秘：大自然饋贈的繽紛色彩",
@@ -4279,10 +5371,13 @@ window.OP_CATALOG = {
       "body": "結構色（structural color）是一種由物體表面微觀結構對光的干涉、衍射和散射所產生的顏色。孔雀羽毛和蝴蝶翅膀的鮮豔色彩即為結構色，其研究始於17世紀，由羅伯特·胡克和艾薩克·牛頓等科學家揭開序幕。",
       "date": "2024-06-16",
       "story": "666ee441fd89780001fecd65",
-      "link": "https://vocus.cc/article/666ee441fd89780001fecd65",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/666ee441fd89780001fecd65.webp"
+      "photo": "assets/insight-photos/666ee441fd89780001fecd65.webp",
+      "readId": "666ee441fd89780001fecd65",
+      "words": 2334,
+      "minutes": 8,
+      "initialViews": 1218
     },
     {
       "title": "理論與實踐的有機統一：操作型定義 ＆ 學術型定義",
@@ -4290,10 +5385,13 @@ window.OP_CATALOG = {
       "body": "本文介紹了操作型定義和學術型定義的概念、歷史發展以及在不同領域的應用。並探討了兩者之間的對應性、質疑與解決方案，最終得出操作型定義與學術型定義結合的重要性。文章對管理理論與實踐的互補性進行了深入探討，並呈現了操作型定義與學術型定義結合的最佳詮釋。",
       "date": "2024-06-15",
       "story": "666d7421fd8978000185a9fa",
-      "link": "https://vocus.cc/article/666d7421fd8978000185a9fa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/666d7421fd8978000185a9fa.webp"
+      "photo": "assets/insight-photos/666d7421fd8978000185a9fa.webp",
+      "readId": "666d7421fd8978000185a9fa",
+      "words": 2346,
+      "minutes": 8,
+      "initialViews": 1303
     },
     {
       "title": "知識型網紅的『知識分享定位』小解析",
@@ -4301,10 +5399,13 @@ window.OP_CATALOG = {
       "body": "知識型網紅的崛起猶如一場無聲的革命，改變了我們獲取和理解知識的方式。這些網紅將受眾定位於中階（下半層）與基礎層的學習需求，以在知識的廣度和深度之間找到最佳平衡，既能吸引大量觀眾，又能保持內容的吸引力。相比高深的專業知識，中階和基礎層次的內容更易於理解和接受，能夠吸引廣泛的受眾並增強其黏性。",
       "date": "2024-06-08",
       "story": "66632fc0fd897800011a4d05",
-      "link": "https://vocus.cc/article/66632fc0fd897800011a4d05",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66632fc0fd897800011a4d05.webp"
+      "photo": "assets/insight-photos/66632fc0fd897800011a4d05.webp",
+      "readId": "66632fc0fd897800011a4d05",
+      "words": 3897,
+      "minutes": 13,
+      "initialViews": 375
     },
     {
       "title": "破壞性衝突的內在反應歷程：自動思維與破壞性反應 ~ 「建設性衝突」系列文章 之三",
@@ -4312,10 +5413,13 @@ window.OP_CATALOG = {
       "body": "本文介紹了非理性想法和破壞性反應的影響，以及如何覺察並改變這些反應。",
       "date": "2024-06-04",
       "story": "665f3591fd89780001b1ca0f",
-      "link": "https://vocus.cc/article/665f3591fd89780001b1ca0f",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/665f3591fd89780001b1ca0f.webp"
+      "photo": "assets/insight-photos/665f3591fd89780001b1ca0f.webp",
+      "readId": "665f3591fd89780001b1ca0f",
+      "words": 1685,
+      "minutes": 6,
+      "initialViews": 422
     },
     {
       "title": "不同人格類型如何面對衝突?~「建設性衝突」系列文章之二",
@@ -4323,10 +5427,13 @@ window.OP_CATALOG = {
       "body": "職場中的人際衝突常令人感到壓力，你是否知道自己的衝突風格？本文分享TKI衝突解決模型，探討競爭型、合作型、退讓型、逃避型和妥協型，以及如何提升自我覺察以促進自我成長和改變。瞭解衝突模型的內在反應歷程和建構性衝突的重要性。文章結尾有實戰工作坊邀約。#溝通必修課",
       "date": "2024-06-04",
       "story": "665f2ee6fd89780001b15bdd",
-      "link": "https://vocus.cc/article/665f2ee6fd89780001b15bdd",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/665f2ee6fd89780001b15bdd.webp"
+      "photo": "assets/insight-photos/665f2ee6fd89780001b15bdd.webp",
+      "readId": "665f2ee6fd89780001b15bdd",
+      "words": 2028,
+      "minutes": 7,
+      "initialViews": 1275
     },
     {
       "title": "＃衝突讓人煩？＃『破壞性』衝突與『建設性』衝突的異同 ~ 系列文章之一",
@@ -4334,10 +5441,13 @@ window.OP_CATALOG = {
       "body": "本文討論企業中常見的衝突情境以及建設性與非建設性衝突的定義。透過深入探討衝突的正向意義，以及腦科學和內在語言在衝突中的作用，指出衝突不一定是不好的，反而可以帶來建設性的功能。文章還提供瞭解決衝突的方法和工作坊信息。",
       "date": "2024-06-04",
       "story": "665ef232fd89780001adf6ef",
-      "link": "https://vocus.cc/article/665ef232fd89780001adf6ef",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/665ef232fd89780001adf6ef.webp"
+      "photo": "assets/insight-photos/665ef232fd89780001adf6ef.webp",
+      "readId": "665ef232fd89780001adf6ef",
+      "words": 1865,
+      "minutes": 7,
+      "initialViews": 392
     },
     {
       "title": "運用『評鑑中心 Assessment Center』識別 ESG人才",
@@ -4345,10 +5455,13 @@ window.OP_CATALOG = {
       "body": "評鑑中心（Assessment Center）是一種綜合性人才評鑑方法，可系統化評估參與者在真實工作環境中的行為與表現。常見模式包括籃中演練、無領導討論、個案研習和口頭簡報。",
       "date": "2024-06-01",
       "story": "665ac65cfd89780001052867",
-      "link": "https://vocus.cc/article/665ac65cfd89780001052867",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/665ac65cfd89780001052867.webp"
+      "photo": "assets/insight-photos/665ac65cfd89780001052867.webp",
+      "readId": "665ac65cfd89780001052867",
+      "words": 6138,
+      "minutes": 21,
+      "initialViews": 554
     },
     {
       "title": "人生千萬不要陷入『戰術成功』、『戰略錯誤』的陷阱",
@@ -4356,9 +5469,12 @@ window.OP_CATALOG = {
       "body": "人生中，戰術成功而戰略錯誤的情況很常見，卻極具風險。短期成功可能讓人忽視長遠目標，導致最終失敗",
       "date": "2024-05-30",
       "story": "665874a2fd89780001210836",
-      "link": "https://vocus.cc/article/665874a2fd89780001210836",
       "byline": "盧世安（世安哥）",
-      "series": ""
+      "series": "",
+      "readId": "665874a2fd89780001210836",
+      "words": 203,
+      "minutes": 1,
+      "initialViews": 176
     },
     {
       "title": "為自己爭取『相對高』薪資的三個基本動作",
@@ -4366,10 +5482,13 @@ window.OP_CATALOG = {
       "body": "這篇文章介紹瞭如何為自己爭取相對高薪資的三個基本動作，包括尋找高毛利的企業、尋找薪酬PR值高的企業和尋找薪酬佔比高的企業。閱讀本文，您將瞭解如何在求職過程中執行這些基本工作，以確保自己能夠獲得不錯的薪資水準。",
       "date": "2024-05-28",
       "story": "6654b74ffd897800011e31a9",
-      "link": "https://vocus.cc/article/6654b74ffd897800011e31a9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6654b74ffd897800011e31a9.webp"
+      "photo": "assets/insight-photos/6654b74ffd897800011e31a9.webp",
+      "readId": "6654b74ffd897800011e31a9",
+      "words": 265,
+      "minutes": 1,
+      "initialViews": 217
     },
     {
       "title": "如何保持企業活力？從『鯰魚理論』和『工作輪調』說起",
@@ -4377,10 +5496,13 @@ window.OP_CATALOG = {
       "body": "本文探討了鯰魚理論和工作輪調對於保持組織活力和競爭力的重要性。通過引入新血液和促進內部交流，這些策略能夠幫助企業應對市場變化，保持競爭力。但企業在實施這些策略時，需要根據自身的特點和市場環境，平衡變革與穩定之間的關係。",
       "date": "2024-05-23",
       "story": "664f63c5fd8978000145c680",
-      "link": "https://vocus.cc/article/664f63c5fd8978000145c680",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/664f63c5fd8978000145c680.webp"
+      "photo": "assets/insight-photos/664f63c5fd8978000145c680.webp",
+      "readId": "664f63c5fd8978000145c680",
+      "words": 3170,
+      "minutes": 11,
+      "initialViews": 849
     },
     {
       "title": "佛洛姆的『存在型』生活模式與『儀式感』",
@@ -4388,10 +5510,13 @@ window.OP_CATALOG = {
       "body": "本文介紹了存在型生活模式和儀式感之間的聯繫，並從心理學、社會學和文化研究的角度討論了儀式感的多重功能。同時，文章也闡述了存在型生活模式與工具型生活模式的對立以及異化的影響。",
       "date": "2024-05-20",
       "story": "664b466cfd897800011da6aa",
-      "link": "https://vocus.cc/article/664b466cfd897800011da6aa",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/664b466cfd897800011da6aa.webp"
+      "photo": "assets/insight-photos/664b466cfd897800011da6aa.webp",
+      "readId": "664b466cfd897800011da6aa",
+      "words": 4340,
+      "minutes": 15,
+      "initialViews": 915
     },
     {
       "title": "何謂『到場力 Power of Presence』？",
@@ -4399,10 +5524,13 @@ window.OP_CATALOG = {
       "body": "到場力是指個人僅憑其存在就能對周遭環境和他人產生影響的能力，不依賴言語或行動，而是來自於個人的氣場、地位、經驗及與他人的關係。到場力在古代被視為力量和穩定的象徵，在現代企業中，領導者的到場往往會給員工帶來信心和動力，增強團隊的凝聚力和合作意識。",
       "date": "2024-05-17",
       "story": "664710acfd89780001f38446",
-      "link": "https://vocus.cc/article/664710acfd89780001f38446",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/664710acfd89780001f38446.webp"
+      "photo": "assets/insight-photos/664710acfd89780001f38446.webp",
+      "readId": "664710acfd89780001f38446",
+      "words": 2451,
+      "minutes": 9,
+      "initialViews": 222
     },
     {
       "title": "什麼是 超級連結者 Supercommunicators ？",
@@ -4410,10 +5538,13 @@ window.OP_CATALOG = {
       "body": "超級連結者是能讓與他對話的人感受到特別的聯繫感，在團隊合作中也更受歡迎，且更容易達成目標。心理學和神經科學研究發現，超級連結者能夠通過探究型對話、情感型對話和社會型對話，實現與他人的神經同步，從而建立更緊密的人際關係。",
       "date": "2024-05-15",
       "story": "66448b12fd89780001934b06",
-      "link": "https://vocus.cc/article/66448b12fd89780001934b06",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66448b12fd89780001934b06.webp"
+      "photo": "assets/insight-photos/66448b12fd89780001934b06.webp",
+      "readId": "66448b12fd89780001934b06",
+      "words": 3117,
+      "minutes": 11,
+      "initialViews": 286
     },
     {
       "title": "職涯輔導實務中十種『以盲導盲』的現象",
@@ -4421,10 +5552,13 @@ window.OP_CATALOG = {
       "body": "職涯輔導中存在諸多「以盲導盲」的現象，這些現象可能對個案的職業生涯造成長遠影響。一些顧問依賴過時經驗或缺乏行業知識，可能導致個案做出不符合實際需求的職業選擇。例如，過分強調個人經驗而忽略行業動態，或因刻板印象提供不適合的建議。",
       "date": "2024-05-11",
       "story": "663f641bfd89780001ea72a8",
-      "link": "https://vocus.cc/article/663f641bfd89780001ea72a8",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/663f641bfd89780001ea72a8.webp"
+      "photo": "assets/insight-photos/663f641bfd89780001ea72a8.webp",
+      "readId": "663f641bfd89780001ea72a8",
+      "words": 5117,
+      "minutes": 18,
+      "initialViews": 325
     },
     {
       "title": "新書導讀：一本化『被動』為『主動』的新世代面試指導奇書",
@@ -4432,10 +5566,13 @@ window.OP_CATALOG = {
       "body": "談面試的書我看過很多，我自己也在教如何面試，但作者丁晨琦小姐所寫的《掌握面試主動權的Highlight面試法》這本書，卻讓我驚為天人(我沒有誇張)。這本書中不僅詳細講解了面試的內在邏輯，更提供了一整套創新的面試策略和技巧，對於想要在激烈的職場競爭中脫穎而出的求職者，這本書絕對是你必讀的一本書。",
       "date": "2024-05-08",
       "story": "663b8067fd8978000103b4e9",
-      "link": "https://vocus.cc/article/663b8067fd8978000103b4e9",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/663b8067fd8978000103b4e9.webp"
+      "photo": "assets/insight-photos/663b8067fd8978000103b4e9.webp",
+      "readId": "663b8067fd8978000103b4e9",
+      "words": 4647,
+      "minutes": 16,
+      "initialViews": 829
     },
     {
       "title": "企業對於年齡45歲以上求職者，非常不友善的十個原因",
@@ -4443,10 +5580,13 @@ window.OP_CATALOG = {
       "body": "本文分析了臺灣熟齡求職者在就業市場中面臨的障礙，包括社會文化偏見、技術與能力障礙以及經濟與成本考量。提出熟齡求職者應持續學習、調整薪資預期、展示長期價值、維持健康和體能、展示適應力和創新能力等應對策略，並通過實例展示這些策略的作用。",
       "date": "2024-05-07",
       "story": "6639bf40fd897800010c5676",
-      "link": "https://vocus.cc/article/6639bf40fd897800010c5676",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6639bf40fd897800010c5676.webp"
+      "photo": "assets/insight-photos/6639bf40fd897800010c5676.webp",
+      "readId": "6639bf40fd897800010c5676",
+      "words": 2485,
+      "minutes": 9,
+      "initialViews": 2007
     },
     {
       "title": "無法拒絕的『耳聞』",
@@ -4454,10 +5594,13 @@ window.OP_CATALOG = {
       "body": "在捷運車廂中，我們無法拒絕聆聽到別人的故事。這種無意間的聆聽提供了觀察和理解社會多樣面貌的機會。從歷史的角度來看，公共交通一直是城市文化交流的重要場所。捷運車廂中的故事不僅是城市生活的一個趣味教育資源，也是一種文化滲透。",
       "date": "2024-05-05",
       "story": "66373ff9fd89780001415e4b",
-      "link": "https://vocus.cc/article/66373ff9fd89780001415e4b",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66373ff9fd89780001415e4b.webp"
+      "photo": "assets/insight-photos/66373ff9fd89780001415e4b.webp",
+      "readId": "66373ff9fd89780001415e4b",
+      "words": 1376,
+      "minutes": 5,
+      "initialViews": 238
     },
     {
       "title": "五一勞動節 論勞動權的五大階段 三大脈絡",
@@ -4465,10 +5608,13 @@ window.OP_CATALOG = {
       "body": "今天是勞動節～一個全球勞工階級共享的節日，一起理解一下社會對勞動者權益的關注和演進。從19世紀工業革命初期勞動運動，到今日面對新技術帶來的挑戰，勞動權歷史可劃分為五大發展階段：初期階段，法制化階段，擴展階段，全球化階段，及新時代挑戰階段。這些階段展示了從基本權利鬥爭到全球勞動標準的進步。",
       "date": "2024-05-01",
       "story": "66325112fd89780001f38676",
-      "link": "https://vocus.cc/article/66325112fd89780001f38676",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66325112fd89780001f38676.webp"
+      "photo": "assets/insight-photos/66325112fd89780001f38676.webp",
+      "readId": "66325112fd89780001f38676",
+      "words": 6787,
+      "minutes": 23,
+      "initialViews": 254
     },
     {
       "title": "『學歷主義』對企業用人的十大傷害",
@@ -4476,10 +5622,13 @@ window.OP_CATALOG = {
       "body": "學歷主義過度依賴學歷作為評估員工能力和潛力的主要標準，忽略了個人實際技能、工作經驗以及解決問題的能力，可能導致人才錯配、創新能力受限、員工流動率提高、員工激勵問題、多樣性缺失、培訓成本增加、組織彈性受阻、公平性問題、社會責任缺失、品牌形象損害等十大傷害。",
       "date": "2024-05-01",
       "story": "663119e3fd89780001e389fb",
-      "link": "https://vocus.cc/article/663119e3fd89780001e389fb",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/663119e3fd89780001e389fb.webp"
+      "photo": "assets/insight-photos/663119e3fd89780001e389fb.webp",
+      "readId": "663119e3fd89780001e389fb",
+      "words": 3575,
+      "minutes": 12,
+      "initialViews": 531
     },
     {
       "title": "『幸福』與『尊敬』為何不適合作為企業的使命",
@@ -4487,10 +5636,13 @@ window.OP_CATALOG = {
       "body": "幸福與尊敬是人類普世價值，但可能不適合作為企業使命核心。原因有五：過於抽象主觀、多樣性期望歧異、與商業目標關聯性低、執行挑戰、形成過度正面的文化。企業使命應具體可執行，與業務目標直接相關，幸福與尊敬更適合作為企業文化的一部分。",
       "date": "2024-04-20",
       "story": "662328eefd8978000135503c",
-      "link": "https://vocus.cc/article/662328eefd8978000135503c",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/662328eefd8978000135503c.webp"
+      "photo": "assets/insight-photos/662328eefd8978000135503c.webp",
+      "readId": "662328eefd8978000135503c",
+      "words": 1065,
+      "minutes": 4,
+      "initialViews": 343
     },
     {
       "title": "失敗的十種層次",
@@ -4498,10 +5650,13 @@ window.OP_CATALOG = {
       "body": "失敗是未能達到預期目標或結果。本文嘗試將失敗分為十個層次~從小失誤到終極失敗。失敗會對個人、團隊和組織產生影響。它可能導致沮喪、損害士氣、蒙受財務損失等，但也可能成為成長、反思和改革的契機。也許失敗並非一無是處。它可以幫助我們了解自己、應對挑戰、珍惜成功。",
       "date": "2024-04-12",
       "story": "6618077bfd89780001613785",
-      "link": "https://vocus.cc/article/6618077bfd89780001613785",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6618077bfd89780001613785.webp"
+      "photo": "assets/insight-photos/6618077bfd89780001613785.webp",
+      "readId": "6618077bfd89780001613785",
+      "words": 1893,
+      "minutes": 7,
+      "initialViews": 537
     },
     {
       "title": "地緣政治與日本『四大商社』的距離",
@@ -4509,10 +5664,13 @@ window.OP_CATALOG = {
       "body": "• 日本四大商社的獨特之處在於，它們既是追求商業利益的企業，同時也是國際政治環境相互作用的結果。它們在地緣政治的挑戰中尋找平衡，如何在追求商業利益的同時貢獻於全球的和平與繁榮，是一個持續觀察和思考的課題。",
       "date": "2024-04-10",
       "story": "661570b8fd89780001e857ac",
-      "link": "https://vocus.cc/article/661570b8fd89780001e857ac",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/661570b8fd89780001e857ac.webp"
+      "photo": "assets/insight-photos/661570b8fd89780001e857ac.webp",
+      "readId": "661570b8fd89780001e857ac",
+      "words": 3194,
+      "minutes": 11,
+      "initialViews": 372
     },
     {
       "title": "個人AI化 vs.組織AI化",
@@ -4520,10 +5678,13 @@ window.OP_CATALOG = {
       "body": "人工智慧技術的發展帶來了個人AI化和組織AI化兩大趨勢，分別應用於個人生活及工作，以提升效率和品質，以及應用於企業運營以提高生產效率和決策能力。 個人AI化包括智能助理、個性化推薦系統和智能家居等，使人們能更專注於創造性工作和享受生活，而組織AI化則應用於智能客服、智能製造、供應鏈優化和風險評估等範",
       "date": "2024-04-07",
       "story": "66124c0afd89780001f5b22a",
-      "link": "https://vocus.cc/article/66124c0afd89780001f5b22a",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66124c0afd89780001f5b22a.webp"
+      "photo": "assets/insight-photos/66124c0afd89780001f5b22a.webp",
+      "readId": "66124c0afd89780001f5b22a",
+      "words": 3631,
+      "minutes": 13,
+      "initialViews": 299
     },
     {
       "title": "HR為何需要具備『採購職能』?",
@@ -4531,10 +5692,13 @@ window.OP_CATALOG = {
       "body": "HR需要具備採購職能，以提升企業內部運作效率與員工滿意度。 人資管理的發展與外部環境的變化緊密相連，因此採購職能成為人資工作者不可或缺的一部分。 採購職能包括需求分析、市場調查、評估議價、合約管理以及績效管理。 HR為提升採購職能，需要刻意參加相關課程訓練、閱讀書籍、向專業人士請教以及累積實務經驗。",
       "date": "2024-04-06",
       "story": "6611544efd89780001ffd059",
-      "link": "https://vocus.cc/article/6611544efd89780001ffd059",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6611544efd89780001ffd059.webp"
+      "photo": "assets/insight-photos/6611544efd89780001ffd059.webp",
+      "readId": "6611544efd89780001ffd059",
+      "words": 2962,
+      "minutes": 10,
+      "initialViews": 441
     },
     {
       "title": "普信(男/女)的心理學解釋 ~ 鄧寧-克魯格效應",
@@ -4542,10 +5706,13 @@ window.OP_CATALOG = {
       "body": "「無知比知識更常孕育自信。（Ignorance more frequently begets confidence than does knowledge.）~出自 查爾斯·達爾文（Charles Darwin）所著的《人類起源》（The Descent of Man）一書中。",
       "date": "2024-04-06",
       "story": "6610223bfd89780001f56d84",
-      "link": "https://vocus.cc/article/6610223bfd89780001f56d84",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6610223bfd89780001f56d84.webp"
+      "photo": "assets/insight-photos/6610223bfd89780001f56d84.webp",
+      "readId": "6610223bfd89780001f56d84",
+      "words": 3856,
+      "minutes": 13,
+      "initialViews": 670
     },
     {
       "title": "《戰爭的理性主義解釋》這篇重要論文的簡介",
@@ -4553,10 +5720,13 @@ window.OP_CATALOG = {
       "body": "《戰爭的理性主義解釋》這篇由 美國學者詹姆斯·費倫（James D. Fearon）教授於1995年發表的論文，不僅在政治學領域引起了廣泛討論，也為我們理解國際關係中的衝突提供了『非理性主義』外的新視角。",
       "date": "2024-04-04",
       "story": "660e6cf9fd89780001e5f505",
-      "link": "https://vocus.cc/article/660e6cf9fd89780001e5f505",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/660e6cf9fd89780001e5f505.webp"
+      "photo": "assets/insight-photos/660e6cf9fd89780001e5f505.webp",
+      "readId": "660e6cf9fd89780001e5f505",
+      "words": 3362,
+      "minutes": 12,
+      "initialViews": 536
     },
     {
       "title": "各論：遊戲社會學家～羅傑·卡洛 (＋寶可夢應用解析)",
@@ -4564,10 +5734,13 @@ window.OP_CATALOG = {
       "body": "拖的有點久了，今天來填坑一下，談談另一位遊戲社會學家 法國的 羅傑·卡洛 Roger Caillois (1913-1978）。卡洛的學術生涯跨越了多個領域，包括人類學、社會學、文學和心理學，他的研究成果對於後來的遊戲理論和文化研究產生了深遠的影響。",
       "date": "2024-03-31",
       "story": "6608f93bfd8978000126e6ba",
-      "link": "https://vocus.cc/article/6608f93bfd8978000126e6ba",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6608f93bfd8978000126e6ba.webp"
+      "photo": "assets/insight-photos/6608f93bfd8978000126e6ba.webp",
+      "readId": "6608f93bfd8978000126e6ba",
+      "words": 6974,
+      "minutes": 24,
+      "initialViews": 406
     },
     {
       "title": "快思慢想 x 學習模式 的四象限思考",
@@ -4575,10 +5748,13 @@ window.OP_CATALOG = {
       "body": "卡尼曼的思考模式（系統1與系統2）與學習方式（微學習 Microlearning 與 傳統學習）四者結合起來，構建一個我覺得非常有趣的四象限模型。這個十字象限模型也許能夠深化我們對於『學習與思考』模式結合的理解，以及為個人成長和企業培訓提供一個新的視角。",
       "date": "2024-03-30",
       "story": "6607f645fd897800011e6bc4",
-      "link": "https://vocus.cc/article/6607f645fd897800011e6bc4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6607f645fd897800011e6bc4.webp"
+      "photo": "assets/insight-photos/6607f645fd897800011e6bc4.webp",
+      "readId": "6607f645fd897800011e6bc4",
+      "words": 3776,
+      "minutes": 13,
+      "initialViews": 469
     },
     {
       "title": "薪資結算 與 薪酬管理 的十大差異",
@@ -4586,10 +5762,13 @@ window.OP_CATALOG = {
       "body": "「薪資結算（Payroll）」和「薪酬管理（Compensation Management）」有什麼不同？這個問題看似簡單，實則涉及人資管理領域的深層次認知差異。今天讓我們一起探索這個主題，揭開薪資結算與薪酬管理之間的神秘面紗。",
       "date": "2024-03-29",
       "story": "66069868fd897800011db88e",
-      "link": "https://vocus.cc/article/66069868fd897800011db88e",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66069868fd897800011db88e.webp"
+      "photo": "assets/insight-photos/66069868fd897800011db88e.webp",
+      "readId": "66069868fd897800011db88e",
+      "words": 2636,
+      "minutes": 9,
+      "initialViews": 2012
     },
     {
       "title": "您有聽過『不完備定律 Incompleteness Theorems』嗎？",
@@ -4597,10 +5776,13 @@ window.OP_CATALOG = {
       "body": "想像一下，你手上有一台超級電腦，它號稱能解答宇宙中所有問題。所以你問了它一個問題，但它卻回答說：“這個問題我解不了。”這聽起來是不是很矛盾？ 但這種情況就是著名奧地利數學家 庫爾特.哥德爾（Kurt Gödel）在1931年提出的『不完備定律』的核心所在。",
       "date": "2024-03-27",
       "story": "6603f692fd89780001013b97",
-      "link": "https://vocus.cc/article/6603f692fd89780001013b97",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/6603f692fd89780001013b97.webp"
+      "photo": "assets/insight-photos/6603f692fd89780001013b97.webp",
+      "readId": "6603f692fd89780001013b97",
+      "words": 2611,
+      "minutes": 9,
+      "initialViews": 649
     },
     {
       "title": "企業可以跟『黑道幫派』學的管理模式",
@@ -4608,10 +5790,13 @@ window.OP_CATALOG = {
       "body": "想像一下，如果一位黑道老大走進MBA的課堂，站在台前講課，那畫面會有多酷？他可能不會談利潤增長或股東價值，但絕對會談到忠誠、權力、地盤爭奪，以及如何管理一個高度效忠的組織。這聽起來是不是有點像是在談論一個極端版本的企業文化和人資管理？",
       "date": "2024-03-26",
       "story": "66024179fd89780001f2aa72",
-      "link": "https://vocus.cc/article/66024179fd89780001f2aa72",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66024179fd89780001f2aa72.webp"
+      "photo": "assets/insight-photos/66024179fd89780001f2aa72.webp",
+      "readId": "66024179fd89780001f2aa72",
+      "words": 3220,
+      "minutes": 11,
+      "initialViews": 957
     },
     {
       "title": "您知道『結構群』這家書店嗎？",
@@ -4619,10 +5804,13 @@ window.OP_CATALOG = {
       "body": "昨天晚上剛好經過台大校門正對面巷子裡的小小的『結構群書店』，忍不住進去逛了一下，沒過多久就有種想要把店裡1/4的書都搬回家的衝動，本來拿了一堆，後來覺得實在太重了(我還要去別的地方)，就忍住衝動只挑了幾本，之後再慢慢去買吧！",
       "date": "2024-03-24",
       "story": "66000ca0fd89780001712023",
-      "link": "https://vocus.cc/article/66000ca0fd89780001712023",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/66000ca0fd89780001712023.webp"
+      "photo": "assets/insight-photos/66000ca0fd89780001712023.webp",
+      "readId": "66000ca0fd89780001712023",
+      "words": 558,
+      "minutes": 2,
+      "initialViews": 400
     },
     {
       "title": "約翰·斯圖亞特·米爾（John Stuart Mill）自由論一書中『害人原則』之現代意義",
@@ -4630,10 +5818,13 @@ window.OP_CATALOG = {
       "body": "『自由的界限，應當是他人的自由開始之處。』～ 約翰·斯圖亞特·米爾 米爾是在其的名著《自由論》（On Liberty, 1859）一書中詳細闡述了“害人原則（Harm Principle）”。其核心思想是，個人的自由只有在其行為對他人造成實質性害處時才可受到社會的限制。",
       "date": "2024-03-24",
       "story": "65ffbcf6fd897800016da8b1",
-      "link": "https://vocus.cc/article/65ffbcf6fd897800016da8b1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65ffbcf6fd897800016da8b1.webp"
+      "photo": "assets/insight-photos/65ffbcf6fd897800016da8b1.webp",
+      "readId": "65ffbcf6fd897800016da8b1",
+      "words": 2111,
+      "minutes": 8,
+      "initialViews": 511
     },
     {
       "title": "涼拌大頭菜(^_−)−☆",
@@ -4641,21 +5832,27 @@ window.OP_CATALOG = {
       "body": "瓷碗中的碎夢繽紛， 撒上椒鹽，散發著通俗的氣息。 每一根都是嬌嫩的希望， 靜靜地躺在那裡， 等待著與醋酸的融合。",
       "date": "2024-03-22",
       "story": "65fd6b51fd8978000158f830",
-      "link": "https://vocus.cc/article/65fd6b51fd8978000158f830",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65fd6b51fd8978000158f830.webp"
+      "photo": "assets/insight-photos/65fd6b51fd8978000158f830.webp",
+      "readId": "65fd6b51fd8978000158f830",
+      "words": 240,
+      "minutes": 1,
+      "initialViews": 186
     },
     {
       "title": "權力技能 vs. 領導力技能",
       "date": "2024-03-20",
-      "link": "https://vocus.cc/article/65fa8a23fd89780001aade09",
       "tag": "職場政治學",
       "body": "能讓資源到位的人，和能讓團隊願意為同一件事投入的人，靠的是同一種能力嗎？\n文中把權力技能和領導力技能並列討論。讀完可以拿一個停滯的專案來檢查，團隊究竟缺少能協調關鍵人物的夥伴，還是缺少能說清方向、帶大家一起前進的主管？",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/65fa8a23fd89780001aade09.webp",
-      "story": "65fa8a23fd89780001aade09"
+      "story": "65fa8a23fd89780001aade09",
+      "readId": "65fa8a23fd89780001aade09",
+      "words": 3580,
+      "minutes": 12,
+      "initialViews": 543
     },
     {
       "title": "『職涯危機』與『職涯年齡紅利』",
@@ -4663,10 +5860,13 @@ window.OP_CATALOG = {
       "body": "『二十世紀最大的發現之一：就是一個人能夠通過改變自己的態度，來改變自己的生活。』～ 美國著名心理學家威廉·詹姆斯",
       "date": "2024-03-18",
       "story": "65f7ee89fd89780001aae092",
-      "link": "https://vocus.cc/article/65f7ee89fd89780001aae092",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65f7ee89fd89780001aae092.webp"
+      "photo": "assets/insight-photos/65f7ee89fd89780001aae092.webp",
+      "readId": "65f7ee89fd89780001aae092",
+      "words": 2036,
+      "minutes": 7,
+      "initialViews": 354
     },
     {
       "title": "AI 對『勞動市場』的影響 ~ 從『勞動經濟學』的兩個重要觀念談起",
@@ -4674,32 +5874,41 @@ window.OP_CATALOG = {
       "body": "我們正處在一個由人工智慧（AI, Artificial Intelligence）主導的新技術革命時代。如果我們我們想要瞭解這個影響，也許從『勞動經濟學』中『技術替代效應』與『』技術補充效應』兩個視角來分析，可以有一些有趣的收穫。",
       "date": "2024-03-17",
       "story": "65f6ae4efd897800013e8c73",
-      "link": "https://vocus.cc/article/65f6ae4efd897800013e8c73",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65f6ae4efd897800013e8c73.webp"
+      "photo": "assets/insight-photos/65f6ae4efd897800013e8c73.webp",
+      "readId": "65f6ae4efd897800013e8c73",
+      "words": 2319,
+      "minutes": 8,
+      "initialViews": 706
     },
     {
       "title": "當別人對你展現『工作鄙視鏈』時，如何避免被傷害？",
       "date": "2024-03-16",
-      "link": "https://vocus.cc/article/65f5bf84fd8978000174b46d",
       "tag": "職場政治學",
       "body": "一句「這種工作誰都會做」，如何讓一個專業角色在團隊裡失去分量？\n作者從職業地位與群體評價的落差切入，談面對輕視時如何保有判斷。把對工作的具體要求和對身分的評斷分開，才容易看清哪些意見值得採納，哪些話只是在替人排位子。",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/65f5bf84fd8978000174b46d.webp",
-      "story": "65f5bf84fd8978000174b46d"
+      "story": "65f5bf84fd8978000174b46d",
+      "readId": "65f5bf84fd8978000174b46d",
+      "words": 1490,
+      "minutes": 5,
+      "initialViews": 386
     },
     {
       "title": "結構洞（Structural Holes）的概念 及 人資管理的應用",
       "date": "2024-03-16",
-      "link": "https://vocus.cc/article/65f5559bfd897800016fe064",
       "tag": "職場政治學",
       "body": "組織圖上找不到這個職位，兩個部門要合作卻總得先找同一個人。這個人握有什麼？\n這篇從結構洞談起，讓人資看見跨團隊連結如何形成影響力。除了辨認關鍵人才，也值得問一句，若唯一能牽線的同事明天休假，資訊和資源還能不能流動？",
       "series": "延伸閱讀",
       "byline": "盧世安（世安哥）",
       "photo": "assets/insight-photos/65f5559bfd897800016fe064.webp",
-      "story": "65f5559bfd897800016fe064"
+      "story": "65f5559bfd897800016fe064",
+      "readId": "65f5559bfd897800016fe064",
+      "words": 2877,
+      "minutes": 10,
+      "initialViews": 1039
     },
     {
       "title": "網路社群_之古典哲學四論_蘇格拉底篇",
@@ -4707,10 +5916,13 @@ window.OP_CATALOG = {
       "body": "『我唯一知道的一件事情，就是我什麼都不知道（The only thing I know is that I know nothing）』～ 蘇格拉底",
       "date": "2024-03-14",
       "story": "65f1cf08fd89780001394cf1",
-      "link": "https://vocus.cc/article/65f1cf08fd89780001394cf1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65f1cf08fd89780001394cf1.webp"
+      "photo": "assets/insight-photos/65f1cf08fd89780001394cf1.webp",
+      "readId": "65f1cf08fd89780001394cf1",
+      "words": 3020,
+      "minutes": 11,
+      "initialViews": 228
     },
     {
       "title": "技能 Skill vs. 職能 Competency",
@@ -4718,10 +5930,13 @@ window.OP_CATALOG = {
       "body": "技能和職能在人力資源管理中扮演著不同的角色，技能是關於一個人需要哪些能力來執行工作，而職能則關注這些能力如何被應用和在工作環境中表現出來以實現期望的結果。",
       "date": "2024-03-12",
       "story": "65ef3c84fd89780001f45a15",
-      "link": "https://vocus.cc/article/65ef3c84fd89780001f45a15",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65ef3c84fd89780001f45a15.webp"
+      "photo": "assets/insight-photos/65ef3c84fd89780001f45a15.webp",
+      "readId": "65ef3c84fd89780001f45a15",
+      "words": 565,
+      "minutes": 2,
+      "initialViews": 665
     },
     {
       "title": "upskill reskill skill_inventory 三者的關係",
@@ -4729,10 +5944,13 @@ window.OP_CATALOG = {
       "body": "在現今的職場環境中，應用upskill、reskill和skill inventory的概念對個人職業發展和組織人力資源管理至關重要。文章解釋了這三個概念的關係和重要性，並強調了持續學習和發展的文化對個人和組織的競爭力和創新力至關重要。",
       "date": "2024-03-11",
       "story": "65ede1eafd89780001e49538",
-      "link": "https://vocus.cc/article/65ede1eafd89780001e49538",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65ede1eafd89780001e49538.webp"
+      "photo": "assets/insight-photos/65ede1eafd89780001e49538.webp",
+      "readId": "65ede1eafd89780001e49538",
+      "words": 2108,
+      "minutes": 8,
+      "initialViews": 528
     },
     {
       "title": "【網路社群】之古典哲學四論：亞里士多德篇",
@@ -4740,10 +5958,13 @@ window.OP_CATALOG = {
       "body": "亞理士多德 一位百科全書式的哲學家，在其著作《政治學》中提出了一套政體分類的體系，深入探討了君主制、貴族制、民主制在現代網路社群中的應用。本文嘗試將亞裡士多德的理論應用到現代社群經營，並就不同治理模式下的挑戰和問題進行深入探討。",
       "date": "2024-03-10",
       "story": "65ed1f5efd89780001dab912",
-      "link": "https://vocus.cc/article/65ed1f5efd89780001dab912",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65ed1f5efd89780001dab912.webp"
+      "photo": "assets/insight-photos/65ed1f5efd89780001dab912.webp",
+      "readId": "65ed1f5efd89780001dab912",
+      "words": 2287,
+      "minutes": 8,
+      "initialViews": 322
     },
     {
       "title": "歷史上的今天 03/09 ～ 20世紀商業掃描",
@@ -4751,10 +5972,13 @@ window.OP_CATALOG = {
       "body": "美泰兒公司於1959年3月9日首次推出玩具芭比娃娃，該玩具不僅是商業成功案例，更成為文化象徵，反映時代變遷和商業社會責任的重要性。",
       "date": "2024-03-09",
       "story": "65ec7f22fd89780001d6e1a4",
-      "link": "https://vocus.cc/article/65ec7f22fd89780001d6e1a4",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65ec7f22fd89780001d6e1a4.webp"
+      "photo": "assets/insight-photos/65ec7f22fd89780001d6e1a4.webp",
+      "readId": "65ec7f22fd89780001d6e1a4",
+      "words": 1613,
+      "minutes": 6,
+      "initialViews": 173
     },
     {
       "title": "在38婦女節 : 談『婦女意識』與『DEI』",
@@ -4762,10 +5986,13 @@ window.OP_CATALOG = {
       "body": "本文就女性的典範、三八婦女節的歷史追溯，探討了DEI與婦女意識的三個連結點、DEI相關的五大挑戰和人資工作者在DEI中的重要角色。引用了管理學家約翰·科特和聯合國前祕書長潘基文的話，強調性別平等不僅是基本人權，也是和平、繁榮和可持續發展的關鍵，並呼籲男性積極參與推動性別平等。",
       "date": "2024-03-08",
       "story": "65eab050fd89780001f50bb8",
-      "link": "https://vocus.cc/article/65eab050fd89780001f50bb8",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65eab050fd89780001f50bb8.webp"
+      "photo": "assets/insight-photos/65eab050fd89780001f50bb8.webp",
+      "readId": "65eab050fd89780001f50bb8",
+      "words": 3089,
+      "minutes": 11,
+      "initialViews": 292
     },
     {
       "title": "各論：遊戲社會學者 - 胡安 ·胡斯林克 (遊戲的人)",
@@ -4773,10 +6000,13 @@ window.OP_CATALOG = {
       "body": "荷蘭歷史學者胡安·胡斯林克於《遊戲的人》中深入探討遊戲作為文化現象的重要性，以及遊戲對社會,教育,經濟,政治和宗教等領域的重要作用。本文進一步就遊戲與社會秩序、遊戲與象徵意義、遊戲的普遍性與時代超越性、以及遊戲與數位時代等方面提出觀點，並結合《寶可夢》系列遊戲進行分析。",
       "date": "2024-03-07",
       "story": "65e94af5fd8978000107b4d5",
-      "link": "https://vocus.cc/article/65e94af5fd8978000107b4d5",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65e94af5fd8978000107b4d5.webp"
+      "photo": "assets/insight-photos/65e94af5fd8978000107b4d5.webp",
+      "readId": "65e94af5fd8978000107b4d5",
+      "words": 2764,
+      "minutes": 10,
+      "initialViews": 499
     },
     {
       "title": "二論 遊戲社會學——從經典到未來",
@@ -4784,10 +6014,13 @@ window.OP_CATALOG = {
       "body": "『社會的一切現象都應當看作相互關聯，相互作用的結果。』～ 法國社會學家 艾維爾·涂爾幹 (Émile Durkheim) 昨天談了『遊戲社會學』，這門有趣的學科，覺得有些欲罷不能，許多有趣的資訊還想分享給大家。所以今天就嘗試從歷史的脈絡，梳理一下四位主要學者其深入獨到的研究見解。",
       "date": "2024-03-06",
       "story": "65e82e11fd8978000136f6a1",
-      "link": "https://vocus.cc/article/65e82e11fd8978000136f6a1",
       "byline": "盧世安（世安哥）",
       "series": "",
-      "photo": "assets/insight-photos/65e82e11fd8978000136f6a1.webp"
+      "photo": "assets/insight-photos/65e82e11fd8978000136f6a1.webp",
+      "readId": "65e82e11fd8978000136f6a1",
+      "words": 3000,
+      "minutes": 10,
+      "initialViews": 504
     }
   ],
   "books": [

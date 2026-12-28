@@ -116,6 +116,14 @@ body[data-page=posts] .story strong{text-wrap:pretty;overflow-wrap:anywhere}
 .full-story.is-bold,.full-story.is-bold *{font-weight:700!important}
 .full-story font[size="4"]{font-size:1.15em}.full-story font[size="5"]{font-size:1.35em}.full-story font[size="6"]{font-size:1.55em}
 
+.readingStats{font:500 14px/1.6 var(--sans);font-variant-numeric:tabular-nums;color:#49665a;display:flex;align-items:center;flex-wrap:wrap;gap:.1rem 1em;margin-top:.55rem;letter-spacing:.01em}
+.readingStats>span{white-space:nowrap}
+.readingStats>span+span{position:relative}
+.readingStats>span+span:before{content:"";background:currentColor;opacity:.6;position:absolute;left:-.58em;top:.72em;width:3px;height:3px;border-radius:50%}
+.dtext .meta:has(+.readingStats){margin-bottom:0}
+.dtext .readingStats{margin:.45rem 0 1rem;font-size:15px}
+@media(max-width:520px){.story .readingStats{gap:.1em .85em}.readingStats>span+span:before{left:-.51em}}
+
 #nav .topics div{width:max-content;min-width:12rem;max-height:70dvh;overflow:auto}
 #nav .topics a:last-child{border-top:1px solid var(--line);margin-top:.35rem;padding-top:.6rem}
 .insight-filters select{font:inherit;color:var(--ink);background:#fffdf8;border:1px solid #a1ab9f;border-radius:4px;padding:9px 12px;min-width:0;max-width:100%}
