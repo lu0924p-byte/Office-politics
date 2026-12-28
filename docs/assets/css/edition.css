@@ -88,3 +88,13 @@ body[data-page=posts] .story strong{text-wrap:pretty;overflow-wrap:anywhere}
 .story:has(.insightCover){grid-template-columns:minmax(0,1fr) 18px;gap:14px}
 .story img.insightCover{grid-column:1/-1;max-height:310px}
 }
+
+.sleeve.illustrated{padding:0;gap:0;background:#173e35;color:#fff9ed;justify-content:space-between}
+.sleeve.illustrated:before,.sleeve.illustrated:after{display:none}
+.illustrated .series{padding:8% 8% 0;color:#ead5a5}
+.illustrated strong{margin:0;padding:0 8%;font-size:clamp(18px,1.75vw,25px);line-height:1.4}
+.illustrated .sub{font-size:clamp(12px,1vw,15px);margin:0;padding:0 8%;max-width:none;color:#f3e7cd}
+.illustrated em{margin:0;padding:0 8%}
+.illustrated img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain}
+.dtext img.product-cover{display:block;width:100%;height:auto;max-height:none;margin:18px 0 24px}
+@media(max-width:760px){.sleeve.illustrated strong{font-size:clamp(16px,4.3vw,22px)}.sleeve.illustrated .sub{font-size:12px;line-height:1.35}.illustrated em,.illustrated .series{font-size:10px}}
