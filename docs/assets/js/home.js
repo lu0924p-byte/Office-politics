@@ -80,3 +80,77 @@
   setupRecommendationCarousel();
   setupReaderCarousel();
 })();
+
+;(function init(){
+ const rail=document.querySelector('.hero-av');
+ if(!rail)return;
+ const slides=[...rail.querySelectorAll('.hv-slide')],tools=rail.querySelector('.hv-tools');
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let index=0,timer,hover=false,focused=false,enabled=!reduce.matches,onscreen=true;
+ const current=()=>slides[index].querySelector('video,audio');
+ function start(){
+   clearTimeout(timer);
+   if(!tools||!enabled||hover||focused||document.hidden||!onscreen||current()?.paused===false)return;
+   timer=setTimeout(()=>move(1),8000);
+ }
+ function move(step){
+   current()?.pause();
+   slides[index].hidden=true;
+   index=(index+step+slides.length)%slides.length;
+   slides[index].hidden=false;
+   const el=current();
+   if(el?.dataset.src){
+     el.preload=el.tagName==='VIDEO'?'metadata':'none';
+     el.src=el.dataset.src;
+     delete el.dataset.src;
+   }
+   tools.querySelector('span').textContent=(index+1)+' / '+slides.length;
+   start();
+ }
+ for(const slide of slides){
+   const player=slide.querySelector('video,audio');
+   if(!player)continue;
+   const button=slide.querySelector('button.hv-play');
+   if(button){
+     player.controls=false;
+     button.hidden=false;
+     button.onclick=()=>{
+       player.controls=true;
+       button.hidden=true;
+       player.focus({preventScroll:true});
+       player.play().catch(()=>{player.controls=true});
+     };
+     player.addEventListener('ended',()=>{button.hidden=false;player.controls=false});
+   }
+   const fallback=()=>{
+     const link=document.createElement('a');
+     link.href=player.src;
+     link.textContent='開啟影音檔 ↗';
+     link.className='hv-open';
+     player.replaceWith(link);
+     if(button)button.hidden=true;
+   };
+   if(player.error)fallback();
+   else player.addEventListener('error',fallback,{once:true});
+   for(const event of ['play','pause','ended'])player.addEventListener(event,start);
+ }
+ if(!tools)return;
+ const [prev,next,toggle]=tools.querySelectorAll('button');
+ prev.onclick=()=>move(-1);
+ next.onclick=()=>move(1);
+ function update(){
+   toggle.setAttribute('aria-label',enabled?'暫停輪播':'開始輪播');
+   toggle.textContent=enabled?'Ⅱ':'▶';
+   rail.querySelector('.hv-items').setAttribute('aria-live',enabled?'off':'polite');
+   start();
+ }
+ toggle.onclick=()=>{enabled=!enabled;focused=false;update()};
+ reduce.onchange=()=>{enabled=!reduce.matches;update()};
+ rail.onmouseenter=()=>{hover=true;start()};
+ rail.onmouseleave=()=>{hover=false;start()};
+ rail.onfocusin=()=>{focused=true;start()};
+ rail.onfocusout=e=>{if(!rail.contains(e.relatedTarget)){focused=false;start()}};
+ document.addEventListener('visibilitychange',start);
+ if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{onscreen=entry.isIntersecting;start()}).observe(rail);
+ update();
+})();
