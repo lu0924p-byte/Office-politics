@@ -6,7 +6,7 @@ const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>[...root
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lines=t=>E(t).replace(/\n/g,'<br>'),paras=t=>String(t||'').split(/\n+/).filter(Boolean).map(x=>'<p>'+E(x)+'</p>').join('');
 const num=n=>String(n).padStart(2,'0'), safeURL=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?E(u.href):''}catch{return ''}};
-const primaryTabs={home:'首頁',about:'關於本書',media:'媒體專區',posts:'洞見',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
+const primaryTabs={home:'首頁',about:'關於本書',media:'媒體推介',posts:'洞見',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
 const bookTabs=['about','author','recommendations','readers'];
 const tabs={...primaryTabs,author:'作者介紹',recommendations:'專文推薦',readers:'讀者回響'};
 const vis=k=>D[k].filter(x=>!x.hide);

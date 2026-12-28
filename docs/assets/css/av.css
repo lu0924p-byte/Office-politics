@@ -1,0 +1,21 @@
+
+.av-head{background:#193e35;color:var(--paper);padding:clamp(40px,6vw,80px) 0}
+.av-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:36px}
+.av-head h1{color:var(--paper);font:900 clamp(40px,5vw,62px)/1.3 var(--serif);margin:14px 0 12px}
+.av-head p{font-size:18px;line-height:1.7;margin:0;max-width:33em}
+.av-head .label,.av-head svg{color:#e3c387}.av-head svg{width:39%}
+.av-library{padding:34px 0 72px}.av-library .filters{margin-bottom:18px;gap:12px}
+#av-count,.av-meta,.av-icon,.av-go,.av-copy p{font-family:var(--sans)}
+#av-count{margin-right:auto;font-size:14px;color:#506158}
+.av-row{display:grid;grid-template-columns:70px minmax(0,1fr) auto;align-items:center;gap:28px;padding:34px 0;border-top:1px solid #b4bbae}
+.av-row[hidden]{display:none}.av-icon{display:grid;justify-items:center;align-self:start;gap:5px;background:#e0e9df;color:var(--forest);padding:14px 0 10px;border-radius:5px;font-size:14px;font-weight:600}
+.av-row[data-kind="視頻"] .av-icon{background:#efe4cd;color:#76521e}
+.av-copy h2{font-size:clamp(22px,2.15vw,29px);line-height:1.5;margin:7px 0}
+.av-meta{font-size:14px;color:#5b664e;line-height:1.7}
+.av-copy p{white-space:pre-wrap;color:#495a51;line-height:1.8;margin:8px 0 0;font-size:16px}
+.av-go{display:inline-flex;align-items:center;gap:10px;font-size:15px;font-weight:600;text-decoration:none;color:var(--forest);border-bottom:1px solid;padding:8px 0;justify-self:start}
+.av-go:hover{color:#8d682e}.av-go b{font-size:20px}
+.av-row :is(audio,video){display:block;width:min(100%,720px);margin-top:18px}.av-row video{max-height:68vh;background:black}
+#av-empty{padding:30px 0;border-top:1px solid #b4bbae}
+@media(max-width:850px){.av-row{grid-template-columns:54px minmax(0,1fr);gap:10px 16px;padding:24px 0}.av-go{grid-column:2}.av-head svg{width:32%}.av-library .filters input{width:100%}}
+@media(max-width:560px){.av-head svg{display:none}.av-icon{display:flex;padding:5px 10px;gap:6px;align-items:center;justify-self:start}.av-icon svg{width:20px;height:20px}.av-row{grid-template-columns:1fr}.av-go{grid-column:1}.av-library .pill{padding:6px 12px;margin-right:4px}.av-library .filters{gap:8px}.av-library{padding-top:20px}}
