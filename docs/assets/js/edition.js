@@ -51,6 +51,7 @@ function stats(x){
  return '<span class="readingStats"><span>'+n(x.words)+' 字</span><span>約 '+n(x.minutes)+' 分鐘</span><span>累積閱讀 <span data-read="'+E(x.readId)+'" data-base="'+x.initialViews+'">'+n(total)+'</span> 次</span></span>';
 }
 function displayReads(){
+ if(typeof updateTop==='function')updateTop();
  for(const el of document.querySelectorAll('[data-read]')){
    const n=articleCounts.get(el.dataset.read)||0;
    el.textContent=(Number(el.dataset.base)+n).toLocaleString('zh-TW');
@@ -94,6 +95,151 @@ function recordReading(x,el){
  }
  if(document.hidden)document.addEventListener('visibilitychange',visible);
  else visible();
+}
+
+const articleHref=x=>'https://officepolitics.com.tw/posts.html?article='+encodeURIComponent(x.readId);
+const totalReads=x=>x.initialViews+(articleCounts.get(x.readId)||0);
+function shareLinks(x){
+ const url=articleHref(x),encoded=encodeURIComponent(url),title=encodeURIComponent(x.title),message=encodeURIComponent(x.title+'\n'+url);
+ return [
+   ['LINE','https://line.me/R/share?text='+message],
+   ['Facebook','https://www.facebook.com/sharer/sharer.php?u='+encoded],
+   ['Threads','https://www.threads.com/intent/post?text='+message],
+   ['LinkedIn','https://www.linkedin.com/sharing/share-offsite/?url='+encoded],
+   ['X','https://twitter.com/intent/tweet?text='+title+'&url='+encoded],
+   ['WhatsApp','https://wa.me/?text='+message]
+ ];
+}
+function shareBar(x){
+ const bar=document.createElement('div');
+ bar.className='op-share';
+ bar.setAttribute('role','group');bar.setAttribute('aria-label','分享這篇文章');
+ bar.innerHTML='<span class="op-share-label">分享</span>'+
+  shareLinks(x).map(([label,url])=>'<a href="'+E(url)+'" target="_blank" rel="noopener noreferrer" aria-label="分享到 '+label+'">'+label+'</a>').join('')+
+  '<button class="op-copy" type="button">複製連結</button><span class="op-share-status" role="status"></span>';
+ const status=bar.querySelector('.op-share-status'),copy=bar.querySelector('.op-copy'),url=articleHref(x);
+ function manual(){
+  const field=document.createElement('input');
+  field.type='text';field.readOnly=true;field.value=url;field.setAttribute('aria-label','文章連結');
+  status.replaceChildren('請複製下方連結',field);field.focus();field.select();
+ }
+ copy.onclick=async()=>{
+   let ok=false;
+   try{await navigator.clipboard.writeText(url);ok=true}catch{
+     const input=document.createElement('textarea');input.value=url;
+     input.style.cssText='position:fixed;top:0;left:0;width:1px;height:1px;opacity:0';
+     bar.append(input);input.focus();input.select();
+     try{ok=document.execCommand('copy')}catch{}
+     input.remove();copy.focus({preventScroll:true});
+   }
+   if(ok){status.textContent='已複製文章連結';setTimeout(()=>{if(!status.querySelector('input'))status.textContent=''},3000)}
+   else manual();
+ };
+ if(navigator.share){
+   const other=document.createElement('button');other.type='button';other.textContent='更多';
+   other.onclick=async()=>{try{await navigator.share({title:x.title,text:x.title,url})}catch(e){if(e.name!=='AbortError')manual()}};
+   copy.before(other);
+ }
+ return bar;
+}
+function topPosts(){
+ return vis('posts').map((x,i)=>({x,i,n:totalReads(x)}))
+   .sort((a,b)=>b.n-a.n||(b.x.date||'').localeCompare(a.x.date||'')||a.i-b.i).slice(0,10);
+}
+function updateTop(){
+ const list=document.getElementById('hotArticles');
+ if(!list)return;
+ const items=topPosts();
+ if(list.children.length===items.length&&items.every(({x},i)=>list.children[i].dataset.key===x.readId)){
+   items.forEach(({n},i)=>list.children[i].querySelector('.op-views').textContent=n.toLocaleString('zh-TW')+' 次');
+   return;
+ }
+ const nodes=items.map(({x,i,n},j)=>{
+   const item=document.createElement('li');item.dataset.key=x.readId;
+   const link=document.createElement('a');link.href=articleHref(x);link.className='op-hot-link';
+   link.innerHTML='<span class="op-place">'+num(j+1)+'</span><span class="op-hot-title">'+E(x.title)+'</span><span class="op-views">'+n.toLocaleString('zh-TW')+' 次</span>';
+   link.onclick=event=>{
+     if(event.metaKey||event.ctrlKey||event.altKey||event.shiftKey||event.button!==0)return;
+     event.preventDefault();detail('posts',i);
+   };
+   const share=document.createElement('button');share.type='button';share.className='op-hot-share';share.title='分享或複製連結';
+   share.setAttribute('aria-label','分享或複製連結｜'+x.title);
+   share.innerHTML='<svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M8 10 16 5.8M8 14l8 4.2"/><circle cx="5.5" cy="12" r="3"/><circle cx="18.5" cy="4.5" r="3"/><circle cx="18.5" cy="19.5" r="3"/></svg>';
+   share.onclick=()=>{
+     const sheet=document.getElementById('opShareSheet');
+     sheet.querySelector('h3').textContent=x.title;
+     sheet.querySelector('.op-share-body').replaceChildren(shareBar(x));
+     sheet.showModal();
+   };
+   item.append(link,share);
+   return item;
+ });
+ list.replaceChildren(...nodes);
+}
+function initTop(){
+ if(page!=='posts')return;
+ const top=document.createElement('section');
+ top.className='op-popular';top.setAttribute('aria-labelledby','opHotTitle');
+ top.innerHTML='<div class="op-hot-heading"><h2 id="opHotTitle">熱門文章排行榜</h2><span>累積閱讀前 10 名</span><button type="button" aria-controls="hotArticles" aria-expanded="true">收合榜單</button></div><ol id="hotArticles"></ol>';
+ document.querySelector('.insight-filters').before(top);
+ const toggle=top.querySelector('button'),list=top.querySelector('ol');
+ const setOpen=open=>{list.hidden=!open;toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'收合榜單':'展開榜單'};
+ toggle.onclick=()=>setOpen(list.hidden);
+ if(new URLSearchParams(location.search).get('topic'))setOpen(false);
+ const dialog=document.createElement('dialog');dialog.id='opShareSheet';dialog.setAttribute('aria-labelledby','opShareTitle');
+ dialog.innerHTML='<div class="dhead"><span>分享文章</span><button type="button" aria-label="關閉分享">×</button></div><div class="op-share-pad"><h3 id="opShareTitle"></h3><div class="op-share-body"></div></div>';
+ dialog.querySelector('button').onclick=()=>dialog.close();
+ dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+ document.body.append(dialog);updateTop();
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)getReads()});
+ setInterval(()=>{if(!document.hidden)getReads()},60000);
+}
+const listingTitle=document.title;
+let routingArticle=false;
+function shareArticle(x){
+ const area=modal.querySelector('.dtext');
+ area.querySelector('.readingStats').after(shareBar(x));
+ if(x.story)area.append(shareBar(x));
+ if(page!=='posts')return;
+ document.title=x.title+'｜跨界洞見';
+ const current=new URL(location.href);
+ if(current.searchParams.get('article')===x.readId||routingArticle)return;
+ const replace=current.searchParams.has('article');
+ current.searchParams.set('article',x.readId);
+ if(replace)history.replaceState(history.state,'',current);
+ else history.pushState({opArticle:true},'',current);
+}
+function openLinkedArticle(){
+ const url=new URL(location.href);
+ const id=url.searchParams.get('article');
+ const index=id?vis('posts').findIndex(x=>x.readId===id):-1;
+ if(index>=0){
+   routingArticle=true;
+   try{detail('posts',index)}finally{routingArticle=false}
+ }else{
+   if(modal.open)modal.close();
+   document.title=listingTitle;
+   if(id){
+     url.searchParams.delete('article');history.replaceState(null,'',url);
+     const message=document.createElement('p');message.setAttribute('role','status');
+     message.textContent='這篇文章目前無法開啟，請從下方列表選讀其他文章。';
+     document.querySelector('.op-popular').before(message);
+   }
+ }
+}
+function initArticleRoutes(){
+ if(page!=='posts')return;
+ window.addEventListener('popstate',openLinkedArticle);
+ modal.addEventListener('close',()=>{
+  if(modal.open)return;
+  document.title=listingTitle;
+  const target=new URL(location.href);
+  if(!target.searchParams.has('article'))return;
+  target.searchParams.delete('article');
+  if(history.state?.opArticle)history.back();
+  else history.replaceState(null,'',target);
+ });
+ openLinkedArticle();
 }
 function readFull(x){
  if(!x.story)return;
@@ -151,6 +297,7 @@ function detail(k,i){
  if(k==='posts'){
     $('.dtext .meta',modal).insertAdjacentHTML('afterend',stats(x));
     if(x.story)readFull(x);else queueMicrotask(()=>recordReading(x,modal.querySelector('.readingStats')));
+    shareArticle(x);
   }
  const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
@@ -202,8 +349,9 @@ const PICS={'gold-king-transparent.png':'assets/images/gold-king-transparent.png
    });
    window.addEventListener('popstate',()=>{readTopic();findItems()});
  }
- if(page==='posts'||page==='home')getReads();
+ initTop();if(page==='posts'||page==='home')getReads();
  if($('#search')){$('#search').oninput=findItems;for(const el of $$('.filters select'))el.onchange=findItems;findItems()}
+initArticleRoutes();
 document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const menu of document.querySelectorAll('.dropdown[open]')){menu.open=false;menu.querySelector('summary').focus()}});
 document.addEventListener('click',e=>{
  let choice=e.target.closest('[data-choice]');if(choice){answerCase(Number(choice.dataset.choice));return}
