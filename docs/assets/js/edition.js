@@ -6,7 +6,7 @@ const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>[...root
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lines=t=>E(t).replace(/\n/g,'<br>'),paras=t=>String(t||'').split(/\n+/).filter(Boolean).map(x=>'<p>'+E(x)+'</p>').join('');
 const num=n=>String(n).padStart(2,'0'), safeURL=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?E(u.href):''}catch{return ''}};
-const primaryTabs={home:'首頁',about:'關於本書',media:'媒體推介',posts:'洞見',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
+const primaryTabs={home:'首頁',about:'關於本書',media:'媒體推介',posts:'跨界洞見',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
 const bookTabs=['about','author','recommendations','readers'];
 const tabs={...primaryTabs,author:'作者介紹',recommendations:'專文推薦',readers:'讀者回響'};
 const vis=k=>D[k].filter(x=>!x.hide);
@@ -41,9 +41,60 @@ function row(k,x,i){
  const meta=[(k==='media'?pressDate(x):x.date)?.replaceAll('-','.'),x.tag,k==='posts'?x.series:x.source,x.label].filter(Boolean).map(E).join('　·　');
  return '<button class="story" data-detail="'+k+'/'+i+'">'+(k==='posts'&&x.photo?'<img class="insightCover" src="'+E(x.photo)+'" loading="lazy" alt="">':'<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span></span><b>↗</b></button>'
 }
+function readFull(x){
+ if(!x.story)return;
+ const area=modal.querySelector('.dtext');
+ const toolbar=document.createElement('div');
+ toolbar.className='typebar';
+ toolbar.innerHTML='<span>閱讀設定</span><button type="button" aria-label="縮小文字">小</button><button type="button" aria-label="放大文字">大</button><button type="button" aria-pressed="false">粗體</button>';
+ const article=document.createElement('article');
+ article.className='full-story';
+ article.textContent='正在載入全文…';
+ const link=area.querySelector('.cta');
+ area.insertBefore(toolbar,link);
+ area.insertBefore(article,link);
+ let scale=1,bold=false;
+ try{scale=Math.max(0,Math.min(4,Number(localStorage.getItem('insightSize')||1)||0));bold=localStorage.getItem('insightBold')==='1'}catch{}
+ const [small,big,strong]=toolbar.querySelectorAll('button');
+ function apply(){
+   article.style.fontSize=[16,18,21,24,28][scale]+'px';
+   article.classList.toggle('is-bold',bold);
+   small.disabled=scale===0;big.disabled=scale===4;strong.setAttribute('aria-pressed',String(bold));
+ }
+ function set(n,weight){
+   scale=n;bold=weight;apply();
+   try{localStorage.setItem('insightSize',String(scale));localStorage.setItem('insightBold',bold?'1':'0')}catch{}
+ }
+ small.onclick=()=>set(scale-1,bold);
+ big.onclick=()=>set(scale+1,bold);
+ strong.onclick=()=>set(scale,!bold);
+ apply();
+ fetch('assets/insight-text/'+x.story+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+   if(!article.isConnected)return;
+   const template=document.createElement('template');
+   template.innerHTML=data.html;
+   for(const el of template.content.querySelectorAll('*')){
+     if(!/^(P|DIV|H2|H3|B|STRONG|U|S|I|EM|BLOCKQUOTE|UL|OL|LI|HR|BR|TABLE|TBODY|THEAD|TR|TH|TD|PRE|CODE|SUP|SUB|FONT|A|IMG)$/.test(el.tagName)){el.remove();continue}
+     for(const {name,value} of Array.from(el.attributes)){
+       if(el.tagName==='IMG'&&((name==='src'&&/^(?:data:image\/(?:jpeg|webp);base64,|assets\/insight-photos\/[a-f0-9]+\.(?:jpg|webp)$)/.test(value))||name==='alt'))continue;
+       if(el.tagName==='A'&&name==='href'&&/^https?:\/\//i.test(value))continue;
+       if(el.tagName==='FONT'&&name==='size'&&/^[1-7]$/.test(value))continue;
+       el.removeAttribute(name);
+     }
+     if(el.tagName==='A'){el.target='_blank';el.rel='noopener noreferrer'}
+     if(el.tagName==='IMG')el.loading='lazy';
+   }
+   article.replaceChildren(template.content);
+   if(x.photo&&!Array.from(article.querySelectorAll('img')).some(el=>el.getAttribute('src')===x.photo)){
+     const img=document.createElement('img');img.src=x.photo;img.alt=x.title;article.prepend(img);
+   }
+ }).catch(()=>{article.textContent='全文暫時無法載入，請稍後重試或前往原文。'});
+}
+
 function detail(k,i){
  let x=vis(k)[i];if(!x)return;
- modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(k==='posts'&&isVocus(x)?'<span class="proof">方格子選文　／　本站導讀</span>':x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+paras(x.body).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?(isVocus(x)?'到方格子閱讀全文':'延伸閱讀'):'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+ modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(k==='posts'&&isVocus(x)?'<span class="proof">方格子　／　全文</span>':x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?(isVocus(x)?'查看方格子原文':'延伸閱讀'):'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+ if(k==='posts')readFull(x);
  const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
  const total=track.length,j=track.indexOf(Number(i));
@@ -51,7 +102,7 @@ function detail(k,i){
  if(!modal.open)modal.showModal();modal.scrollTop=0;$('#close').onclick=()=>modal.close();
 }
 function findItems(){
- let q=$('#search').value.trim().toLowerCase(),tag=$('.pill.active').dataset.tag;
+ let q=$('#search').value.trim().toLowerCase(),tag=$('#postTopic')?.value ?? $('.pill.active')?.dataset.tag;
  const source=$('#outlet')?.value,year=$('#postYear')?.value,group=$('#postGroup')?.value;
  const html=vis(page).map((x,i)=>(!source||outlet(x)===source)&&(!year||x.date?.startsWith(year))&&(!group||x.series===group)&&(!tag||x.tag===tag)?[x.title,x.byline,x.series,x.sub,x.body,x.source,x.tag,x.date,x.scope,x.clock,x.tag==='廣播專訪'?'已播出':'',x.articleA?'人物誌 2026-11-04':'',x.articleB?'張敏敏 JW 智緯':'',x.link?.includes('TlR6baziBr8')?'折讓 運費 利潤 平台專屬組合':''].join(' ').toLowerCase().replace(/\s+/g,'').includes(q.replace(/\s+/g,''))?(page==='books'?card(x,i):row(page,x,i)):'':'').join('');
  if(page==='posts'){
@@ -79,11 +130,27 @@ function answerCase(n){
 const D=window.OP_CATALOG;
 const PICS={'gold-king-transparent.png':'assets/images/gold-king-transparent.png'};
  $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+ const topic=$('#postTopic');
+ if(topic){
+   const readTopic=()=>{
+     const query=new URLSearchParams(location.search).get('topic');
+     topic.value=Array.from(topic.options).some(o=>o.value===query)?query:'';
+   };
+   readTopic();
+   topic.addEventListener('change',()=>{
+     const target=new URL(location.href);
+     if(topic.value)target.searchParams.set('topic',topic.value);
+     else target.searchParams.delete('topic');
+     history.replaceState(null,'',target);
+   });
+   window.addEventListener('popstate',()=>{readTopic();findItems()});
+ }
  if($('#search')){$('#search').oninput=findItems;for(const el of $$('.filters select'))el.onchange=findItems;findItems()}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const menu of document.querySelectorAll('.dropdown[open]')){menu.open=false;menu.querySelector('summary').focus()}});
 document.addEventListener('click',e=>{
  let choice=e.target.closest('[data-choice]');if(choice){answerCase(Number(choice.dataset.choice));return}
  let t=e.target.closest('[data-detail],[data-tag]');
- if(!e.target.closest('.dropdown')&&$('.dropdown'))$('.dropdown').open=false;
+ for(const dropdown of document.querySelectorAll('.dropdown[open]'))if(!dropdown.contains(e.target))dropdown.open=false;
  if(!t)return;
  if(t.hasAttribute('data-tag')){$$('.pill').forEach(b=>b.classList.toggle('active',b===t));findItems();return}
  if(t.dataset.detail){detail(...t.dataset.detail.split('/'));return}
