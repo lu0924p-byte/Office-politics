@@ -95,3 +95,52 @@ if(page==='plan'&&new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Taipei'}
  aside.innerHTML='<div class="label">年度研習費用</div><h2>NT$ '+E(D.plan.price)+'</h2>'+out(D.plan.link,'前往報名','cta');
 }
 })();
+
+;(() => {
+  const base = document.querySelector('.end .base');
+  if (!base || base.querySelector('[data-visitors]')) return;
+  const label = document.createElement('span');
+  label.setAttribute('data-visitors', '');
+  label.title = '自計數器上線起，同一瀏覽器只計一次';
+  label.style.whiteSpace = 'nowrap';
+  const number = document.createElement('strong');
+  number.style.cssText = 'color:#ebcb91;font-variant-numeric:tabular-nums';
+  number.textContent = '—';
+  label.append('累積訪客 ', number, ' 人');
+  base.insertBefore(label, base.lastElementChild);
+
+  const key = 'op.visited.v1';
+  async function update(register) {
+    let method = 'GET';
+    try {
+      if (register && !localStorage.getItem(key)) {
+        localStorage.setItem(key, '1');
+        method = 'POST';
+      }
+    } catch {}
+    try {
+      const response = await fetch('https://office-politics-visits-27.lu0924p.chatgpt.site/', {
+        method, cache:'no-store', credentials:'omit', referrerPolicy:'strict-origin', keepalive:true
+      });
+      if (!response.ok) {
+        if (method === 'POST' && response.status === 403) localStorage.removeItem(key);
+        throw new Error();
+      }
+      const {total} = await response.json();
+      if (Number.isSafeInteger(total) && total >= 0) number.textContent = total.toLocaleString('zh-TW');
+    } catch {
+      if (method === 'POST') return update(false);
+      label.title = '暫時無法讀取訪客數';
+    }
+  }
+  function start() {
+    if (document.visibilityState === 'hidden') return;
+    document.removeEventListener('visibilitychange', start);
+    const count = location.origin === 'https://officepolitics.com.tw' && window.top === window.self
+      && !navigator.webdriver && !/bot|crawler|spider|headless|preview/i.test(navigator.userAgent);
+    if (count && navigator.locks) navigator.locks.request(key, () => update(true)).catch(() => update(false));
+    else update(count);
+  }
+  document.addEventListener('visibilitychange', start);
+  start();
+})();
