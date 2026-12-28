@@ -6,7 +6,7 @@ const $=(s,root=document)=>root.querySelector(s), $$=(s,root=document)=>[...root
 const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const lines=t=>E(t).replace(/\n/g,'<br>'),paras=t=>String(t||'').split(/\n+/).filter(Boolean).map(x=>'<p>'+E(x)+'</p>').join('');
 const num=n=>String(n).padStart(2,'0'), safeURL=s=>{try{const u=new URL(s);return ['https:','http:'].includes(u.protocol)?E(u.href):''}catch{return ''}};
-const primaryTabs={home:'首頁',about:'關於本書',media:'媒體專區',posts:'專欄',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
+const primaryTabs={home:'首頁',about:'關於本書',media:'媒體專區',posts:'洞見',books:'電子書',plan:'2027賦能',quiz:'PQ量表'};
 const bookTabs=['about','author','recommendations','readers'];
 const tabs={...primaryTabs,author:'作者介紹',recommendations:'專文推薦',readers:'讀者回響'};
 const vis=k=>D[k].filter(x=>!x.hide);
@@ -38,11 +38,11 @@ function pressNotes(x){
 function outlet(x){return x.source.split(/[｜・]/)[0].trim()}
 function row(k,x,i){
  const meta=[(k==='media'?pressDate(x):x.date)?.replaceAll('-','.'),x.tag,k==='posts'?x.series:x.source,x.label].filter(Boolean).map(E).join('　·　');
- return '<button class="story" data-detail="'+k+'/'+i+'">'+('<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span></span><b>↗</b></button>'
+ return '<button class="story" data-detail="'+k+'/'+i+'">'+(k==='posts'&&x.photo?'<img class="insightCover" src="'+E(x.photo)+'" loading="lazy" alt="">':'<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span></span><b>↗</b></button>'
 }
 function detail(k,i){
  let x=vis(k)[i];if(!x)return;
- modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(k==='posts'&&isVocus(x)?'<span class="proof">方格子選文　／　本站導讀</span>':x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+('')+paras(x.body).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?'開啟電子書':k==='events'?'前往報名':k==='posts'?(isVocus(x)?'到方格子閱讀全文':'延伸閱讀'):'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+ modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(k==='posts'&&isVocus(x)?'<span class="proof">方格子選文　／　本站導讀</span>':x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+paras(x.body).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?'開啟電子書':k==='events'?'前往報名':k==='posts'?(isVocus(x)?'到方格子閱讀全文':'延伸閱讀'):'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
  const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
  const total=track.length,j=track.indexOf(Number(i));
