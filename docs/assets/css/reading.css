@@ -46,3 +46,7 @@ body[data-page=read]{background:#faf9f4;color:var(--ink)}
 .comment p{white-space:pre-wrap;overflow-wrap:anywhere}
 #discussion .messages{margin-top:28px}
 @media(max-width:480px){.read-wrap{width:90%}.read-kicker{font-size:15px}.read-body .typebar button{padding:6px 10px}#discussion .disc-action button{width:100%}#discussion .feedback:empty{display:none}.comment time{display:block;margin:4px 0}}
+
+#discussion .op-response{margin:12px 0 16px clamp(8px,3vw,28px);border-left:3px solid #688879;background:#eef2e9;padding:16px 18px;border-radius:0 6px 6px 0}
+#discussion .op-response>span{display:inline-block;margin-right:10px;padding:2px 8px;background:#285043;color:#fff;font:600 14px/1.6 var(--sans);border-radius:4px;vertical-align:middle}
+#discussion .op-response p{margin:9px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}

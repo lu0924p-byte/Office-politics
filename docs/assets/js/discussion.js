@@ -33,6 +33,18 @@ window.mountDiscussion = (root, thread) => {
     date.textContent = new Date(row.at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'});
     text.textContent = row.message;
     card.append(author,date,text);
+    for(const reply of row.replies||[]){
+      const box=document.createElement('div'), badge=document.createElement('span');
+      const name=document.createElement('strong'), time=document.createElement('time'), body=document.createElement('p');
+      box.className='op-response';
+      badge.textContent=reply.signature==='author'?'作者回覆':'官方回覆';
+      name.textContent=reply.name;
+      time.dateTime=reply.at;
+      time.textContent=new Date(reply.at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',dateStyle:'medium',timeStyle:'short'});
+      body.textContent=reply.message;
+      box.append(badge,name,time,body);
+      card.append(box);
+    }
     return card;
   };
   const options = {credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer'};
