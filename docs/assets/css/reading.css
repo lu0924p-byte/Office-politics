@@ -1,0 +1,48 @@
+.essay-link{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:20px;background:#41544a;color:#fffdf6;padding:24px 22px;border-top:4px solid var(--paper);text-decoration:none}
+.essay-link:hover,.essay-link:focus-visible{background:#19392f;color:white}
+.essay-link .detail-no,.essay-link .detail-title span{color:#e1cda5}
+.essay-link .detail-title span{font-weight:700}
+.read-label{font:600 16px/1.8 var(--serif);border-bottom:1px solid #dcc79a}
+.endorser-heading .phrase-link{font:600 15px/1.5 var(--sans);color:#f5dfad;border:1px solid #ccb98e;border-radius:22px;padding:6px 12px;flex:none;text-decoration:none}
+.phrase-link:hover,.phrase-link:focus-visible{background:#f5dfad;color:var(--forest)}
+.endorser-heading{flex-wrap:wrap}
+@media(max-width:680px){.essay-link{grid-template-columns:30px minmax(0,1fr);gap:10px;padding:20px 15px}.read-label{grid-column:2;justify-self:start}}
+body[data-page=read]{background:#faf9f4;color:var(--ink)}
+.read-head{background:#e9ede4;border-bottom:1px solid #d6ddd2;padding:clamp(32px,5vw,74px) 0 clamp(32px,4vw,56px)}
+.read-wrap{margin:auto;width:min(88%,800px);overflow-wrap:anywhere}
+.read-kicker{display:flex;align-items:center;justify-content:space-between;gap:12px;font:600 16px/1.65 var(--sans);color:#38594b;flex-wrap:wrap}
+.read-kicker a,.read-next a,.read-source{color:#224e40;text-decoration:underline;text-underline-offset:.35em;text-decoration-color:#9f8960}
+.read-head h1{font:900 clamp(32px,4.2vw,58px)/1.38 var(--serif);margin:22px 0 14px;text-wrap:pretty;letter-spacing:.01em}
+.read-by{font:500 clamp(16px,1.5vw,19px)/1.8 var(--sans);color:#405a4e;margin:0}
+.read-head .readingStats{font-size:16px;margin:.65rem 0 0}
+.read-body.dtext{padding:clamp(20px,3.6vw,48px) 0 16px;overflow:visible}
+.read-body.dtext .detail-pull{font:700 clamp(20px,2.1vw,26px)/1.85 var(--serif);margin:0 0 30px}
+.read-body.dtext .full-story h2{font-size:1.32em!important}
+.read-body .typebar{background:var(--paper);position:static;margin-top:0}
+.read-body .typebar button{min-width:44px;min-height:44px}
+.read-body .full-story pre{overflow:auto;max-width:100%}
+.read-body .full-story img{max-width:100%;height:auto}
+.read-next{display:flex;justify-content:space-between;gap:20px;padding:24px 0 52px;border-top:1px solid #ccd4c8;font:600 16px/1.8 var(--sans)}
+#discussion{scroll-margin-top:18px;margin:38px 0}
+.disc-top{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;border-top:3px solid var(--forest);padding-top:24px}
+.disc-top h2{font:900 clamp(26px,3vw,34px)/1.4 var(--serif);margin:0}
+#discussion{font:400 17px/1.75 var(--sans);color:#1b392f}
+#discussion p{margin:8px 0 16px;line-height:1.8}
+#discussion .hint,#discussion time,#discussion output{font-size:15px;color:#496056}
+#discussion form{padding:clamp(16px,2.4vw,28px);background:#e9ede4;border-radius:6px}
+#discussion label{display:block;font-weight:700;margin-bottom:7px}
+#discussion input,#discussion textarea{display:block;font:400 17px/1.65 var(--sans);border:1px solid #849689;border-radius:4px;padding:10px 13px;color:#143328;background:#fffef9;width:100%;box-sizing:border-box}
+#discussion input{max-width:330px;margin-bottom:18px}
+#discussion textarea{min-height:138px;resize:vertical}
+#discussion .disc-label,#discussion .disc-action{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#discussion .disc-action{margin-top:14px;flex-wrap:wrap}
+#discussion button{min-height:44px;padding:9px 20px;border-radius:4px;background:var(--forest);color:white;border:1px solid var(--forest);font:600 16px/1.5 var(--sans)}
+#discussion .disc-action button{margin-left:auto}
+#discussion button:hover{background:#335948}
+#discussion .feedback{flex:1 1 200px}
+#discussion .error{color:#903a20}
+#discussion .comment{padding:23px 0 6px;border-top:1px solid #ccd4c8}
+.comment time{margin-left:1rem}
+.comment p{white-space:pre-wrap;overflow-wrap:anywhere}
+#discussion .messages{margin-top:28px}
+@media(max-width:480px){.read-wrap{width:90%}.read-kicker{font-size:15px}.read-body .typebar button{padding:6px 10px}#discussion .disc-action button{width:100%}#discussion .feedback:empty{display:none}.comment time{display:block;margin:4px 0}}

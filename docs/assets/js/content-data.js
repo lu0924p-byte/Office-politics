@@ -1,4 +1,5 @@
 window.V1_CONTENT = {
+  "articleKeys": {"recommendations":["recommendations0","recommendations1","recommendations2","recommendations3","recommendations4","recommendations5"],"endorsers":["endorsers0","endorsers1","endorsers2","endorsers3","endorsers4","endorsers5","endorsers6","endorsers7","endorsers8","endorsers9","endorsers10","endorsers11","endorsers12","endorsers13","endorsers14","endorsers15","endorsers16","endorsers17","endorsers18","endorsers19","endorsers20","endorsers21","endorsers22","endorsers23","endorsers24","endorsers25","endorsers26","endorsers27","endorsers28","endorsers29","endorsers30","endorsers31","endorsers32","endorsers33","endorsers34","endorsers35","endorsers36","endorsers37","endorsers38","endorsers39"]},
   "version": "V1.0",
   "recommendations": [
     {

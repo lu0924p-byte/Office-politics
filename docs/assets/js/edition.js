@@ -74,7 +74,7 @@ function recordReading(x,el){
     navigator.webdriver||/bot|crawler|spider|headless|preview/i.test(navigator.userAgent))return;
  const key='op.read.'+x.readId;
  async function register(){
-  if(!el.isConnected||!modal.open||document.visibilityState!=='visible')return;
+  if(!el.isConnected||(page!=='read'&&!modal.open)||document.visibilityState!=='visible')return;
   let last=0;
   try{last=Number(localStorage.getItem(key))||0}catch{}
   const time=Date.now();
@@ -97,7 +97,7 @@ function recordReading(x,el){
  else visible();
 }
 
-const articleHref=x=>'https://officepolitics.com.tw/posts.html?article='+encodeURIComponent(x.readId);
+const articleHref=x=>x.permalink||'https://officepolitics.com.tw/read.html?article='+encodeURIComponent(x.readId);
 const totalReads=x=>x.initialViews+(articleCounts.get(x.readId)||0);
 function shareLinks(x){
  const url=articleHref(x),encoded=encodeURIComponent(url),title=encodeURIComponent(x.title),message=encodeURIComponent(x.title+'\n'+url);
@@ -194,56 +194,14 @@ function initTop(){
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)getReads()});
  setInterval(()=>{if(!document.hidden)getReads()},60000);
 }
-const listingTitle=document.title;
-let routingArticle=false;
-function shareArticle(x){
- const area=modal.querySelector('.dtext');
- area.querySelector('.readingStats').after(shareBar(x));
- if(x.story)area.append(shareBar(x));
- if(page!=='posts')return;
- document.title=x.title+'｜跨界洞見';
- const current=new URL(location.href);
- if(current.searchParams.get('article')===x.readId||routingArticle)return;
- const replace=current.searchParams.has('article');
- current.searchParams.set('article',x.readId);
- if(replace)history.replaceState(history.state,'',current);
- else history.pushState({opArticle:true},'',current);
-}
-function openLinkedArticle(){
- const url=new URL(location.href);
- const id=url.searchParams.get('article');
- const index=id?vis('posts').findIndex(x=>x.readId===id):-1;
- if(index>=0){
-   routingArticle=true;
-   try{detail('posts',index)}finally{routingArticle=false}
- }else{
-   if(modal.open)modal.close();
-   document.title=listingTitle;
-   if(id){
-     url.searchParams.delete('article');history.replaceState(null,'',url);
-     const message=document.createElement('p');message.setAttribute('role','status');
-     message.textContent='這篇文章目前無法開啟，請從下方列表選讀其他文章。';
-     document.querySelector('.op-popular').before(message);
-   }
- }
-}
 function initArticleRoutes(){
+ if(page==='read')window.OPReading={shareBar,readFull,stats,getReads,recordReading};
  if(page!=='posts')return;
- window.addEventListener('popstate',openLinkedArticle);
- modal.addEventListener('close',()=>{
-  if(modal.open)return;
-  document.title=listingTitle;
-  const target=new URL(location.href);
-  if(!target.searchParams.has('article'))return;
-  target.searchParams.delete('article');
-  if(history.state?.opArticle)history.back();
-  else history.replaceState(null,'',target);
- });
- openLinkedArticle();
+ const search=new URLSearchParams(location.search);
+ if(search.has('article'))location.replace('read.html?'+search.toString()+location.hash);
 }
-function readFull(x){
+function readFull(x,area){
  if(!x.story)return;
- const area=modal.querySelector('.dtext');
  const toolbar=document.createElement('div');
  toolbar.className='typebar';
  toolbar.innerHTML='<span>閱讀設定</span><button type="button" aria-label="縮小文字">小</button><button type="button" aria-label="放大文字">大</button><button type="button" aria-pressed="false">粗體</button>';
@@ -293,12 +251,15 @@ function readFull(x){
 
 function detail(k,i){
  let x=vis(k)[i];if(!x)return;
- modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?'延伸閱讀':'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
  if(k==='posts'){
-    $('.dtext .meta',modal).insertAdjacentHTML('afterend',stats(x));
-    if(x.story)readFull(x);else queueMicrotask(()=>recordReading(x,modal.querySelector('.readingStats')));
-    shareArticle(x);
-  }
+   const params=new URLSearchParams({article:x.readId});
+   const topic=document.getElementById('postTopic')?.value;
+   if(topic)params.set('topic',topic);
+   location.assign('read.html?'+params);
+   return;
+ }
+ modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?'延伸閱讀':'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+
  const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
  const total=track.length,j=track.indexOf(Number(i));
