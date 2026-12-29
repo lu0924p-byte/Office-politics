@@ -1,5 +1,5 @@
 window.V1_CONTENT = {
-  "articleKeys": {"recommendations":["recommendations0","recommendations1","recommendations2","recommendations3","recommendations4","recommendations5"],"endorsers":["endorsers0","endorsers1","endorsers2","endorsers3","endorsers4","endorsers5","endorsers6","endorsers7","endorsers8","endorsers9","endorsers10","endorsers11","endorsers12","endorsers13","endorsers14","endorsers15","endorsers16","endorsers17","endorsers18","endorsers19","endorsers20","endorsers21","endorsers22","endorsers23","endorsers24","endorsers25","endorsers26","endorsers27","endorsers28","endorsers29","endorsers30","endorsers31","endorsers32","endorsers33","endorsers34","endorsers35","endorsers36","endorsers37","endorsers38","endorsers39"]},
+  "articleKeys": {"recommendations":["recommendations0","recommendations1","recommendations2","recommendations3","recommendations4","recommendations5"],"endorsers":["endorsers26","endorsers6","endorsers0","endorsers1","endorsers2","endorsers3","endorsers4","endorsers5","endorsers7","endorsers8","endorsers9","endorsers10","endorsers11","endorsers12","endorsers13","endorsers14","endorsers15","endorsers16","endorsers17","endorsers18","endorsers19","endorsers20","endorsers21","endorsers22","endorsers23","endorsers24","endorsers25","endorsers27","endorsers28","endorsers29","endorsers30","endorsers31","endorsers32","endorsers33","endorsers34","endorsers35","endorsers36","endorsers37","endorsers38","endorsers39"]},
   "version": "V1.0",
   "recommendations": [
     {
@@ -85,6 +85,18 @@ window.V1_CONTENT = {
   ],
   "endorsers": [
     {
+      "name": "鄭智維",
+      "role": "AI HR先行者／人資主管",
+      "shortNoteTitle": "LinkedIn 社群心得・編輯摘要",
+      "shortNote": "同仁以為兩位主管都反對提案。鄭智維追問下去，才聽出一位擔心人手不夠，另一位想知道誰來追蹤成效。從《職場政治學》談的「識局」回看這場會議，兩個疑問，剛好指向下一版提案要補的兩件事。"
+    },
+    {
+      "name": "吳俊裕",
+      "role": "廣東理工學院商學院副教授",
+      "shortNoteTitle": "縱有沖天之志，無「運」不能自往——讀《職場政治學》有感",
+      "shortNote": "多年來，我在大學講堂談管理、人才與組織，也以企業顧問的身分進入不同企業。看過的人愈多，愈會發現一個不太浪漫、卻很真實的現象：一個人的職涯高度，從來不只是能力的函數。有些人專業極好、做事認真，甚至比同儕更有企圖心，最後卻停在一個不應該停下來的位置。讀完盧世安的《職場政治學》，令我深刻反思：「縱有沖天之志，無運不能自往。」\n只是，我所說的「運」，不是命。\n這本書提出的PQ（Political Quotient，政治智商），恰好替這個「運」找到了一個更現代、也更精準的解釋。書中說：「PQ，就是讀懂這張看不見地圖的能力。」企業有組織圖、有制度、有職務說明書，但真正左右一個人能否施展的，往往還有另一張沒有畫出來的圖：誰真正具有影響力、哪些事情其實在會議之前已經成形、誰的話有重量，以及什麼時候該進、什麼時候該退。\n這也呼應了我多年來對職場的一個觀察：「慧根」往往和「會跟」是一樣的重要。\n「會跟」是也是智慧，知道跟誰、靠誰；「慧根」是判斷，知道為什麼跟、什麼時候跟，更知道什麼時候不能再跟。這個差別看似細微，實際上決定了一個人是在借勢，還是在失去自己。書中談到站位時提醒，真正重要的不是站誰那邊，而是站什麼立場；甚至更明白地指出，要把立場放在目標與事情本身，而不是依附某一個人。這正是我認為PQ最有價值之處：它談的不是逢迎，而是判勢；不是投機，而是選擇。\n書中還有一句話很值得反覆省思：「同樣的努力，方向對了，效果是十倍；方向錯了，再多努力也是空轉。」在大學裡，我們常提醒學生累積知識與能力；走進企業之後，卻會更加清楚地看見，能力只是入場券。能力能不能轉化為影響力，還取決於一個人能否讀懂場域、利害關係、時機與人性。有才而不識局，才華有時反而成了孤勇；有志而不知勢，愈用力，甚至可能離目標愈遠。\n因此，「縱有沖天之志，無運不能自往」並不是宿命論。恰恰相反，讀完《職場政治學》，我更願意把「運」理解成一種可以累積的能力：志，決定你想走多高；才，決定你有沒有本事走上去；PQ，則決定你是否看得見那條真正能走的路。\n盧世安這本書的價值，也正在這裡。它沒有把職場政治寫成權術，而是把那些人人隱約感受、卻未必說得清楚的組織現實，一層一層拆解出來。人生或許有命，職場卻不能只靠命；有志、有才之外，更要有看人、看局、看勢的慧根。\n當一個人真正看懂了局，「運」就不再只是偶然降臨的機會，而會逐漸成為自己可以辨識、借用，甚至創造出來的「勢」。這或許正是《職場政治學》最值得讀懂的一層。"
+    },
+    {
       "name": "王文足",
       "role": "Global Coaching Café™\n創辦人",
       "shortNoteTitle": "LinkedIn 社群心得・編輯摘要",
@@ -109,10 +121,6 @@ window.V1_CONTENT = {
     {
       "name": "吳小米",
       "role": "勞資關係輔導專家"
-    },
-    {
-      "name": "吳俊裕",
-      "role": "廣東理工學院商學院副教授"
     },
     {
       "name": "李世珍",
@@ -189,12 +197,6 @@ window.V1_CONTENT = {
     {
       "name": "蔡枟桓",
       "role": "天賦能量形象數紡師"
-    },
-    {
-      "name": "鄭智維",
-      "role": "AI HR先行者／人資主管",
-      "shortNoteTitle": "LinkedIn 社群心得・編輯摘要",
-      "shortNote": "同仁以為兩位主管都反對提案。鄭智維追問下去，才聽出一位擔心人手不夠，另一位想知道誰來追蹤成效。從《職場政治學》談的「識局」回看這場會議，兩個疑問，剛好指向下一版提案要補的兩件事。"
     },
     {
       "name": "賴俊銘",
