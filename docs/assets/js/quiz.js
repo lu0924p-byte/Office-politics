@@ -92,7 +92,7 @@
     shell.querySelector('[data-advice-title]').textContent = `最低分　${weakest.part.short}　→　${advice.title}`;
     shell.querySelector('[data-advice-text]').textContent = advice.text;
 
-    lastResult = `我的職場政治敏感度落在「${quadrant.name}」（${quadrant.coord}）。\n看懂軸 ${format(see)}／出手軸 ${format(act)}，最該補的是${weakest.part.short}。\n\n《職場政治學》線上量表：${location.href}`;
+    lastResult = `我的職場政治智商 PQ 落在「${quadrant.name}」（${quadrant.coord}）。\n看懂軸 ${format(see)}／出手軸 ${format(act)}，最該補的是${weakest.part.short}。\n\n《職場政治學》線上量表：${location.href}`;
     count.textContent = '完成';
     progress.style.width = '100%';
     dimension.textContent = '結果';
