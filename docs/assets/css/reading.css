@@ -1,12 +1,13 @@
-.essay-link{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:20px;background:#41544a;color:#fffdf6;padding:24px 22px;border-top:4px solid var(--paper);text-decoration:none}
-.essay-link:hover,.essay-link:focus-visible{background:#19392f;color:white}
-.essay-link .detail-no,.essay-link .detail-title span{color:#e1cda5}
-.essay-link .detail-title span{font-weight:700}
-.read-label{font:600 16px/1.8 var(--serif);border-bottom:1px solid #dcc79a}
 .endorser-heading .phrase-link{font:600 15px/1.5 var(--sans);color:#f5dfad;border:1px solid #ccb98e;border-radius:22px;padding:6px 12px;flex:none;text-decoration:none}
 .phrase-link:hover,.phrase-link:focus-visible{background:#f5dfad;color:var(--forest)}
 .endorser-heading{flex-wrap:wrap}
-@media(max-width:680px){.essay-link{grid-template-columns:30px minmax(0,1fr);gap:10px;padding:20px 15px}.read-label{grid-column:2;justify-self:start}}
+
+.recommendation-story{color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.recommendation-story>span{min-width:0}
+.recommendation-story .excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.recommendation-notes:not(:empty){margin:0 0 2.5rem;padding:clamp(16px,3vw,34px);background:var(--paper);color:var(--ink)}
+body[data-page=recommendations] .insight-filters{margin-bottom:1rem}
+@media(max-width:560px){body[data-page=recommendations] .insight-filters:has(select:only-of-type){grid-template-columns:minmax(0,1fr)}}
 body[data-page=read]{background:#faf9f4;color:var(--ink)}
 .read-head{background:#e9ede4;border-bottom:1px solid #d6ddd2;padding:clamp(32px,5vw,74px) 0 clamp(32px,4vw,56px)}
 .read-wrap{margin:auto;width:min(88%,800px);overflow-wrap:anywhere}

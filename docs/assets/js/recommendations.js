@@ -1,40 +1,99 @@
+// Map historical essays and notes to the same article fields as new stories.
 (() => {
-  for(const group of ['recommendations','endorsers']){
-    const data=window.V1_CONTENT;
-    data[group].forEach((item,i)=>item.threadId=data.articleKeys[group][i]);
-  }
-  const {recommendations, endorsers} = window.V1_CONTENT;
-  const list = document.querySelector('[data-recommendation-list]');
-  const people = document.querySelector('[data-endorser-list]');
-  for (const [i, x] of recommendations.entries()) {
-    const a = document.createElement('a');
-    a.className = 'essay-link';
-    a.href = 'read.html?essay=' + encodeURIComponent(x.threadId);
-    a.innerHTML = '<span class="detail-no"></span><span class="detail-title"><strong></strong><span></span></span><span class="read-label">閱讀全文</span>';
-    a.firstChild.textContent = String(i + 1).padStart(2, '0');
-    a.querySelector('strong').innerHTML = x.title;
-    a.querySelector('.detail-title span').innerHTML = x.name + '｜' + x.role;
-    list.append(a);
-  }
-  for (const x of endorsers) {
-    const card = document.createElement('article');
-    card.className = 'endorser-entry';
-    const head = document.createElement('div');
-    head.className = 'endorser-heading';
-    const name = document.createElement('strong');
-    name.textContent = x.name;
-    const role = document.createElement('span');
-    role.textContent = x.role;
-    head.append(name);
-    if (x.shortNote) {
-      const link = document.createElement('a');
-      link.textContent = '推薦短語';
-      link.className = 'phrase-link';
-      link.href = 'read.html?note=' + encodeURIComponent(x.threadId);
-      link.setAttribute('aria-label', '閱讀' + x.name + '的推薦短語');
-      head.append(link);
+  const data=window.V1_CONTENT;
+  const text=html=>{
+    const t=document.createElement('template');
+    t.innerHTML=html||'';
+    return t.content.textContent;
+  };
+  const rows=(group,note)=>data[group].map((x,i)=>{
+    const threadId=data.articleKeys[group][i];
+    const summary=note&&x.shortNoteTitle==='LinkedIn 社群心得・編輯摘要';
+    const name=note?x.name:text(x.name),role=note?x.role:text(x.role);
+    const title=note?(!summary&&x.shortNoteTitle||name+'的聯名推薦'):text(x.title);
+    const body=note?x.shortNote:text(x.bodyHtml);
+    const words=x.words??[...(body||'').replace(/\s/gu,'')].length;
+    const type=note?'note':'essay';
+    return {...x,threadId,name,role,title,type,body,editorial:summary,
+      byline:[name,role].filter(Boolean).join('｜'),
+      tag:x.tag||'職場政治學',series:x.series||'',
+      excerpt:x.summary||(note?body?.slice(0,130):text(x.quote)),
+      readId:type+'-'+threadId,words,minutes:Math.max(1,Math.ceil(words/300)),initialViews:0};
+  });
+  const essays=rows('recommendations',false),people=rows('endorsers',true);
+  window.OPRecommendations={essay:essays,note:people.filter(x=>x.shortNote)};
+  if(document.body.dataset.page!=='recommendations')return;
+  document.addEventListener('DOMContentLoaded',()=>{
+    const {stats,getReads}=window.OPReading;
+    function article(x,i){
+      const a=document.createElement('a');
+      a.className='story recommendation-story';
+      a.href='read.html?'+x.type+'='+encodeURIComponent(x.threadId);
+      const first=document.createElement(x.photo?'img':'span');
+      if(x.photo){
+        first.className='insightCover';first.src=x.photo;first.loading='lazy';first.alt='';
+      }else{
+        first.className='nn';first.textContent=String(i+1).padStart(2,'0');
+      }
+      const info=document.createElement('span');
+      info.innerHTML='<small></small><strong></strong><span class="excerpt"></span>'+stats(x);
+      info.querySelector('small').textContent=[x.date?.replaceAll('-','.'),x.tag,x.series,x.byline,x.editorial?'編輯摘要':''].filter(Boolean).join('　·　');
+      info.querySelector('strong').textContent=x.title;
+      info.querySelector('.excerpt').textContent=x.excerpt||'';
+      const mark=document.createElement('b');mark.textContent='↗';mark.setAttribute('aria-hidden','true');
+      a.append(first,info,mark);
+      return a;
     }
-    card.append(head, role);
-    people.append(card);
-  }
+    function list(root,items,label){
+      if(!items.length)return;
+      const filters=document.createElement('div');
+      filters.className='filters insight-filters';
+      const results=document.createElement('div');
+      const selects=['tag','date'].map((key,i)=>{
+        const select=document.createElement('select');
+        select.setAttribute('aria-label',label+(i?'年份':'分類'));
+        select.add(new Option(i?'全部年份':'全部分類',''));
+        const choices=new Set(items.map(x=>i?x.date?.slice(0,4):x.tag).filter(Boolean));
+        for(const option of choices)select.add(new Option(option,option));
+        if(choices.size)filters.append(select);
+        return select;
+      });
+      const search=document.createElement('input');
+      search.type='search';search.placeholder='搜尋篇名、作者或關鍵字';search.setAttribute('aria-label','搜尋'+label);
+      filters.append(search);root.append(filters,results);
+      const render=()=>{
+        const [tag,year]=selects.map(el=>el.value);
+        const q=search.value.trim().toLowerCase();
+        const found=items.filter(x=>(!tag||tag===x.tag)&&(!year||x.date?.startsWith(year))&&
+          [x.title,x.byline,x.excerpt,x.series,x.body].join(' ').toLowerCase().includes(q));
+        results.replaceChildren(...found.map(article));
+        if(!found.length)results.textContent='目前沒有符合的文章。';
+      };
+      filters.oninput=render;filters.onchange=render;render();
+    }
+    list(document.querySelector('[data-recommendation-list]'),essays,'專文推薦');
+    const directory=document.querySelector('[data-endorser-list]');
+    const notes=document.createElement('div');
+    notes.className='recommendation-notes';
+    directory.before(notes);
+    list(notes,window.OPRecommendations.note,'聯名推薦');
+    for(const x of people){
+      const card=document.createElement('article');
+      card.className='endorser-entry';
+      const head=document.createElement('div');head.className='endorser-heading';
+      const name=document.createElement('strong');name.textContent=x.name;
+      const role=document.createElement('span');role.textContent=x.role;
+      head.append(name);
+      if(x.shortNote){
+        const link=document.createElement('a');
+        link.textContent=x.editorial||x.truncated?'閱讀摘要':'閱讀全文';
+        link.className='phrase-link';
+        link.href='read.html?note='+encodeURIComponent(x.threadId);
+        link.setAttribute('aria-label',link.textContent+'，'+x.name+'的聯名推薦');
+        head.append(link);
+      }
+      card.append(head,role);directory.append(card);
+    }
+    getReads();
+  });
 })();

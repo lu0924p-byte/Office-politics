@@ -195,13 +195,12 @@ function initTop(){
  setInterval(()=>{if(!document.hidden)getReads()},60000);
 }
 function initArticleRoutes(){
- if(page==='read')window.OPReading={shareBar,readFull,stats,getReads,recordReading};
+ if(page==='read'||page==='recommendations')window.OPReading={shareBar,readFull,stats,getReads,recordReading};
  if(page!=='posts')return;
  const search=new URLSearchParams(location.search);
  if(search.has('article'))location.replace('read.html?'+search.toString()+location.hash);
 }
 function readFull(x,area){
- if(!x.story)return;
  const toolbar=document.createElement('div');
  toolbar.className='typebar';
  toolbar.innerHTML='<span>閱讀設定</span><button type="button" aria-label="縮小文字">小</button><button type="button" aria-label="放大文字">大</button><button type="button" aria-pressed="false">粗體</button>';
@@ -227,7 +226,10 @@ function readFull(x,area){
  big.onclick=()=>set(scale+1,bold);
  strong.onclick=()=>set(scale,!bold);
  apply();
- fetch('assets/insight-text/'+x.story+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
+
+ const source=x.story?fetch('assets/insight-text/'+x.story+'.json').then(r=>{if(!r.ok)throw Error();return r.json()}):
+   Promise.resolve({html:x.bodyHtml||paras((x.body||'')+(x.truncated?'…':''))});
+ source.then(data=>{
    if(!article.isConnected)return;
    const template=document.createElement('template');
    template.innerHTML=data.html;
