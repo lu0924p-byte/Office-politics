@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>職場政治敏感度自我評估量表｜世安哥的 職場政治學</title>
-  <meta name="description" content="20 題完整職場政治敏感度自我評估量表，依原始計分方式顯示四象限、三項能力分數與改善建議。">
+  <meta name="description" content="職場政治敏感度自我評估量表共 50 題，約需 12 至 15 分鐘。完成後查看總分、四象限定位、三大能力、九項能力解析及行動建議。">
   <meta name="application-name" content="世安哥的 職場政治學">
   <meta property="og:site_name" content="世安哥的 職場政治學">
   <meta property="og:type" content="website">
   <meta property="og:title" content="職場政治敏感度自我評估量表｜世安哥的 職場政治學">
-  <meta property="og:description" content="20 題完整職場政治敏感度自我評估量表，依原始計分方式顯示四象限、三項能力分數與改善建議。">
+  <meta property="og:description" content="職場政治敏感度自我評估量表共 50 題，約需 12 至 15 分鐘。完成後查看總分、四象限定位、三大能力、九項能力解析及行動建議。">
   <meta property="og:image" content="https://officepolitics.com.tw/assets/images/og-sean.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
@@ -17,86 +17,163 @@
   <meta property="og:image:alt" content="世安哥的 職場政治學，作者盧世安與《職場政治學》書封">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="職場政治敏感度自我評估量表｜世安哥的 職場政治學">
-  <meta name="twitter:description" content="20 題完整職場政治敏感度自我評估量表，依原始計分方式顯示四象限、三項能力分數與改善建議。">
+  <meta name="twitter:description" content="職場政治敏感度自我評估量表共 50 題，約需 12 至 15 分鐘。完成後查看總分、四象限定位、三大能力、九項能力解析及行動建議。">
   <meta name="twitter:image:alt" content="世安哥的 職場政治學，作者盧世安與《職場政治學》書封">
   <meta name="twitter:image" content="https://officepolitics.com.tw/assets/images/og-sean.jpg">
   <meta name="theme-color" content="#41544A">
   <link rel="stylesheet" href="assets/css/site.css">
   <script src="assets/js/content-data.js?v=read02" defer></script>
-  <script src="assets/js/quiz-data.js" defer></script>
+  <script src="assets/js/quiz-data.js?v=fifty1" defer></script>
   <script src="assets/js/site.js" defer></script>
-  <script src="assets/js/quiz.js?v=sensitivity1" defer></script>
+  <script src="assets/js/quiz.js?v=fifty1" defer></script>
   <link rel="stylesheet" href="assets/css/edition.css?v=sean2">
   <script src="assets/js/edition.js?v=sensitivity1" defer></script>
+<style>
+/* 版面：單欄閱讀寬度，上方黏住進度條；題目卡片一題一列，結果區在最後 */
+#main-content{--paper:#f3f5f1;--card:#ffffff;--ink:#1d3050;--text:#2b3644;--muted:#677384;--line:#d5dcd6;--green:#7c9a8b;--green-deep:#4f7263;--green-soft:#e3ebe5;--low:#b0644a;--mid:#b08a35;--display:"Noto Serif TC","Songti TC","PMingLiU",serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+@media (prefers-color-scheme:dark){#main-content:not([data-theme="light"]){color-scheme:dark;--paper:#141b26;--card:#1c2533;--ink:#dbe5f1;--text:#cfd6df;--muted:#93a0b0;--line:#313d4e;--green:#8fb09f;--green-deep:#a9c7b7;--green-soft:#243430;--low:#d98a70;--mid:#d3ad58}}
+#main-content[data-theme="dark"]{color-scheme:dark;--paper:#141b26;--card:#1c2533;--ink:#dbe5f1;--text:#cfd6df;--muted:#93a0b0;--line:#313d4e;--green:#8fb09f;--green-deep:#a9c7b7;--green-soft:#243430;--low:#d98a70;--mid:#d3ad58}
+#main-content *{box-sizing:border-box}
+#main-content{margin:0;background:var(--paper);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.75}
+#main-content .pq-body{max-width:760px;margin:0 auto;padding:0 20px 80px}
+#main-content h1,#main-content h2,#main-content h3{font-family:var(--display);color:var(--ink);text-wrap:balance;line-height:1.35;margin:0}
+#main-content button{font:inherit;cursor:pointer}
+#main-content :focus-visible{outline:2px solid var(--green-deep);outline-offset:2px}
+#main-content .num{font-variant-numeric:tabular-nums}
+@media (prefers-reduced-motion:reduce){#main-content *,#main-content *::before,#main-content *::after{animation:none!important;transition:none!important}}
+
+
+#main-content .head{padding:44px 0 24px;border-bottom:3px solid var(--ink)}
+#main-content .head .src{color:var(--green-deep);font-size:14px;font-weight:500;letter-spacing:.08em;margin:0 0 10px}
+#main-content .head h1{font-size:clamp(26px,5.4vw,36px)}
+#main-content .head .sub{margin:12px 0 0;font-size:17px;color:var(--text)}
+#main-content .how{margin:24px 0 8px;padding:18px 22px;background:var(--green-soft);border-left:4px solid var(--green)}
+#main-content .how h2{font-size:17px;margin-bottom:6px}
+#main-content .how ul{margin:0;padding-left:20px}
+#main-content .how li{margin:2px 0}
+
+
+#main-content .pq-bar{position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}
+#main-content .pq-bar .track{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+#main-content .pq-bar .fill{height:100%;width:0;background:var(--green-deep);transition:width .2s}
+#main-content .pq-bar .cnt{font-size:14px;color:var(--muted);white-space:nowrap}
+#main-content .pq-bar button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:6px;padding:4px 10px;font-size:14px}
+#main-content .part{margin-top:36px}
+#main-content .part h2{font-size:22px;padding-bottom:6px;border-bottom:1px solid var(--ink)}
+#main-content .part .pd{color:var(--muted);font-size:14px;margin:6px 0 14px}
+#main-content .q{border:0;margin:0 0 10px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:8px;min-width:0}
+#main-content .q.miss{border-color:var(--low)}
+#main-content .q legend{float:left;width:100%;padding:0;display:flex;gap:10px;font-weight:500;color:var(--text)}
+#main-content .q legend .n{flex:none;width:28px;color:var(--green-deep);font-weight:700}
+#main-content .scale{clear:both;display:flex;align-items:center;gap:8px;padding:10px 0 0 38px;flex-wrap:wrap}
+#main-content .scale .pq-end{font-size:13px;color:var(--muted)}
+#main-content .scale label{position:relative}
+#main-content .scale input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+#main-content .scale label span{display:grid;place-items:center;width:40px;height:40px;border:1.5px solid var(--green);border-radius:50%;color:var(--green-deep);font-weight:500;background:var(--card)}
+#main-content .scale input:hover+span{background:var(--green-soft)}
+#main-content .scale input:checked+span{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+#main-content .scale input:focus-visible+span{outline:2px solid var(--green-deep);outline-offset:2px}
+@media (max-width:480px){#main-content .scale{padding-left:0}#main-content .scale .pq-end{display:none}#main-content .scale{justify-content:space-between}}
+
+
+#main-content .res{margin-top:48px;padding-top:28px;border-top:3px solid var(--ink)}
+#main-content .res>h2{font-size:26px}
+#main-content .wait{color:var(--muted);margin:10px 0 0}
+#main-content .blk{margin-top:30px}
+#main-content .blk h3{font-size:19px;margin-bottom:10px}
+#main-content .pq-stage{display:flex;gap:20px;align-items:center;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 22px}
+#main-content .pq-stage .big{font-family:var(--display);font-size:54px;line-height:1;color:var(--ink)}
+#main-content .pq-stage .big small{font-size:16px;color:var(--muted);font-family:var(--body)}
+#main-content .pq-stage .nm{font-family:var(--display);font-size:22px;color:var(--green-deep)}
+#main-content .pq-stage p{margin:4px 0 0}
+#main-content .pq-stage>div:last-child{flex:1;min-width:220px}
+#main-content .quad{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+#main-content .quad svg{width:300px;max-width:100%;height:auto;flex:none}
+#main-content .quad .txt{flex:1;min-width:240px}
+#main-content .quad .txt p{margin:0 0 10px}
+#main-content .pq-pill{display:inline-block;padding:1px 10px;border-radius:999px;font-size:13px;font-weight:700;color:#fff;background:var(--green-deep);vertical-align:2px}
+#main-content .pq-pill.lo{background:var(--low)}#main-content .pq-pill.md{background:var(--mid)}
+#main-content .rows{display:grid;gap:8px}
+#main-content .row{display:grid;grid-template-columns:minmax(120px,190px) 1fr 44px 44px;gap:10px;align-items:center;font-size:15px}
+#main-content .row .t{position:relative;height:12px;background:var(--line);border-radius:6px}
+#main-content .row .t i{position:absolute;left:0;top:0;bottom:0;border-radius:6px;background:var(--green-deep)}
+#main-content .row.lo .t i{background:var(--low)}#main-content .row.md .t i{background:var(--mid)}
+#main-content .row .t::after{content:"";position:absolute;left:62.5%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+#main-content .row .v{text-align:right;font-weight:700;color:var(--ink)}
+#main-content .row.min .lab{font-weight:700;color:var(--ink)}
+#main-content .note{font-size:14px;color:var(--muted);margin:8px 0 0}
+#main-content .adv{background:var(--green-soft);border-left:4px solid var(--green);padding:14px 18px;margin-top:12px}
+#main-content .adv p{margin:0 0 6px}#main-content .adv p:last-child{margin:0}
+#main-content .lowlist{margin:0;padding-left:0;list-style:none;display:grid;gap:6px}
+#main-content .lowlist li{display:flex;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font-size:15px}
+#main-content .lowlist b{color:var(--low);flex:none}
+#main-content .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin-top:12px}
+#main-content .card h4{font-family:var(--display);color:var(--ink);font-size:17px;margin:0 0 6px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#main-content .card h4 .num{margin-left:auto;font-family:var(--body);font-size:15px}
+#main-content .card p{margin:0 0 8px}#main-content .card p:last-child{margin:0}
+#main-content .card .k{font-weight:700;color:var(--green-deep)}
+#main-content .card ul{margin:4px 0 8px;padding-left:22px}
+#main-content .card ol,#main-content .adv ol{margin:4px 0 0;padding-left:22px}#main-content .card li,#main-content .adv li{margin:4px 0}
+#main-content .card.lo{border-left:4px solid var(--low)}#main-content .card.md{border-left:4px solid var(--mid)}#main-content .card.hi{border-left:4px solid var(--green-deep)}
+#main-content .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+#main-content .acts button{border-radius:6px;padding:9px 18px;border:1.5px solid var(--ink);background:var(--ink);color:var(--paper);font-weight:500}
+#main-content .acts button.ghost{background:transparent;color:var(--ink)}
+@media (max-width:480px){#main-content .row{grid-template-columns:1fr 44px 44px}#main-content .row .t{grid-column:1/-1;order:5}}
+#main-content .pq-bar{top:var(--mast-height,84px);letter-spacing:normal}
+#main-content .q{scroll-margin-top:calc(var(--mast-height,84px) + 68px)}
+#main-content .scale input{width:100%;height:100%}
+#main-content [hidden]{display:none!important}
+#main-content .row{grid-template-columns:minmax(80px,165px) 1fr 44px 62px}
+#main-content .row .pq-pill{white-space:nowrap;text-align:center;padding-inline:6px}
+#main-content .quad .row{grid-template-columns:1fr 44px 62px}
+#main-content .quad .row .t{grid-column:1/-1;order:5}
+#main-content .quad .txt,#main-content .pq-stage>div:last-child{min-width:min(100%,240px)}
+@media(max-width:540px){#main-content .row{grid-template-columns:1fr 44px 62px}#main-content .row .t{grid-column:1/-1;order:5}#main-content .scale{padding-left:0;justify-content:space-between}#main-content .scale .pq-end{display:none}}
+@media(max-width:360px){#main-content .pq-body{padding-inline:12px}#main-content .q{padding-inline:10px}#main-content .scale{gap:4px}}
+</style>
 </head>
 <body data-page="quiz">
   <a class="skip-link" href="#main-content">跳到主要內容</a>
   <header class="mast"><div class="wrap"><a class="wordmark" href="index.html"><span class="op-badge"><img width="1254" height="1254" alt="OP · Office Politics" src="assets/images/op.webp"></span><span class="op-name"><span class="op-sig">世安哥的</span> 職場政治學</span></a><button id="menu" aria-expanded="false" aria-controls="nav">選單 ☰</button><nav id="nav" aria-label="主選單"><a class="" href="index.html">首頁</a><details class="dropdown"><summary class="">關於本書</summary><div><a class="" href="about.html">關於本書</a><a class="" href="author.html">作者介紹</a></div></details><details class="dropdown rec-menu"><summary class="">專文推薦</summary><div><a href="recommendations.html?type=essay">專文推薦</a><a href="recommendations.html?type=note">聯名推薦</a></div></details><details class="dropdown topics media-menu"><summary class="">媒體推介</summary><div><a href="media.html?type=news">新聞與雜誌</a><a href="media.html?type=radio">廣播</a><a href="media.html?type=podcast">Podcast</a><a href="media.html?type=video">影音</a><a href="media.html?type=social">社群</a><a href="media.html?type=reading">書評與閱讀平台</a><a href="media.html">全部媒體</a></div></details><details class="dropdown av-menu"><summary class="">自製影音</summary><div><a href="av.html?type=audio">音頻</a><a href="av.html?type=video">視頻</a></div></details><a class="" href="readers.html">讀者回響</a><details class="dropdown topics"><summary class="">跨界洞見</summary><div><a href="posts.html?topic=%E8%81%B7%E5%A0%B4%E6%94%BF%E6%B2%BB%E5%AD%B8">職場政治學</a><a href="posts.html?topic=%E4%BA%BA%E8%B3%87%E7%AE%A1%E7%90%86%E8%88%87%E5%AF%A6%E5%8B%99">人資管理與實務</a><a href="posts.html?topic=%E9%A0%98%E5%B0%8E%E8%88%87%E7%B5%84%E7%B9%94%E6%96%87%E5%8C%96">領導與組織文化</a><a href="posts.html?topic=%E8%81%B7%E6%B6%AF%E7%99%BC%E5%B1%95%E8%88%87%E6%B1%82%E8%81%B7">職涯發展與求職</a><a href="posts.html?topic=%E7%B6%93%E7%87%9F%E7%AD%96%E7%95%A5%E8%88%87%E5%95%86%E6%A5%AD">經營策略與商業</a><a href="posts.html?topic=AI%20%E8%88%87%E6%95%B8%E4%BD%8D%E8%BD%89%E5%9E%8B">AI 與數位轉型</a><a href="posts.html?topic=%E5%AD%B8%E7%BF%92%E8%88%87%E4%BA%BA%E6%89%8D%E7%99%BC%E5%B1%95">學習與人才發展</a><a href="posts.html?topic=%E5%BF%83%E7%90%86%E8%88%87%E4%BA%BA%E9%9A%9B%E9%97%9C%E4%BF%82">心理與人際關係</a><a href="posts.html?topic=%E7%A4%BE%E6%9C%83%E8%88%87%E7%94%A2%E6%A5%AD%E8%B6%A8%E5%8B%A2">社會與產業趨勢</a><a href="posts.html?topic=%E9%96%B1%E8%AE%80%E8%88%87%E7%94%9F%E6%B4%BB%E5%93%B2%E6%80%9D">閱讀與生活哲思</a><a href="posts.html">全部文章</a></div></details><a class="" href="books.html">電子書</a><a class="" href="plan.html">2027賦能</a><a class="here" href="quiz.html">敏感度量表</a><a class="cta small" href="https://www.books.com.tw/products/0011061745?sloc=main" target="_blank" rel="noopener noreferrer">立即購書 ↗</a></nav></div></header>
   <main id="main-content">
-    <header class="page-hero">
-      <div class="container page-hero-grid page-hero-grid--single">
-        <div class="reveal">
-          <p class="eyebrow">附錄二・線上版</p>
-          <h1>職場政治敏感度自我評估量表</h1>
-          <p class="lede">共二十題，診斷政治盲點分布，對應三大能力圖譜，找出最該強化的象限</p>
-        </div>
-      </div>
-    </header>
+<div class="pq-body">
+<header class="head">
+  <p class="src">盧世安《職場政治學》附錄</p>
+  <h1>職場政治敏感度自我評估量表</h1>
+  <p class="sub">診斷政治盲點分布，對應三大能力圖譜，找出最該強化的象限</p>
+</header>
+<section class="how" aria-labelledby="how-h">
+  <h2 id="how-h">怎麼使用</h2>
+  <ul>
+    <li>共五十題，按照你最近三到六個月的真實情況打分，而非你「希望成為」的樣子。</li>
+    <li>1 = 完全不符合；3 = 一半一半；5 = 完全符合。</li>
+    <li>憑直覺回答，別想太久，大約十二到十五分鐘。</li>
+    <li>題目沒有標準答案，每一種做法在不同場合都有道理，照實作答，結果才有參考價值。</li>
+    <li>五十題都答完，頁面最下方會自動算出分數與解析。</li>
+  </ul>
+</section>
 
-    <section class="section section--paper" aria-labelledby="instructions-title">
-      <div class="container quiz-instructions-layout">
-        <div class="prose quiz-instructions__copy reveal">
-          <p class="eyebrow">作答說明</p>
-          <h2 id="instructions-title">依你「此刻」的真實情況作答</h2>
-          <p class="lede">別想太多，依你最近３到６個月的真實工作情況請憑直覺回答！</p>
-          <aside class="score-guide" aria-label="平均分數判讀線">
-            <p class="eyebrow">平均分數判讀</p>
-            <div class="score-guide__line" aria-hidden="true"><span></span><i></i></div>
-            <div class="score-guide__labels"><span><b>3.0–3.4</b>灰色帶，先當成弱項顧</span><span><b>≧ 3.5</b>高</span></div>
-          </aside>
-        </div>
-        <figure class="quiz-instructions__king reveal"><img src="assets/images/gold-king-transparent.png" alt="金色國王棋" width="813" height="1933" loading="lazy"></figure>
-      </div>
-    </section>
 
-    <section class="section section--mist" aria-label="量表互動區">
-      <div class="container">
-        <div class="quiz-shell reveal" id="quiz-shell" data-quiz tabindex="-1">
-          <div class="quiz-head">
-            <span class="quiz-count" data-quiz-count>01 / 20</span>
-            <span class="quiz-progress" aria-hidden="true"><i data-quiz-progress></i></span>
-            <span class="quiz-dim" data-quiz-dimension>個人職能｜自保與表達</span>
-          </div>
-          <div class="quiz-body">
-            <div class="quiz-stage" data-quiz-stage>
-              <p class="quiz-question" data-quiz-question>題目載入中……</p>
-              <div class="scale-options" data-quiz-options></div>
-              <div class="scale-legend"><span>完全不符合</span><span>完全符合</span></div>
-              <div class="quiz-controls"><button class="link-button" type="button" data-quiz-back>回上一題</button><button class="link-button" type="button" data-quiz-reset>重新開始</button></div>
-            </div>
-            <div class="quiz-result" data-quiz-result tabindex="-1">
-              <div class="result-summary">
-                <p class="result-score" data-result-score></p>
-                <h2 class="result-name" data-result-name></h2>
-                <p class="result-coord" data-result-coord></p>
-                <p class="result-description" data-result-description></p>
-              </div>
-              <div class="quadrant-map" aria-label="能力圖譜">
-                <div class="quadrant-cell" data-quadrant="watch"><strong>觀察者困境</strong><span>高看懂 × 低出手</span></div>
-                <div class="quadrant-cell" data-quadrant="strat"><strong>策略區</strong><span>高看懂 × 高出手</span></div>
-                <div class="quadrant-cell" data-quadrant="blind"><strong>政治盲區</strong><span>低看懂 × 低出手</span></div>
-                <div class="quadrant-cell" data-quadrant="rash"><strong>莽動帶</strong><span>低看懂 × 高出手</span></div>
-              </div>
-              <div class="ability-bars" data-result-bars></div>
-              <div class="advice-note"><h3 data-advice-title></h3><p data-advice-text></p></div>
-              <div class="result-actions"><button class="button button--light" type="button" data-quiz-share>複製我的結果</button><button class="button button--light" type="button" data-quiz-again>再測一次</button></div>
-            </div>
-          </div>
-        </div>
-        <p class="quiz-note reveal">這張分數只是你「此刻」的切片；書中另附紙本計分工作表與能力圖譜。</p>
-      </div>
-    </section>
-  </main>
+<div class="pq-bar">
+  <div class="track" aria-hidden="true"><div class="fill" id="fill"></div></div>
+  <span class="cnt num" id="cnt">已答 0 / 50</span>
+  <button type="button" id="next">跳到未答</button>
+</div>
+<div id="quiz"></div>
+
+
+<section class="res" id="res" aria-live="polite">
+  <h2>你的分數與解析</h2>
+  <p class="wait" id="wait">五十題都答完之後，這裡會顯示總分與階段、能力圖譜定位、三大能力、九項能力的細部解析，以及行動方案建議。</p>
+  <div id="out"></div>
+  <div class="acts">
+    <button type="button" id="copy" hidden>複製結果文字</button>
+    <button type="button" class="ghost" id="reset">清除作答，重新開始</button>
+  </div>
+  <p class="note">四段總分級距是依平均分切出的參考線，沒有經過大樣本常模檢驗，適合和半年前的自己比，不適合拿來和別人比。作答只留在你這台裝置的瀏覽器裡。</p>
+</section>
+</div>
+</main>
   <footer class="end"><div class="wrap"><a class="wordmark" href="index.html"><span class="op-badge"><img width="1254" height="1254" alt="OP · Office Politics" src="assets/images/op.webp"></span><span class="op-name"><span class="op-sig">世安哥的</span> 職場政治學</span></a><nav aria-label="頁尾選單"><a class="" href="index.html">首頁</a><a class="" href="about.html">關於本書</a><a class="" href="media.html">媒體推介</a><a class="" href="posts.html">跨界洞見</a><a class="" href="books.html">電子書</a><a class="" href="plan.html">2027賦能</a><a class="" href="quiz.html">敏感度量表</a></nav></div><div class="wrap base"><span>盧世安　·　人資小週末 HRFRIDAY</span><span><a href="https://hrlearning.com.tw" target="_blank" rel="noopener">人資小週末 ↗</a>　<a href="mailto:hrfriday123@gmail.com">聯絡作者</a></span></div></footer>
   <dialog id="modal"></dialog>
 </body>

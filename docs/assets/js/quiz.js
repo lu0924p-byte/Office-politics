@@ -1,136 +1,307 @@
 (() => {
-  const data = window.QUIZ_DATA;
-  const shell = document.querySelector('[data-quiz]');
-  if (!data || !shell) return;
+'use strict';
+const Q=window.QUIZ_DATA.questions;
+const PARTS=[
+ {k:'p1',s:'個人職能',c:[0,1,2],
+  what:'個人職能看的是你在日常互動裡保護自己、把話說對的能力，包括讀訊號、辨識陷阱、拿捏開口與沉默。它是另外兩項能力的地基，地基不穩，後面學到的技巧都容易用錯地方。',
+  low:'這一項偏低的人，容易在不知不覺中接下不該接的責任、說出不該說的話，或在局勢未明時太早表態。問題通常事後才浮現，當下只覺得自己是在幫忙，或只是說了實話。',
+  high:'這一項偏高的人，日常互動裡很少出錯，別人覺得你穩重、有分寸。需要留意的是，防守做得好只能讓你留在場上，位置要往前移，還得靠另外兩項能力。',
+  act:'先把防守做好。接任務前多問一句責任歸屬，想發言前多等三秒，答應別人之前先說「我確認一下再回你」。這三個小習慣可以擋掉大部分的麻煩。'},
+ {k:'p2',s:'組織認知',c:[3,4,5],
+  what:'組織認知看的是你對場域結構的理解，包括沒寫出來的規則、真實的決策路徑，以及人與人之間的分群。同樣的努力放在看得懂的場域裡，效果會差很多。',
+  low:'這一項偏低的人往往很努力，卻常常使不上力。提案找錯對象、通知漏了關鍵的人、不知道自己已經被歸到某一邊，都是典型的狀況。你會覺得事情總是在自己不知道的地方被決定。',
+  high:'這一項偏高的人，知道一件事該找誰、該先讓誰知道、哪條線不能踩。需要留意的是，組織的結構會隨人事異動而改變，半年前準確的理解，現在可能已經過時。',
+  act:'動手畫三張圖。第一張列出這個組織裡三條沒有明文的規則，第二張畫出你工作周邊誰決定、誰影響、誰能擋，第三張標出主要的幾個群體和你自己的位置。畫完找一位資深同事核對。'},
+ {k:'p3',s:'晉升發展',c:[6,7,8],
+  what:'晉升發展看的是你把理解轉成位置的能力，包括和主管的關係、和同儕之間的合作與競爭，以及對升遷時機的掌握。前兩項能力讓你站得穩，這一項決定你能不能往前走。',
+  low:'這一項偏低的人通常看得懂、也守得住，職位卻多年沒有變化。主管覺得你好用，卻沒有理由提拔你，因為他不清楚你想要什麼，也沒有人在關鍵場合提到你的名字。',
+  high:'這一項偏高的人，主管清楚你的價值，同儕願意和你合作，升遷討論時有人會提到你。需要留意的是爭取的節奏，企圖心表達得太頻繁，會讓身邊的人開始提防。',
+  act:'把重心放在三件事：讓主管明確知道你的發展意願，定期讓他看到你的成果，並且在主管之外，至少經營一位職位更高、願意替你說話的人。'}];
 
-  const count = shell.querySelector('[data-quiz-count]');
-  const progress = shell.querySelector('[data-quiz-progress]');
-  const dimension = shell.querySelector('[data-quiz-dimension]');
-  const question = shell.querySelector('[data-quiz-question]');
-  const options = shell.querySelector('[data-quiz-options]');
-  const back = shell.querySelector('[data-quiz-back]');
-  const reset = shell.querySelector('[data-quiz-reset]');
-  const stage = shell.querySelector('[data-quiz-stage]');
-  const result = shell.querySelector('[data-quiz-result]');
-  const share = shell.querySelector('[data-quiz-share]');
-  const again = shell.querySelector('[data-quiz-again]');
+const ABIL=[
+ {n:'訊號判讀',what:'讀出話語、沉默和眼神背後的意思，並且用提問和小動作去驗證自己的判斷。',
+  low:'你多半依字面理解別人的話，會後才覺得哪裡不對勁，卻說不上來。別人反對你的時候，你容易歸因到他的個性或情緒，比較少去想他的職位和壓力讓他非這樣反應不可。',
+  high:'你讀得到表面以下的訊號，也會想辦法驗證。需要留意的是過度解讀，每一次判讀都要說得出「它讓我更新了什麼理解」，說不出來的就先放著。',
+  tip:['每場重要會議後花三分鐘，記下三件事：誰的發言讓方向改變、誰選擇不說話、有人發言時其他人看向誰。','想了解一個人的立場時，改問「你覺得這件事最難的地方在哪裡」「你最擔心什麼」，少問贊不贊成。','連續記錄一個月再回頭看，找出重複出現的模式。']},
+ {n:'陷阱辨識',what:'分辨哪些請託、稱讚和邀約的背後，帶著你需要留意的代價。',
+  low:'你容易因為想幫忙、想被肯定或想維持和氣而接下事情。責任和成果怎麼歸屬，常常事後才發現對自己不利。聊得投機時，你也可能把不該說的打算說了出去。',
+  high:'你對不對等的交換有警覺，也守得住界線。需要留意的是別變得凡事防備，讓人覺得難以合作，該幫的忙還是要幫。',
+  tip:['接下任何範圍模糊的任務之前，先問清楚兩件事：出了問題由誰負責，做成了成果算誰的。','口頭講定的事，會後補一則 LINE 訊息確認，留下文字紀錄。','別人開口請託時，先回「我確認一下手上的事再回你」，給自己一段判斷的時間。']},
+ {n:'開口與沉默',what:'判斷什麼話在什麼時候、對什麼人、用什麼方式說，以及什麼時候選擇不說。',
+  low:'你習慣想到就說，或是該說的時候沒有說。內容往往是對的，時機和場合卻讓效果打了折，有時還讓對方下不了台。',
+  high:'你懂得挑時機，也會用提問帶出觀點。需要留意的是沉默用得太多時，別人會讀不到你的立場，把你當成沒有意見的人。',
+  tip:['開口前快速過三件事：對方現在聽得進去嗎、我的分量夠不夠說這句話、說完之後的反應我接得住嗎。','三項裡有一項沒把握，就把結論改成提問，例如「這個做法在某某情況下會怎麼處理」。','拒絕時附上一個替代做法，讓對方有路可走。']},
+ {n:'潛規則解碼',what:'弄清楚組織裡沒有寫下來、實際上卻在運作的規則。',
+  low:'你依照明文制度做事，卻常常遇到「大家都不是這樣做」的狀況，或是無意中越過了某個應該先知會的人。換到新單位時，你可能太快把舊經驗搬過來。',
+  high:'你清楚制度和實際做法之間的落差，也知道訊息該照什麼順序傳遞。需要留意的是別把慣例當成理所當然，有些潛規則值得被挑戰。',
+  tip:['列出三條這個組織裡手冊沒寫、大家卻都照著做的規則。','找一位資深同事核對你列的對不對、還漏了什麼。','遇到不合理的慣例，先問它當初是為了解決什麼問題，再決定要配合、繞開還是提出來討論。']},
+ {n:'權力地圖',what:'看出誰真正有決定權、影響力從哪裡來，並且據此安排行動的順序。',
+  low:'你常在事情定案後才知道是誰說了算。提案前沒有先找對的人，或是把力氣花在沒有決定權的人身上。看到機會時，你可能動得比看得快。',
+  high:'你知道一件事該找誰、該先讓誰知道。需要留意的是地圖會變，每次人事異動或組織調整之後，都要重新畫一次。',
+  tip:['選一件你正在推動的事，畫出三種人：做決定的人、決定者會徵詢的人、有能力讓這件事停下來的人。','正式提案之前，先和其中兩位私下談過，聽他們的顧慮。','針對每一位關鍵人物，想一想他的影響力來自職位、專業、資源、資訊還是人脈，再決定怎麼和他談。']},
+ {n:'派系應對',what:'看懂組織裡的分群，並且在不同群體之間保有自己的位置。',
+  low:'你對誰和誰走得近不太留意，可能已經被歸到某一邊而不自知。有人來拉你表態時，你不是太快答應，就是不知道怎麼回應。',
+  high:'你清楚各個群體的關係，也能在中間傳話而不被貼標籤。需要留意的是，誰都不得罪的人，有時也會變成誰都不完全信任的人。',
+  tip:['盤點你最常一起吃飯、一起開會的五個人，想一想別人會因此把你歸在哪一群。','找一位平常少接觸的群體成員，約一次午餐。','被要求表態時，先回應對方在意的事，再說明你需要多了解一些，把時間爭取下來。']},
+ {n:'向上管理',what:'讓主管清楚你的價值，並且主動管理他對你的期待。',
+  low:'你做了很多事，主管卻說不清楚你的貢獻。你可能習慣等主管來問，相信成果會自己被看見，或是出了狀況先自己處理、處理完才報告。',
+  high:'你知道主管在意什麼，也會主動對齊期待。需要留意的是別只經營直屬主管一個人，他一旦異動，你的支持也會跟著消失。',
+  tip:['寫下主管今年最在意的三件事，再對照你手上的工作有幾件和它們直接相關。','接到任務時當場確認三件事：範圍到哪裡、有什麼資源、什麼時候交。','每兩週用五分鐘向主管更新進度與成果，壞消息及早說，並且帶著選項去說。']},
+ {n:'平行政治',what:'經營和同儕、其他部門之間既合作又競爭的關係。',
+  low:'你把心力放在自己的部門，跨部門的事推動起來特別吃力。需要幫忙時才發現平常沒有累積交情，合作結束後也常為了成果怎麼算而不愉快。',
+  high:'你在部門之間有人可以找，也願意先付出。需要留意的是誰和你在競爭同一個機會，合作和競爭同時存在時，界線要自己拿捏。',
+  tip:['每個月主動幫一位其他部門的同事解決一個問題，不求立刻回報。','跨部門合作開始之前，先把分工和成果歸屬寫下來。','找出兩個平常很少往來的部門，想一想你能不能成為它們之間的窗口。']},
+ {n:'升遷佈局',what:'理解升遷實際上怎麼決定，並且在適當的時機爭取。',
+  low:'你相信績效好就會輪到自己，很少主動談發展意願。升遷名單公布時你常常感到意外，也不清楚自己差在哪裡。',
+  high:'你清楚升遷看的條件，也有人願意替你說話。需要留意的是時機，組織調整、主管異動這些時間點出現時，要準備好出手。',
+  tip:['找主管談一次發展意願，直接問兩個問題：我要升上去還缺什麼、這件事誰的意見最重要。','想辦法讓那位關鍵人物看到你的工作，例如爭取一次向他報告的機會。','留意組織改組、新業務啟動、主管異動的消息，這些時候位置會重新分配。']}];
 
-  let index = 0;
-  let answers = new Array(data.questions.length).fill(null);
-  let lastResult = '';
+const STAGES=[
+ {max:125,n:'政治盲',
+  now:'你把大部分力氣放在把事情做好，也相信成果會替自己說話。會議裡誰和誰在較勁、哪句話是說給誰聽的，這些多半沒有進到你的注意範圍。',
+  scene:'常見的處境是提案內容紮實卻沒有下文，功勞記在最後報告的人身上，或是事情定案之後，才聽說早就有人私下談過。你會覺得組織不公平，卻說不出問題出在哪一個環節。',
+  risk:'這個階段最大的風險是找錯戰場。你以為要補的是專業或報告品質，於是更用力做事，結果更累，能見度卻沒有增加。另一個風險是在還看不清楚的時候被人拿來當工具，例如接下責任模糊的任務，或在兩邊角力時被推到前面。',
+  next:'先練「看見」，暫時不要急著出手。接下來半年以觀察和記錄為主，把場域裡實際發生的事寫下來，累積到能說出「這個組織的決定是怎麼形成的」為止。',
+  act:['每場重要會議後花三分鐘，寫下「檯面上談什麼、檯面下在爭什麼」。','找一位在組織裡待得久、願意聊的同事，每個月吃一次飯，聽他怎麼解釋最近發生的事。','每週記下一件「我事後才知道」的事，回推它是在哪個環節決定的。']},
+ {max:175,n:'政治覺醒',
+  now:'你已經察覺到專業以外還有另一層在運作，也開始讀得到一些訊號。只是判讀還不穩定，有時看得很準，有時把一個普通的眼神想得太複雜。',
+  scene:'你可能會在會後反覆回想某句話的意思，對同事的親近多了一分防備，或是明明看出問題，卻不知道能做什麼。知道得越多，反而越不敢動，因為眼前每一步看起來都有風險。',
+  risk:'兩種走偏的方向都常見。一種是過度解讀，把所有互動都當成政治訊號，自己很累，人際關係也變得緊繃。另一種是看懂了就停在原地，成為旁觀者。還有少數人急著把剛學到的東西用出來，動作太大，引來不必要的注意。',
+  next:'這個階段的功課是校準。每一次判讀都要想辦法驗證，用小動作測試、用提問確認，讓感覺變成有根據的理解。',
+  act:['每個月做一次低風險小實驗：先寫下預測，再出手，再對照結果。','把觀察到的訊號分成「有證據」和「只是感覺」兩類，後者先不要據以行動。','挑一件代價小的事練習表達立場，例如在會議上提出一個問題。']},
+ {max:215,n:'政治成熟',
+  now:'你讀得懂場域，也知道怎麼在裡面行動。提案之前會先鋪路，說話會挑時機，和主管、同儕的關係大致順暢，組織裡的人也覺得你可靠。',
+  scene:'你會發現自己推動事情的阻力變小，別人開始來問你「這件事該找誰」「這時候提合不合適」。你可能已經是某些人的非正式顧問。',
+  risk:'做得順了以後，判斷容易變成慣性。你可能開始習慣性地迎合場域，少了回頭檢查的動作，慢慢分不清「這樣做行得通」和「這樣做是對的」。另一個風險是把技巧都用在維持自己的位置，真正該推動的事反而沒有推。',
+  next:'把能力從保護自己、推進自己，延伸到替別人開路。同時固定回頭問自己一句話：這套遊戲規則本身合理嗎？',
+  act:['畫出權力地圖，每個重要提案正式上會前，先和兩位關鍵的人談過。','每季挑一件「對組織好、對自己沒有直接好處」的事去推動。','帶一位後輩，把你怎麼讀局、怎麼鋪路的過程講給他聽。']},
+ {max:251,n:'策略掌局',
+  now:'你對場域的理解和行動都已經相當成熟，組織裡的重要決定多半會經過你，或至少會徵詢你的看法。你有能力影響規則怎麼訂，影響範圍已經超出自己的職位。',
+  scene:'別人會觀察你的態度來決定自己的立場，你說的話會被放大解讀，你和誰吃飯也會被注意。你的一個小動作，可能讓下面的人忙上一個月。',
+  risk:'影響力大了以後，身邊願意說真話的人會變少，自評也最容易失準。這份量表的高分只代表你認為自己做得到，別人的感受可能是另一回事。另一個風險是你建立的非正式影響力太好用，組織長期依賴人治，制度反而長不出來。',
+  next:'把個人的政治能力轉成組織的制度，讓資訊透明、讓決策有跡可循，讓下一個人不需要靠關係也能把事情做成。',
+  act:['每季問自己一次「這套遊戲規則本身合理嗎」，並且找一件不合理的規則動手改。','請兩位敢說真話的人用同一份題目評你，比對落差最大的題目。','檢查有哪些事只有透過你才辦得成，把其中一件改成有制度可循。']}];
 
-  const partFor = (number) => data.parts.find((part) => number >= part.from && number <= part.to) || data.parts[0];
-  const average = (items) => items.reduce((sum, number) => sum + (answers[number - 1] || 0), 0) / items.length;
-  const format = (value) => value.toFixed(1);
-  const questionLines = (value) => Array.isArray(value) ? value : [value];
+const QUADS={
+ blind:{n:'政治盲區',c:'看懂軸偏低 × 出手軸偏低',
+  look:'你對場域裡的隱性結構掌握得不多，也很少主動去爭取位置或表達立場。日常工作的重心是把分內的事做好。',
+  others:'在別人眼中，你是安靜、可靠、沒有威脅的人。主管放心把事情交給你，卻很少在討論重要人選時想到你。',
+  risk:'你的成果容易被別人整合進他的報告，組織調整時你常常是最後知道的人，資源分配時也沒有人替你說話。因為沒有動作，短期內不太會出事，這種安全感會讓問題拖得更久。',
+  out:['先補看懂軸。找一位資深同事定期聊，聽他怎麼解釋最近發生的事。','每週記下一件「我事後才知道」的事，回推當時有哪些人先知道。','看懂軸到 3.5 之前，出手只做小動作，重大表態先緩一緩，地圖還沒畫好就動，容易從盲區掉進莽動帶。']},
+ watch:{n:'觀察者困境',c:'看懂軸偏高 × 出手軸偏低',
+  look:'你對人和局勢的觀察相當敏銳，誰有實權、誰和誰不對盤、哪件事不能碰，你心裡大致有數。行動上則偏向保守，多數時候選擇不表態、不爭取。',
+  others:'同事覺得你看事情很準，私下願意找你聊，正式場合卻很少聽到你的聲音。主管可能覺得你穩，也可能覺得你缺少企圖心。',
+  risk:'看得越清楚，越容易說服自己「現在還不是時候」。時間久了，你會累積不少「我早就看出來了」的經驗，卻沒有一件事因為你而不同。組織只會記得有行動的人，旁觀者的洞察不會留下紀錄。',
+  out:['從代價最小的出手開始。挑一件你已經看得很清楚、失敗了也無妨的小事，寫下預測之後去做，再對照結果。','把觀察轉成別人用得上的東西，例如提案前私下提醒主管「某某可能會在意這一點」，讓你的判讀開始被看見。','每季設定一個具體的爭取目標，例如一個專案或一次報告的機會，並且讓主管知道你想要。']},
+ rash:{n:'莽動帶',c:'看懂軸偏低 × 出手軸偏高',
+  look:'你有行動力，敢表態、敢爭取，遇到事情願意站出來。相對地，你對場域裡的隱性規則、權力關係和人際分群，掌握得比較粗略。',
+  others:'有人欣賞你的衝勁，也有人覺得你不看場合。你可能已經在不知情的狀況下得罪過人，或是被歸到某一個陣營。',
+  risk:'力氣用在錯的對象或錯的時機上，效果會打折，嚴重時還會倒扣。常見的狀況是找了沒有決定權的人談，在局勢未明時押了其中一邊，或是越過了某個應該先知會的人。行動力越強，方向偏掉時付出的代價越高。',
+  out:['每次重要行動之前，先回答三個問題：這件事誰決定、誰會受影響、誰能讓它停下來。答不出來就先去問。','畫一張自己工作周邊的權力地圖，請一位資深同事幫你看哪裡畫錯。','重大表態前先等一天，利用這一天私下聽兩個人的看法。']},
+ strat:{n:'策略區',c:'看懂軸偏高 × 出手軸偏高',
+  look:'你看得懂場域，也能在適當的時機用適當的方式行動。你的提案通常事前就鋪好路，遇到阻力時知道該找誰、該怎麼談。',
+  others:'多數人認為你成熟、好合作、辦得成事。少數人可能覺得你太會做人，對你的真實想法有所保留。',
+  risk:'能力越強，越需要留意用在哪裡。技巧純熟之後，說服別人變得容易，你需要更嚴格地檢查自己的動機。另一個風險是高估，這個象限也是自評最容易偏高的位置。',
+  out:['每個重要動作出手前，問自己兩件事：對方如果知道我這樣安排，會不會覺得被欺騙？這件事成了以後，是不是只有我得利？','請一位敢說真話的同事用同一份題目評你，比對兩份分數。','開始帶人，把你怎麼讀局、怎麼鋪路的過程講給後輩聽，講得出來才算真的懂。']}};
 
-  function renderQuestion() {
-    const number = index + 1;
-    const part = partFor(number);
-    count.textContent = `${String(number).padStart(2, '0')} / ${data.questions.length}`;
-    progress.style.width = `${(index / data.questions.length) * 100}%`;
-    dimension.textContent = `${part.short}｜${part.sub}`;
-    question.replaceChildren(...questionLines(data.questions[index]).map((line) => {
-      const span = document.createElement('span');
-      span.className = 'quiz-question__line';
-      span.textContent = line;
-      return span;
-    }));
-    options.innerHTML = '';
-    for (let value = 1; value <= 5; value += 1) {
-      const button = document.createElement('button');
-      button.type = 'button';
-      button.className = 'scale-option';
-      button.textContent = String(value);
-      button.setAttribute('aria-label', `第 ${number} 題，給 ${value} 分`);
-      button.addEventListener('click', () => choose(value));
-      options.appendChild(button);
-    }
-    back.style.visibility = index === 0 ? 'hidden' : 'visible';
-    shell.focus({ preventScroll: true });
-  }
+// 第二輪擴充的解析內容
+const ST_X=[
+ {signs:['會議結束後，你常覺得最後的結論和自己聽到的討論不太一樣。','同事升遷或調動的消息，你多半是看到公告才知道。','你提過的建議被擱置，過一陣子由別人提出卻通過了。','你很少想過主管的主管在意什麼。'],
+  myth:'這個階段最常見的想法是「我不想碰政治，把事情做好就好」。專業確實是一切的基礎，這個想法並沒有錯。只是組織裡的資源和機會要經過人來分配，看不懂分配怎麼進行，專業就少了被看見的管道。看懂場域和玩弄手段是兩回事，前者只是讓你的努力放在對的位置。',
+  ask:['最近一次讓我意外的人事或決策是什麼？有誰比我早知道？','我的主管今年最大的壓力來自哪裡？','如果我明天離職，誰會覺得不方便？誰根本不會注意到？'],
+  t:['這一週：挑一場例行會議，會後寫下誰的發言讓討論轉向。','這一個月：約一位資深同事吃飯，請他說說這個組織「實際上」怎麼運作。','這半年：累積二十則觀察紀錄，從中整理出三條你原本不知道的規則。']},
+ {signs:['你開始注意到誰和誰一起吃飯、誰的意見特別容易被採納。','會後你會反覆回想某個人說的某句話。','你對某些同事的熱情多了一分保留。','你看得出問題，卻常常想「還是先不要說比較好」。'],
+  myth:'這個階段容易出現兩種相反的想法。一種是「原來到處都是算計」，於是對人失去信任；另一種是「我看懂了，所以我已經會了」。前者把結構問題看成人品問題，後者把理解當成能力。看懂只是起點，要經過一次次小規模的驗證，判讀才會變得可靠。',
+  ask:['我最近一次的判讀，後來有沒有被事實證明？','我有沒有把某個人的行為歸因到人品，而忽略了他的位置和壓力？','有哪一件事我看出來了卻沒有任何動作？當時擔心的是什麼？'],
+  t:['這一週：選一個你的判讀，用一個開放式問題去向當事人求證。','這一個月：完成一次有預測、有觀察、有結論的小實驗。','這半年：把準確和失準的判讀各列出五則，找出自己容易看錯的類型。']},
+ {signs:['你的提案在正式會議上很少遇到意外的反對。','其他部門的人遇到事情會先來問你的看法。','你知道某些話該由誰來說比較合適。','你已經很久沒有因為說錯話或找錯人而後悔。'],
+  myth:'這個階段常見的想法是「我已經懂得怎麼在這裡生存了」。順暢確實代表能力，卻也代表你已經很適應現有的規則，適應到看不見它的問題。另一個容易忽略的地方是，你的順暢有一部分來自現在的主管和現在的人際網絡，換一個環境，地圖要重畫。',
+  ask:['最近一年，我有沒有為了一件對的事，承擔過政治上的風險？','我有沒有因為「這樣比較好做事」，而對某件不合理的事保持沉默？','如果現在的主管離開，我的位置還穩不穩？'],
+  t:['這一週：找出一件你為了省事而沒有表態的事，重新想一次該不該說。','這一個月：替一位能力好但能見度低的同事製造一次被看見的機會。','這半年：在直屬主管以外，再建立兩條能替你說話的關係。']},
+ {signs:['別人在表態之前會先觀察你的態度。','你不在場的會議，結論也常常符合你的想法。','很少有人當面對你說不同的意見。','新的制度或做法推出前，會有人先來問你。'],
+  myth:'這個階段常見的想法是「大家都認同我的做法」。當你的影響力夠大，別人的認同裡有多少是真心、多少是順從，已經很難分辨。還有一種想法是「事情只要經過我就會順利」，這句話換個角度看，代表組織少了你就運作不順，這對組織是風險，對你也是負擔。',
+  ask:['最近三個月，有誰當面反對過我？我當時的反應是什麼？','有哪些事只有我出面才辦得成？那是能力，還是制度的缺口？','我訂下的規則，對沒有關係、沒有資歷的人公不公平？'],
+  t:['這一週：找一位職位比你低、說話直接的同事，問他最近哪個決定讓大家私下有意見。','這一個月：挑一件只有你出面才辦得成的事，把做法寫成流程交出去。','這半年：推動一項讓資訊更透明的改變，例如公開某類決策的依據。']}];
+const QD_X={
+ blind:{strong:'你沒有包袱，也沒有被貼上派系的標籤，各方對你的戒心都低。只要開始觀察，你能聽到的真話往往比別人多。你的專業投入也是日後所有政治資本的底氣。',
+  cas:'模擬個案：資深工程師品睿進公司六年，技術評價很好。部門改組時，他負責的模組被劃給另一個團隊，他是在全員信裡才知道。事後他才聽說，改組方向三個月前就在主管的午餐桌上談過，有兩位同事當時就去表達了意願。',
+  avoid:['不要一口氣改變作風，突然變得很積極，會讓人摸不清你的意圖。','不要急著找靠山或選邊，地圖還沒看清楚之前，選到的多半是離你最近的人，未必是合適的人。','不要因為覺得組織不公平就全盤否定，先弄懂它怎麼運作。']},
+ watch:{strong:'你的判讀能力是四個象限裡最稀有的資產。許多人願意行動卻看不懂局，你已經有了地圖，只差把它用出來。你也不容易犯大錯，別人對你的信任感高。',
+  cas:'模擬個案：人資專員怡安早就看出新的績效制度會讓業務部反彈，也知道該先找哪位業務主管溝通。她在 LINE 上和要好的同事分析得很清楚，會議上卻沒有開口。制度上路後果然受阻，主管事後問：「妳當時怎麼不說？」',
+  avoid:['不要再用「時機還沒到」當作固定的理由，替每一次等待設一個期限。','不要只在私下分析，分析得再準，沒有進到決策者耳裡就不會算在你身上。','不要等到有十足把握才行動，先從失敗了也無妨的小事開始。']},
+ rash:{strong:'你有多數人缺少的行動力和勇氣，願意為事情承擔風險。組織需要有人把事情往前推，只要方向對了，你會是最有推進力的人。',
+  cas:'模擬個案：行銷副理柏翰想到一個跨部門的促銷方案，隔天就在主管會議上提出，還點名需要通路部配合。通路部主管當場沒有表示意見，會後卻向上反映「事前完全不知情」。方案本身不差，最後卻因為程序問題被擱下。',
+  avoid:['不要在正式場合讓任何關鍵人物第一次聽到你的提案。','不要把別人的沉默當成同意。','不要在兩邊意見不合時急著表明立場，先弄清楚雙方各自在意什麼。']},
+ strat:{strong:'你同時具備判讀和行動兩種能力，能把事情做成，也能替身邊的人擋掉不必要的風險。組織裡這樣的人不多，你有條件成為別人學習的對象。',
+  cas:'模擬個案：營運經理雅筑要推一套新流程，提案前先和三位會受影響的主管各談了一次，把他們的顧慮寫進方案，正式會議上十五分鐘就通過。半年後她發現，自己已經習慣事前把所有反對意見化解掉，會議上再也聽不到不同的聲音，有些問題因此沒有被提出來。',
+  avoid:['不要把所有討論都在會前解決，留一些空間讓不同意見在公開場合出現。','不要因為說服別人變得容易，就略過檢查自己動機的步驟。','不要把高分當成定論，請別人評一次再說。']}};
+const PT_X={
+ p1:{signs:['事後才發現自己答應了不該答應的事。','說出口的話被轉述到你沒有預期的地方。','會議上的發言引來你沒有料到的反應。'],
+  ask:['上一次我後悔說出口的話，是在什麼場合、對誰說的？','我手上有沒有哪件工作，責任在我、決定權卻不在我？','別人請我幫忙時，我有沒有給自己考慮的時間？']},
+ p2:{signs:['提案送出去之後才發現找錯了窗口。','某個決定出來，你不明白為什麼是這個結果。','你不確定同事私下怎麼看待你和誰比較親近。'],
+  ask:['我的工作最終由誰拍板？他做決定前會問誰？','這個組織裡有哪三件事，是新人一定會踩到的？','如果要把同事分成幾群，我會怎麼分？我自己在哪一群？']},
+ p3:{signs:['主管在考核時說不出你今年最大的貢獻。','跨部門的事，你總是最後一個被通知。','升遷名單公布時，你對結果感到意外。'],
+  ask:['我的主管知道我兩年後想做什麼嗎？','除了直屬主管，還有誰了解我的工作成果？','下一次有位置空出來的時間點，大概在什麼時候？']}};
+const AB_X=[
+ {cas:'模擬個案：企劃專員子晴在週會上報告完，副總說了一句「資料很完整」。她鬆了一口氣，回座位後卻發現沒有任何後續指示。兩週後她才知道，副總當時看了財務長一眼，財務長低頭沒有回應，這個案子其實在那一刻就停了。',
+  mis:'常見的誤解是把訊號判讀當成察言觀色、討好別人。判讀的目的是取得資訊，讓你知道一句話真正的意思，至於要不要配合，仍然由你決定。',
+  ask:['最近一次別人稱讚我，後來有沒有實際的支持跟上？','會議上誰的沉默最值得我去弄清楚原因？']},
+ {cas:'模擬個案：主管對承翰說「這個專案很關鍵，只有你做得來」，他很受鼓舞，接了下來。專案沒有明確的預算，也沒有說清楚誰有權調動其他部門的人。三個月後進度落後，檢討會上被點名的只有他一個人。',
+  mis:'常見的誤解是「拒絕會破壞關係」。實際上，先問清楚條件再答應，比事後做不到更能維持關係。多數的陷阱並非有人刻意設計，只是責任沒有說清楚，最後落在最好說話的人身上。',
+  ask:['我手上哪一件事，出了問題只有我會被問責？','上一次別人用稱讚開頭來交辦工作，後來的結果如何？']},
+ {cas:'模擬個案：家瑜在部門會議上當場指出主管方案裡的一個數字有誤，她說的是對的。主管點頭說會再確認，之後幾次討論卻沒有再找她。同事私下提醒她，那天主管的上級也在場。',
+  mis:'常見的誤解是把沉默等同於沒有主見，或把直言等同於誠實。同樣一句話，換個時間、換個場合、換成提問的方式，對方接受的程度會完全不同。選擇時機是在替你的意見爭取被聽見的機會。',
+  ask:['我最近一次當場提出的不同意見，如果改在會後私下說，結果會不會不同？','有哪句話我一直沒說，其實現在已經是合適的時機？']},
+ {cas:'模擬個案：冠宇從外商轉到本土企業，照著流程把採購申請直接送到財務部。文件被退了回來，理由是格式不符。後來他才知道，這裡的慣例是先口頭向對方主管打過招呼，文件才會順利往下走。',
+  mis:'常見的誤解是認為潛規則都是陋習。有些慣例確實該改，也有不少是為了解決制度沒有處理到的問題才出現。先弄懂它在解決什麼，再決定怎麼面對，會比一開始就對抗來得有效。',
+  ask:['我最近一次「照規定做卻行不通」的經驗是什麼？當時少做了哪一步？','這個組織裡有哪件事，大家都知道卻沒有人會寫下來？']},
+ {cas:'模擬個案：專案經理思妤花了三週說服掛名的專案負責人，對方也表示支持。提案送到經營會議卻沒有通過，因為真正影響決定的是一位沒有列在專案名單上的資深顧問，而她從來沒有和他談過。',
+  mis:'常見的誤解是認為畫權力地圖是為了攀附有權的人。地圖的用途是讓你知道行動的順序，哪些人要先知會、哪些人的顧慮要先處理。不畫地圖的人並沒有比較清高，只是把成敗交給運氣。',
+  ask:['我目前推動的事，誰有能力讓它停下來？我和他談過了嗎？','最近一個讓我意外的決定，真正起作用的是誰的意見？']},
+ {cas:'模擬個案：新進主管俊傑到職後，常和同樣從前公司過來的兩位同事一起午餐。他覺得只是聊得來，三個月後卻發現，原有團隊的成員開會時對他特別客氣，重要的消息也不太主動告訴他。',
+  mis:'常見的誤解是「我不選邊，所以派系和我無關」。別人會依照你和誰走得近來歸類你，這件事不需要你同意。能做的是清楚自己被歸在哪裡，並且刻意維持和不同群體的往來。',
+  ask:['別人會用哪三個人來形容「我這一掛」？','我有多久沒有和平常少往來的那群人好好聊過？']},
+ {cas:'模擬個案：業務主任佩珊的客戶出了狀況，她花了兩天自己處理好才向主管報告。主管卻很不高興，因為客戶早就打電話給總經理，總經理來問的時候，他完全答不上來。',
+  mis:'常見的誤解是把向上管理當成逢迎。它處理的是資訊和期待：讓主管在需要的時候掌握狀況，知道可以把什麼交給你，也知道你想往哪裡去。主管不清楚你的成果，多半是因為沒有人告訴他。',
+  ask:['我的主管現在說得出我這一季最重要的成果嗎？','最近一次的壞消息，主管是從我這裡先知道的嗎？']},
+ {cas:'模擬個案：研發部的明哲和品保部合作改善良率，成果很好。季報上這項成果被列在品保部名下，因為報告是對方寫的。他覺得不公平，卻也想起合作開始時，兩邊從來沒有談過成果怎麼呈現。',
+  mis:'常見的誤解是認為同儕之間只要專業互相尊重就夠了。同儕既是合作的對象，也是資源和機會的競爭者，兩種關係同時存在。把分工和成果歸屬事先談清楚，是保護合作關係的做法。',
+  ask:['其他部門有誰欠我一個人情？我又欠了誰？','我手上的跨部門合作，成果最後會寫在誰的報告裡？']},
+ {cas:'模擬個案：資深專員淑芬連續三年考績優等，一直等著主管提拔。副理的位置空出來時，升上去的是年資比她淺的同事。主管後來說：「我不知道妳想帶人，妳從來沒有提過。」',
+  mis:'常見的誤解是「主動爭取顯得有心機，好的人才自然會被看見」。升遷的決定通常由好幾個人討論，他們只能從聽過的名字裡挑選。讓該知道的人知道你的意願和成果，是讓制度有機會選到你。',
+  ask:['決定我能不能升遷的那幾個人，最近一次聽到我的名字是什麼事？','我有沒有明確告訴過主管，我想要的下一個位置是什麼？']}];
+const COMBO={
+ HHH:['三項均衡發展','三項能力都過了判讀線，代表你守得住、看得懂，也知道怎麼往前。接下來的重點從補弱項轉為精進，看九項能力裡最低的兩項，並且用他人的評分來校正自己的判斷。'],
+ LLL:['三項都有空間','三項能力都還沒過判讀線。先不用著急，這代表每一步的進步都會很明顯。照順序來：先把個人職能補起來，再看組織認知，最後才是晉升發展。一次只練一項，效果會比同時進行好。'],
+ HLL:['謹慎的專業者','你不容易出錯，說話也有分寸，卻對場域的結構和往上的路徑掌握不多。你很安全，但很少有人想到要拉你上去。下一步是把視線從自己的工作移到整個組織，先畫出權力地圖。'],
+ LHL:['看得懂局的旁觀者','誰和誰是什麼關係、事情實際上怎麼決定，你都清楚，自己卻常在互動中吃虧，位置也沒有往前。你缺的是把理解用在自己身上：先補防守，再練習爭取。'],
+ LLH:['衝刺型','你敢要、敢爭取，和主管的關係也經營得不錯，日常防守和對場域的理解卻比較薄弱。這種組合升得快，風險也高，容易押錯人或在小地方失分。先放慢腳步，把地圖和防守補上。'],
+ HHL:['根基穩固，位置未動','你守得住，也看得懂，職位卻沒有相應的變化。你可能把原因歸給運氣或時機，實際上多半是沒有讓該知道的人知道你想要什麼。這是三項裡最容易補的一項，從一次和主管的發展對話開始。'],
+ HLH:['會經營關係，地圖待補','你個人互動得體，也懂得經營主管和同儕，對組織深層的規則和分群卻掌握不足。目前的順利有一部分建立在現有的人際關係上，一旦組織調整就容易失靈。補上組織認知，位置才站得久。'],
+ LHH:['懂局也會爭取，防守有缺口','你看得懂場域，也知道怎麼往上走，卻在日常的言行和界線上容易失分。位置越高，一句說錯的話、一件接錯的事，代價就越大。回頭把個人職能補起來，前面累積的才守得住。']};
 
-  function choose(value) {
-    answers[index] = value;
-    if (index < data.questions.length - 1) {
-      index += 1;
-      renderQuestion();
-    } else {
-      finish();
-    }
-  }
+const KEY='pq50-v2';
+let state={a:{}};
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function save(){try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){}}
+function load(){try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.a&&!Array.isArray(s.a)&&typeof s.a==='object'&&Object.entries(s.a).every(([k,v])=>/^(?:[0-9]|[1-4][0-9])$/.test(k)&&Number.isInteger(v)&&v>=1&&v<=5))return s}catch(e){}return null}
 
-  function finish() {
-    const see = average(data.seeItems);
-    const act = average(data.actItems);
-    const highSee = see >= data.highThreshold;
-    const highAct = act >= data.highThreshold;
-    const key = highSee ? (highAct ? 'strat' : 'watch') : (highAct ? 'rash' : 'blind');
-    const quadrant = data.quadrants[key];
+// 固定的打亂順序：每個人看到的題序相同，題號才能對照
+const ORDER=(()=>{let t=20261231;const rnd=()=>{t+=0x6D2B79F5;let x=Math.imul(t^t>>>15,1|t);x^=x+Math.imul(x^x>>>7,61|x);return((x^x>>>14)>>>0)/4294967296};
+ const a=Q.map((_,i)=>i);for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a})();
+const POS=[];ORDER.forEach((id,p)=>POS[id]=p+1);
 
-    const scores = data.parts.map((part) => {
-      const items = [];
-      for (let number = part.from; number <= part.to; number += 1) items.push(number);
-      return { part, value: average(items) };
-    });
-    const weakest = [...scores].sort((a, b) => a.value - b.value)[0];
-    const advice = data.advice[weakest.part.key];
+function build(){
+ let h='<section class="part">';
+ ORDER.forEach((id,p)=>{
+  h+=`<fieldset class="q" id="f${id}"><legend><span class="n num">${p+1}</span><span>${esc(Q[id][0])}</span></legend><div class="scale"><span class="pq-end">不符合</span>`;
+  for(let v=1;v<=5;v++)h+=`<label><input type="radio" name="q${id}" id="q${id}_${v}" value="${v}"${state.a[id]==v?' checked':''}><span>${v}</span></label>`;
+  h+=`<span class="pq-end">符合</span></div></fieldset>`;
+ });
+ $('quiz').innerHTML=h+'</section>';
+}
+const val=id=>Q[id][3]?6-state.a[id]:state.a[id];
+function avg(ids){let s=0;for(const i of ids)s+=val(i);return s/ids.length}
+const ALL=Q.map((_,i)=>i);
+function cls(v){return v<3?'lo':v<3.5?'md':''}
+function tag(v){return v<3?'<span class="pq-pill lo">偏低</span>':v<3.5?'<span class="pq-pill md">灰色帶</span>':'<span class="pq-pill">偏高</span>'}
+function row(lab,v,min){return `<div class="row ${cls(v)}${min?' min':''}"><span class="lab">${lab}</span><span class="t"><i style="width:${(v-1)/4*100}%"></i></span><span class="v num">${v.toFixed(2)}</span><span>${tag(v)}</span></div>`}
+const ul=a=>'<ul>'+a.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+const ol=a=>'<ol>'+a.map(x=>`<li>${x}</li>`).join('')+'</ol>';
 
-    shell.querySelector('[data-result-score]').textContent = `看懂軸 ${format(see)}　／　出手軸 ${format(act)}`;
-    shell.querySelector('[data-result-name]').textContent = quadrant.name;
-    shell.querySelector('[data-result-coord]').textContent = quadrant.coord;
-    shell.querySelector('[data-result-description]').textContent = quadrant.description;
-    shell.querySelectorAll('[data-quadrant]').forEach((cell) => cell.classList.toggle('is-active', cell.dataset.quadrant === key));
+function score(){
+ const total=ALL.reduce((s,i)=>s+val(i),0);
+ const S=avg(ALL.filter(i=>Q[i][2]==='看')),A=avg(ALL.filter(i=>Q[i][2]==='出'));
+ const abil=ABIL.map((a,c)=>({...a,c,v:avg(ALL.filter(i=>Q[i][1]===c))}));
+ const parts=PARTS.map(p=>({...p,v:avg(ALL.filter(i=>p.c.includes(Q[i][1])))}));
+ const stage=STAGES.find(s=>total<s.max);
+ const qk=S>=3.5?(A>=3.5?'strat':'watch'):(A>=3.5?'rash':'blind');
+ const lows=ALL.filter(i=>val(i)<=2).sort((a,b)=>POS[a]-POS[b]);
+ return {total,S,A,abil,parts,stage,qk,lows};
+}
+function quadSvg(S,A){
+ const x=30+(S-1)/4*250,y=280-(A-1)/4*250,tx=30+2.5/4*250,ty=280-2.5/4*250;
+ return `<svg viewBox="0 0 300 310" role="img" aria-label="能力圖譜：看懂軸 ${S.toFixed(2)}，出手軸 ${A.toFixed(2)}">
+ <rect x="30" y="30" width="250" height="250" fill="var(--card)" stroke="var(--line)"/>
+ <rect x="${tx}" y="30" width="${280-tx}" height="${ty-30}" fill="var(--green-soft)"/>
+ <line x1="${tx}" y1="30" x2="${tx}" y2="280" stroke="var(--ink)" stroke-dasharray="4 3"/>
+ <line x1="30" y1="${ty}" x2="280" y2="${ty}" stroke="var(--ink)" stroke-dasharray="4 3"/>
+ <g font-size="13" fill="var(--muted)" font-family="var(--body)" text-anchor="middle">
+ <text x="${(30+tx)/2}" y="${(30+ty)/2+4}">莽動帶</text><text x="${(tx+280)/2}" y="${(30+ty)/2+4}" fill="var(--green-deep)">策略區</text>
+ <text x="${(30+tx)/2}" y="${(ty+280)/2+4}">政治盲區</text><text x="${(tx+280)/2}" y="${(ty+280)/2+4}">觀察者困境</text>
+ <text x="155" y="302">看懂軸　低 → 高</text><text x="14" y="155" transform="rotate(-90 14 155)">出手軸　低 → 高</text>
+ <text x="${tx}" y="24" font-size="11">3.5</text></g>
+ <circle cx="${x}" cy="${y}" r="9" fill="var(--ink)" stroke="var(--card)" stroke-width="3"/></svg>`;
+}
+const WAIT='五十題都答完之後，這裡會顯示總分與階段、能力圖譜定位、三大能力、九項能力的細部解析，以及行動方案建議。';
+let lastText='';
+function render(){
+ const done=Object.keys(state.a).length;
+ $('fill').style.width=done/50*100+'%';
+ $('cnt').textContent=`已答 ${done} / 50`;
+ $('next').hidden=done===50;
+ if(done<50){$('out').innerHTML='';$('wait').hidden=false;$('copy').hidden=true;
+  $('wait').textContent=(done>0?`還有 ${50-done} 題沒答。`:'')+WAIT;return}
+ document.querySelectorAll('.q.miss').forEach(e=>e.classList.remove('miss'));
+ const r=score(),q=QUADS[r.qk],st=r.stage,gap=r.S-r.A;
+ const sx=ST_X[STAGES.indexOf(st)],qx=QD_X[r.qk];
+ const cb=COMBO[r.parts.map(p=>p.v>=3.5?'H':'L').join('')];
+ const gapTxt=gap>=0.5
+  ?'你的看懂軸比出手軸高出 0.5 以上，屬於觀察者傾向。你理解的比你做的多，成長的空間在出手這一邊。就算兩軸都過了 3.5，這個落差仍然值得處理，因為看懂的東西沒有轉成行動，在組織裡就不會留下痕跡。建議優先看下方九項能力裡，屬於行動面的練習。'
+  :gap<=-0.5
+  ?'你的出手軸比看懂軸高出 0.5 以上，屬於莽動傾向。你的動作跑在判讀前面，做得多但不一定做在點上。行動力是難得的本錢，只要把看懂軸補上來，同樣的力氣會有更好的效果。建議在每一次重要行動之前，多留一段觀察和詢問的時間。'
+  :'你的兩軸差距不到 0.5，理解和行動的步調大致一致。接下來不需要特別偏重哪一軸，依照下方九項能力裡分數最低的幾項去補即可。';
+ const grey=(cls(r.S)==='md'||cls(r.A)==='md')?'你有一軸落在 3.0 到 3.4 的灰色帶，定位象限時先把它當成偏低。寧可把自己看弱一點，也不要因為差 0.1 分就認定自己已經在策略區。':'';
+ const pmin=r.parts.reduce((m,p)=>p.v<m.v?p:m);
+ const first=(r.parts[0].v<3&&pmin.k!=='p1')?r.parts[0]:pmin;
+ const ab=[...r.abil].sort((a,b)=>a.v-b.v),low3=ab.slice(0,3);
+ let h=`<div class="blk"><h3>一、總分與階段</h3><div class="pq-stage"><div class="big num">${r.total}<small> / 250</small></div><div><div class="nm">${st.n}</div><p>總平均 ${(r.total/50).toFixed(2)} 分。</p></div></div>
+ <div class="card"><p><span class="k">你現在的樣子　</span>${st.now}</p><p><span class="k">常見的處境　</span>${st.scene}</p><p><span class="k">這個階段的風險　</span>${st.risk}</p><p><span class="k">往下一步走　</span>${st.next}</p></div>
+ <div class="card"><p><span class="k">這個階段常見的訊號</span></p>${ul(sx.signs)}<p><span class="k">容易有的想法　</span>${sx.myth}</p><p><span class="k">可以問自己的三個問題</span></p>${ol(sx.ask)}</div>
+ ${r.total/50>=4.5?'<p class="note">你的總平均在 4.5 以上。自評容易高估，建議請一位信任、也敢對你說真話的同事，用同樣五十題評你一次，分數差最多的題目才是真正的盲點。</p>':''}</div>
 
-    const bars = shell.querySelector('[data-result-bars]');
-    bars.innerHTML = scores.map((score) => `
-      <div class="ability-bar${score.part.key === weakest.part.key ? ' is-weakest' : ''}">
-        <span>${score.part.short}</span>
-        <span class="bar-track"><i style="width:${(score.value / 5) * 100}%"></i></span>
-        <strong>${format(score.value)}</strong>
-      </div>`).join('');
-    shell.querySelector('[data-advice-title]').textContent = `最低分　${weakest.part.short}　→　${advice.title}`;
-    shell.querySelector('[data-advice-text]').textContent = advice.text;
+ <div class="blk"><h3>二、能力圖譜定位</h3><div class="quad">${quadSvg(r.S,r.A)}<div class="txt"><p><b>${q.n}</b>（${q.c}）</p><div class="rows">${row('看懂軸（看見＋讀懂）',r.S)}${row('出手軸（站位＋出手）',r.A)}</div><p class="note">看懂軸量的是你對訊號、規則和人際結構的理解；出手軸量的是你實際採取的動作。平均 3.5 以上算偏高。</p></div></div>
+ <div class="card"><p><span class="k">這一型的特徵　</span>${q.look}</p><p><span class="k">別人眼中的你　</span>${q.others}</p><p><span class="k">需要留意的風險　</span>${q.risk}</p><p><span class="k">你的優勢　</span>${qx.strong}</p><p><span class="k">怎麼${r.qk==='strat'?'留在策略區':'往策略區移動'}</span></p>${ol(q.out)}<p><span class="k">先不要做的事</span></p>${ul(qx.avoid)}</div>
+ <div class="card"><p>${qx.cas}</p></div>
+ <div class="adv"><p><b>兩軸的落差　</b>${gapTxt}</p>${grey?`<p>${grey}</p>`:''}</div></div>
 
-    lastResult = `我的職場政治敏感度落在「${quadrant.name}」（${quadrant.coord}）。\n看懂軸 ${format(see)}／出手軸 ${format(act)}，最該補的是${weakest.part.short}。\n\n《職場政治學》線上量表：${location.href}`;
-    count.textContent = '完成';
-    progress.style.width = '100%';
-    dimension.textContent = '結果';
-    stage.classList.add('is-hidden');
-    result.classList.add('is-active');
-    result.focus({ preventScroll: true });
-  }
+ <div class="blk"><h3>三、三大能力</h3><div class="rows">${r.parts.map(p=>row(p.s,p.v,p.k===pmin.k)).join('')}</div>
+ ${r.parts.map(p=>`<div class="card ${cls(p.v)||'hi'}"><h4>${p.s} ${tag(p.v)}<span class="num">${p.v.toFixed(2)}</span></h4><p>${p.what}</p><p><span class="k">你的分數在說　</span>${p.v<3.5?p.low:p.high}</p><p><span class="k">日常裡的徵兆</span></p>${ul(PT_X[p.k].signs)}<p><span class="k">可以怎麼做　</span>${p.act}</p><p><span class="k">自我檢核</span></p>${ol(PT_X[p.k].ask)}</div>`).join('')}
+ <div class="card"><h4>你的組合：${cb[0]}</h4><p>${cb[1]}</p></div>
+ <div class="adv"><p><b>建議先從「${first.s}」開始。</b>${first.act}</p>${first.k!==pmin.k?`<p>你分數最低的是「${pmin.s}」，但個人職能還低於 3.0。防守有缺口的人往上爭取，風險比收穫大，所以順序上先補個人職能。</p>`:'<p>三項能力有先後順序：個人職能是地基，組織認知是地圖，晉升發展是移動。前一項還低於 3.0 時，先補前一項。</p>'}</div></div>
 
-  function restart() {
-    index = 0;
-    answers = new Array(data.questions.length).fill(null);
-    stage.classList.remove('is-hidden');
-    result.classList.remove('is-active');
-    renderQuestion();
-  }
+ <div class="blk"><h3>四、九項能力細部解析</h3><div class="rows">${r.abil.map(a=>row(a.n,a.v,low3.some(x=>x.c===a.c))).join('')}</div>
+ <p class="note">直條上的深色線是 3.5 判讀線。下方依分數由低到高排列，最低的三項是你這半年的練習重點。</p>
+ ${ab.map((a,i)=>`<div class="card ${cls(a.v)||'hi'}"><h4>${i<3?'練習重點 '+(i+1)+'｜':''}${a.n} ${tag(a.v)}<span class="num">${a.v.toFixed(2)}</span></h4><p><span class="k">這項能力在量什麼　</span>${a.what}</p><p><span class="k">你的分數在說　</span>${a.v<3.5?a.low:a.high}</p><p><span class="k">偏低與偏高的差別　</span>${a.v<3.5?'分數偏高的人通常是這樣：'+a.high:'分數偏低的人通常是這樣：'+a.low}</p><p>${AB_X[a.c].cas}</p><p><span class="k">常見的誤解　</span>${AB_X[a.c].mis}</p><p><span class="k">練習方法</span></p>${ol(a.tip)}<p><span class="k">自我檢核</span></p>${ol(AB_X[a.c].ask)}</div>`).join('')}</div>
 
-  async function copyResult() {
-    if (!lastResult) return;
-    try {
-      await navigator.clipboard.writeText(lastResult);
-      share.textContent = '已複製結果';
-    } catch {
-      const textarea = document.createElement('textarea');
-      textarea.value = lastResult;
-      textarea.style.position = 'fixed';
-      textarea.style.left = '-9999px';
-      document.body.appendChild(textarea);
-      textarea.select();
-      document.execCommand('copy');
-      textarea.remove();
-      share.textContent = '已複製結果';
-    }
-    setTimeout(() => { share.textContent = '複製我的結果'; }, 1800);
-  }
+ <div class="blk"><h3>五、需要留意的單題</h3>${r.lows.length?`<p>下面這 ${r.lows.length} 題，是你的作答在這份量表裡得分最低的題目，比任何平均分都更直接地指出盲點。每一題都值得想一想：最近一次遇到這個情境時，你實際上怎麼做，結果如何。</p><ul class="lowlist">`+r.lows.map(i=>`<li><b class="num">第 ${POS[i]} 題</b><span>${esc(Q[i][0])}<br><span class="note">你答 ${state.a[i]} 分${Q[i][3]?'。這一題的符合程度越高，代表在「'+ABIL[Q[i][1]].n+'」上越需要留意':'。對應能力：'+ABIL[Q[i][1]].n}。</span></span></li>`).join('')+'</ul>':'<p>沒有任何一題落在最低的兩級。這可能代表你的能力相當均衡，也可能是自評偏高，建議請一位同事用同一份題目評你一次。</p>'}</div>
 
-  back.addEventListener('click', () => { if (index > 0) { index -= 1; renderQuestion(); } });
-  reset.addEventListener('click', restart);
-  share.addEventListener('click', copyResult);
-  again.addEventListener('click', restart);
-  renderQuestion();
+ <div class="blk"><h3>六、行動方案建議</h3><div class="adv"><p><b>你在「${st.n}」階段，接下來半年先做這三件事：</b></p>${ol(st.act)}</div>
+ <div class="card"><p><span class="k">三個時間尺度</span></p>${ul(sx.t)}</div>
+ <div class="card"><p><span class="k">搭配三項練習重點　</span>${low3.map(a=>a.n).join('、')}。上面每一項都列了練習方法，一次只挑一項開始，做滿一個月再加下一項，同時做三項通常哪一項都做不久。</p><p><span class="k">每週十五分鐘回顧　</span>不論在哪個階段都適用。每週固定留十五分鐘，問自己三個問題：這一週哪場會議的訊號我漏了？哪一句話我說早了，或說晚了？哪個位置我該站，卻站遠了？寫下來，下週再對一次。</p><p><span class="k">半年後重測　</span>把今天的分數和日期記下來，半年後、一年後各再做一次。要看的是哪幾項能力動了、哪幾項沒動，單次分數的高低沒有那麼重要。</p></div></div>
+
+ <div class="blk"><h3>七、讀分數時的提醒</h3><div class="card"><p><span class="k">自評會有落差　</span>政治敏感度偏低的人，往往也看不見自己的偏低；敏感度高的人，有時反而對自己比較嚴格。分數適合拿來和半年前的自己比較，不適合和別人比。</p><p><span class="k">高分不等於正當　</span>這份量表量的是看懂與出手的能力，量不到你把能力用在哪裡。出手之前，仍然要問自己：對方知道了會不會覺得被欺騙？這件事是不是只有我得利？</p><p><span class="k">題目沒有絕對的對錯　</span>有些題目描述的做法，例如當場說出想法、先把事情處理好再報告，在某些組織裡是受歡迎的。量表反映的是一般情況下的政治風險，請對照你所在的環境來判讀。</p><p><span class="k">級距只是參考線　</span>四個階段的分數級距是依平均分切出來的，沒有經過大樣本常模檢驗，落在邊界附近時，兩個階段的描述都值得讀一讀。</p></div></div>`;
+ $('out').innerHTML=h;$('wait').hidden=true;$('copy').hidden=false;
+ lastText=`職場政治敏感度自我評估量表\n總分 ${r.total}／250（${st.n}）\n看懂軸 ${r.S.toFixed(2)}｜出手軸 ${r.A.toFixed(2)}｜象限：${q.n}\n`+r.parts.map(p=>`${p.s} ${p.v.toFixed(2)}`).join('｜')+'\n'+r.abil.map(a=>`${a.n} ${a.v.toFixed(2)}`).join('\n')+`\n練習重點：${low3.map(a=>a.n).join('、')}`;
+}
+function start(d){
+ const s=(d&&d.a&&Object.keys(d.a).length)?d:load();
+ if(s)state=s;
+ build();render();
+ $('quiz').addEventListener('change',e=>{const m=/^q(\d+)$/.exec(e.target.name||'');if(!m)return;state.a[m[1]]=+e.target.value;$('f'+m[1]).classList.remove('miss');save();render()});
+ $('next').addEventListener('click',()=>{for(const id of ORDER)if(!state.a[id]){const f=$('f'+id);f.classList.add('miss');f.scrollIntoView({block:'center'});$('q'+id+'_3').focus({preventScroll:true});break}});
+ $('copy').addEventListener('click',async()=>{const b=$('copy');try{await navigator.clipboard.writeText(lastText);b.textContent='已複製'}catch(e){b.textContent='無法複製，請手動選取'}setTimeout(()=>b.textContent='複製結果文字',1800)});
+ let armed=false;
+ $('reset').addEventListener('click',()=>{const b=$('reset');if(!armed){armed=true;b.textContent='再按一次，確定清除全部作答';setTimeout(()=>{armed=false;b.textContent='清除作答，重新開始'},4000);return}
+  armed=false;b.textContent='清除作答，重新開始';state={a:{}};save();build();render();scrollTo(0,0)});
+}
+const mast=document.querySelector('.mast');
+if(mast){
+ const syncHeight=()=>$('main-content').style.setProperty('--mast-height',mast.offsetHeight+'px');
+ syncHeight();
+ if(window.ResizeObserver)new ResizeObserver(syncHeight).observe(mast);
+ else window.addEventListener('resize',syncHeight);
+}
+start();
 })();
