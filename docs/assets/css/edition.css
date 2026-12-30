@@ -286,32 +286,15 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
 .hero .map-art g[stroke]{stroke:#d7b77a}
 .hero .map-art pattern path{stroke:#e1cfab;opacity:.36}
 .hero .book{width:min(59%,344px);box-shadow:12px 15px 0 -3px #e6dfd0,16px 18px 0 -3px #b7ad97,20px 40px 32px -8px #031a14ad,4px 26px 50px #041c156b;transform:translate(2%,-2%) rotateY(-14deg) rotateZ(6deg)}
-.feature-band{position:relative;background:#faf8f1;border-block:1px solid #cfc5ad}
-.feature-band .hero-av{display:flex;align-items:center;gap:clamp(20px,2.5vw,40px);width:min(86%,1200px);max-width:none;margin:auto;padding:18px 0}
-.feature-band .hv-head{width:auto;margin:0;flex:none}
-.feature-band .hv-items{flex:1;border-left:1px solid #cfc5ad;padding-left:clamp(20px,2.5vw,40px)}
-.feature-band .hv-slide:not([hidden]){display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center}
-.feature-band .hv-frame{grid-row:1/3;aspect-ratio:auto;overflow:visible;box-shadow:none;background:none}
-.feature-band .hv-frame .hv-play,.feature-band .hv-open{position:static;background:#193e34;border:0;box-shadow:none}
-.feature-band .hv-play:hover{background:#86632f}
-.feature-band .hv-frame .hv-art{display:none}
-.feature-band .hv-frame audio{position:static;width:min(22vw,270px)}
-.feature-band .hv-meta{margin:0}
-.feature-band .hv-slide strong{font-size:clamp(16px,1.38vw,20px)}
-.feature-band .hv-tools{margin:0;border:0;padding:0}
-.feature-band .hv-tools button{width:38px;height:38px;cursor:pointer}
-.feature-band .hv-dialog{width:fit-content;max-height:98dvh;position:fixed;inset:0;background:#0a221c;color:white;padding:0;margin:auto;border:0;border-radius:10px;box-shadow:0 16px 50px #0007}
+.home-feature .hv-dialog{width:fit-content;max-height:98dvh;position:fixed;inset:0;background:#0a221c;color:white;padding:0;margin:auto;border:0;border-radius:10px;box-shadow:0 16px 50px #0007}
 .hv-dialog::backdrop{background:#071711d9}
-.feature-band .hv-dialog button{display:block;margin-left:auto;color:white;padding:10px 16px;background:none;border:0;cursor:pointer}
-.feature-band .hv-dialog video{display:block;position:static;width:min(92vw,45vh);height:min(80vh,163vw,calc(100dvh - 88px));background:#000}
+.home-feature .hv-dialog button{display:block;margin-left:auto;color:white;padding:10px 16px;background:none;border:0;cursor:pointer}
+.home-feature .hv-dialog video{display:block;position:static;width:min(92vw,45vh);height:min(80vh,163vw,calc(100dvh - 88px));background:#000}
 @media(max-width:1000px){
- .hero .wrap,.hero.with-av .wrap,.feature-band .hero-av{width:91%}
+ .hero .wrap,.hero.with-av .wrap{width:91%}
  .hero .htext .label{font-size:12px;letter-spacing:.06em}
  .hero .htext p{font-size:15px}
  .hero .book{width:67%}
- .feature-band .hero-av{gap:16px}
- .feature-band .hv-items{padding-left:16px}
- .feature-band .hv-slide:not([hidden]){column-gap:12px}
 }
 @media(max-width:760px){
  .hero .wrap,.hero.with-av .wrap{grid-template-columns:100%;width:88%}
@@ -329,15 +312,39 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
  .hero .stage:before{left:50%;top:21%;transform:translateX(-50%);width:190vw;height:170%;background:radial-gradient(ellipse at 48% 15%,#416858,#11382f 51%)}
  .hero .map-art{width:120%;height:99%}
  .hero .book{width:min(58%,227px);transform:translate(-1%,-1%) rotateY(-14deg) rotateZ(6deg)}
- .feature-band .hero-av{display:grid;grid-template-columns:1fr auto;gap:10px 0;padding:10px 0 18px}
- .feature-band .hv-head{justify-self:start}
- .feature-band .hv-items{grid-area:2/1/3/3;padding:10px 0 0;border:0;border-top:1px solid #cfc5ad}
- .feature-band .hv-tools button{width:33px}
- .feature-band .hv-slide:has(audio):not([hidden]){display:flex;align-items:flex-start;flex-direction:column}
- .feature-band .hv-frame:has(audio),.feature-band .hv-frame audio{width:100%}
 }
 @media(max-width:365px){
  .hero .htext p{font-size:13px}
  .hero .htext .label:before,.hero .htext .label:after{width:12px}
  .hero .by{font-size:12px}
+}
+.home-about:has(.home-feature){padding-top:clamp(34px,4vw,60px);border-top:1px solid #cfc5ad}
+.home-feature{display:grid;grid-template-columns:clamp(215px,21vw,264px) minmax(0,1fr);align-items:center;gap:clamp(42px,6.4vw,92px)}
+.home-feature .hero-av{grid-area:auto;align-self:center;max-width:none;padding:0}
+.home-feature .hv-head{font-size:17px}
+.home-feature .hv-frame{width:100%;aspect-ratio:9/16;background:#eae5d8}
+.home-feature .hv-frame:has(.hv-art){background:#15372f}
+.home-feature .hv-frame>.hv-play{inset:0;width:100%;height:100%;border:none;border-radius:0;background:transparent;box-shadow:none;place-items:end;padding:12px}
+.home-feature .hv-play svg{width:46px;height:46px;border:1px solid #fff9dfd6;color:white;background:#153c33f2;box-shadow:0 3px 12px #142f2830;border-radius:50%;padding:10px}
+.home-feature .hv-play:hover svg{background:#805f2e}
+.home-feature .hv-play:focus-visible{outline:3px solid #b79a59;outline-offset:-4px}
+.home-feature .hv-meta{margin-top:14px}
+.home-feature .hv-slide strong{font-size:17px;line-height:1.55;min-height:3.1em}
+.home-feature .hv-tools button{min-width:38px;height:40px}
+.home-feature .home-about__questions{min-width:0}
+.home-feature .home-about__questions h2{font-size:clamp(36px,4.2vw,56px);line-height:1.35;margin:0}
+.home-feature .home-question-list{grid-template-columns:1fr;gap:0;counter-reset:question;margin-top:28px;border-bottom:1px solid #23453540}
+.home-feature .home-question{display:flex;align-items:baseline;gap:clamp(14px,2vw,28px);padding:clamp(17px,1.8vw,26px) 0;counter-increment:question}
+.home-feature .home-question:before{content:counter(question,decimal-leading-zero);font:italic 24px/1.4 Georgia,serif;color:#987743}
+.home-feature .home-question p{font-size:clamp(21px,2.18vw,30px);text-wrap:balance}
+.home-feature .home-about__closing{text-align:left;font-size:clamp(27px,2.6vw,36px);line-height:1.55;margin:30px 0 0;max-width:13.6em;text-wrap:wrap}
+@media(max-width:760px){
+ .home-feature{grid-template-columns:minmax(0,1fr);gap:36px}
+ .home-feature .hero-av{width:min(100%,290px);justify-self:center}
+ .home-feature .home-about__questions{width:min(94%,560px);margin:auto}
+ .home-feature .home-about__questions h2{font-size:clamp(30px,8.5vw,41px)}
+ .home-feature .home-question-list{margin-top:18px}
+ .home-feature .home-question p{font-size:clamp(19px,5vw,23px)}
+ .home-feature .home-question:before{font-size:19px}
+ .home-feature .home-about__closing{font-size:clamp(19px,5.9vw,29px);margin-top:22px}
 }

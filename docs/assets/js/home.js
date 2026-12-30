@@ -119,11 +119,19 @@
      close.textContent='關閉 ×';
      close.onclick=()=>box.close();
      player.before(box);
-     box.append(close,player);
-     box.onclose=()=>{player.pause();start()};
+     box.append(close);
+     player.controls=false;
+     box.onclose=()=>{
+       player.pause();
+       player.controls=false;
+       box.after(player);
+       start();
+     };
      button.hidden=false;
      button.onclick=()=>{
        clearTimeout(timer);
+       box.append(player);
+       player.controls=true;
        box.showModal();
        player.play().catch(()=>{});
      };
