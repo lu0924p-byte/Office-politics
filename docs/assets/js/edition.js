@@ -401,7 +401,8 @@ function mediaCard(x,i,dialog=false){
  const head='<div class="mx-stamp"><span>'+mediaLabels[kind]+'</span>'+E(x.tag)+(stamp?'　'+stamp:'')+'</div>';
  const author='<div class="mx-source">'+E(x.source)+'</div>';
  const title='<h2>'+(dialog?E(x.title):'<button type="button" data-detail="media/'+i+'">'+E(x.title)+'</button>')+'</h2>';
- const listen=!play&&window.speechSynthesis&&window.SpeechSynthesisUtterance?'<button type="button" class="mx-speak" aria-pressed="false">朗讀導讀</button><small role="status"></small>':'';
+ const clip=!play&&readingClip(x.link,x.body);
+ const listen=!play&&(clip||window.speechSynthesis&&window.SpeechSynthesisUtterance)?'<button type="button" class="mx-speak" '+(clip?'data-voice="'+clip+'" title="世安哥 AI 男聲・原速朗讀" ':'')+'aria-pressed="false">朗讀導讀</button><small role="status"></small>':'';
  const guide='<div class="mx-guide"><div class="mx-caption">本站導讀'+listen+'</div><div class="mx-body">'+paras(x.body).replace(/<p>【([^<>]+)】<\/p>/g,'<strong>$1</strong>')+'</div></div>';
  const original=src&&!full?'<details class="mx-original"><summary>'+(kind==='social'?'展開原貼文':'站內閱讀原文')+'</summary><div data-original="'+E(src)+'"></div></details>':'';
  const notes=x.scope?'<details class="mx-note"><summary>導讀說明</summary>'+lines(x.scope)+'</details>':'';
@@ -427,14 +428,63 @@ function mediaCard(x,i,dialog=false){
 function mediaDialog(x,i){
  return '<div class="dhead"><span>媒體推介　／　'+mediaLabels[mediaKind(x)]+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+mediaCard(x,i,true)+'</div>';
 }
+// Match both the source and the exact published copy. Edits use device speech.
+const voiceKeys=new Set([
+ "j8w8hz-5oy4q1",
+ "eunn8k-l49kna",
+ "erzhso-pdm9pc",
+ "70n6ab-dpg08x",
+ "r56lwj-l23ejl",
+ "dax2cl-1qeehrt",
+ "17sth2q-h1fev2",
+ "1fkc17q-h47r3o",
+ "splmup-vte4wt",
+ "tpmo51-6ozepn",
+ "1yxzovr-yglg6l",
+ "vwngja-27tzem",
+ "mx6dn8-bb7iq0",
+ "d45gnn-1q28hs1",
+ "1ysx592-1wcpxpq",
+ "eowy4q-ain7om",
+ "13enxq8-46mnhu",
+ "1xkmabj-uzhcer",
+ "16qut47-gxs1kh",
+ "8kuxjn-485zrx",
+ "17svnn0-1s7nq9w",
+ "171ibf5-1dc0jrn",
+ "15p091y-18wvtpw",
+ "mvt4kg-nuxb3m",
+ "lcn82n-19660k3",
+ "1al5szx-ed2xoz",
+ "1tpt6ua-w444am",
+ "vnh35j-1vai3m5",
+ "1u72k2v-kuu0zl"
+]);
+function voiceKey(s){
+ let a=2166136261,b=5381;
+ for(let i=0;i<s.length;i++){
+  a=Math.imul(a^s.charCodeAt(i),16777619);
+  b=Math.imul(b,33)^s.charCodeAt(i);
+ }
+ return (a>>>0).toString(36)+'-'+(b>>>0).toString(36);
+}
+function readingClip(id,body){
+ if(id==null||!body)return '';
+ const key=voiceKey(id+'\n'+body);
+ return voiceKeys.has(key)?key:'';
+}
 let speaking;
 function stopListening(){
  if(!speaking)return;
- const {button,label}=speaking;
+ const {button,label,audio,status}=speaking;
  speaking=null;
  button.textContent=label;
  button.setAttribute('aria-pressed','false');
- window.speechSynthesis.cancel();
+ status.textContent='';
+ if(audio){
+  audio.onended=audio.onerror=null;
+  audio.pause();
+ }else window.speechSynthesis?.cancel();
 }
 function toggleReading(button,content,status){
  const was=speaking?.button===button;
@@ -443,7 +493,7 @@ function toggleReading(button,content,status){
  const voice=window.speechSynthesis;
  const parts=content.innerText.trim().split(/\n+/u).flatMap(p=>p.trim().match(/.{1,70}(?:[。，！？；：、!?]|$)|.{1,70}/gu)||[]);
  if(!parts.length)return;
- const session={button,label:button.textContent};
+ const session={button,status,label:button.textContent};
  speaking=session;
  button.textContent='停止朗讀';
  button.setAttribute('aria-pressed','true');
@@ -462,22 +512,46 @@ function toggleReading(button,content,status){
    const preferred=local.find(v=>/TW|Hant/i.test(v.lang))||local[0];
    const line=new SpeechSynthesisUtterance(parts[index++]);
    line.lang='zh-TW';
-   line.rate=1.3;
+   line.rate=1;
    if(preferred)line.voice=preferred;
    line.onend=next;
    line.onerror=fail;
    voice.speak(line);
   }catch{fail()}
  };
- next();
+ const clip=button.dataset?.voice;
+ if(!clip){next();return}
+ const fallback=()=>{
+  if(speaking!==session||session.fallback)return;
+  session.fallback=true;
+  if(session.audio){
+   session.audio.onended=session.audio.onerror=null;
+   session.audio.pause();
+   session.audio=null;
+  }
+  if(!voice||!window.SpeechSynthesisUtterance){fail();return}
+  status.textContent='音檔暫時無法播放，改用裝置朗讀。';
+  next();
+ };
+ try{
+  const root=location.pathname.startsWith('/preview/')?'https://officepolitics.com.tw/':'';
+  const audio=session.audio=new Audio(root+'assets/voice/'+clip+'.mp3');
+  audio.playbackRate=1;
+  audio.onended=()=>{if(speaking===session)stopListening()};
+  audio.onerror=fallback;
+  status.textContent='世安哥 AI 男聲・原速';
+  audio.play().catch(fallback);
+ }catch{fallback()}
 }
 function addArticleReading(toolbar,article,x){
- if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!article.textContent.trim())return;
+ const clip=!x.story&&readingClip(x.readId,x.bodyHtml||x.body);
+ if((!clip&&(!window.speechSynthesis||!window.SpeechSynthesisUtterance))||!article.textContent.trim())return;
  const button=document.createElement('button'),status=document.createElement('small');
  button.type='button';
  button.className='read-speak';
  button.textContent=x.editorial||x.truncated?'朗讀摘要':'朗讀全文';
- button.title='以 1.3 倍速朗讀';
+ if(clip)button.dataset.voice=clip;
+ button.title=clip?'世安哥 AI 男聲・原速朗讀':'原速朗讀';
  button.setAttribute('aria-pressed','false');
  status.className='read-speech-status';
  status.setAttribute('role','status');
