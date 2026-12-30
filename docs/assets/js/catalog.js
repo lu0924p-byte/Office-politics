@@ -257,8 +257,10 @@ window.OP_CATALOG = {
       "body": "《職場政治學》作者盧世安接受警廣花蓮台主持人嚴羚訪問，與聽眾分享這本書。\n【延伸提問】\n主管問「有誰有意見」時，哪些人能放心開口？下次主持會議，你會怎麼讓不同的看法有機會進入討論？",
       "tag": "廣播專訪",
       "date": "",
-      "link": "",
-      "scope": ""
+      "link": "https://open.firstory.fm/story/cmwvhenw1019401v3fw8g3hik",
+      "scope": "警廣花蓮分臺 FM 94.3 於 2026 年 11 月 25 日上架這集《職場政治學》作者訪談。此為單集上架日期，電台首播日未註明。",
+      "duration": "19:02",
+      "replay": "https://podcasts.apple.com/tw/podcast/id1542897183?i=1000803892432"
     },
     {
       "source": "正聲廣播｜台北在飛躍",
