@@ -38,6 +38,7 @@ function pressNotes(x){
 }
 function outlet(x){return x.source.split(/[｜・]/)[0].trim()}
 function row(k,x,i){
+ if(k==='media'&&page==='media')return mediaCard(x,Number(i));
  const meta=[(k==='media'?pressDate(x):x.date)?.replaceAll('-','.'),x.tag,k==='posts'?x.series:x.source,x.label].filter(Boolean).map(E).join('　·　');
  return '<button class="story" data-detail="'+k+'/'+i+'">'+(k==='posts'&&x.photo?'<img class="insightCover" src="'+E(x.photo)+'" loading="lazy" alt="">':'<span class="nn">'+num(i+1)+'</span>')+'<span><small>'+meta+'</small><strong>'+E(x.title)+'</strong><span class="excerpt">'+E(x.body.split('\n')[0])+'</span>'+(k==='posts'?stats(x):'')+'</span><b>↗</b></button>'
 }
@@ -251,6 +252,260 @@ function readFull(x,area){
  }).catch(()=>{article.textContent='全文暫時無法載入，請稍後再試。'});
 }
 
+// Only known episode routes generate frame URLs. Preserve the original link separately.
+function mediaURL(value){
+ try{
+  const u=new URL(value);
+  if(u.protocol==='https:'&&!u.username&&!u.password&&!u.port)return u;
+ }catch{}
+}
+function episode(x){
+ for(const link of [x.replay,x.link,x.alt]){
+  const u=mediaURL(link);
+  if(!u)continue;
+  const host=u.hostname.replace(/^(www|m)\./,''),path=u.pathname;
+  const video=host==='youtu.be'?path.slice(1):['youtube.com','youtube-nocookie.com'].includes(host)?
+    (path==='/watch'?u.searchParams.get('v'):path.match(/^\/(?:live|embed|shorts)\/([^/]+)/)?.[1]):'';
+  if(video&&/^[\w-]{11}$/.test(video))return {type:'youtube',src:'https://www.youtube.com/embed/'+video,id:video};
+  const show=path.match(/\/(id\d+)\/?$/)?.[1],id=u.searchParams.get('i');
+  if(['podcasts.apple.com','embed.podcasts.apple.com'].includes(host)&&show&&/^\d+$/.test(id))
+   return {type:'apple',src:'https://embed.podcasts.apple.com/tw/podcast/'+show+'?i='+id+'&theme=light'};
+  if(host==='open.spotify.com'&&/^\/episode\/[a-zA-Z0-9]+$/.test(path))return {type:'spotify',src:'https://open.spotify.com/embed'+path};
+  if(/\.(mp3|m4a|ogg|wav|mp4|webm)$/i.test(path))return {type:/\.(mp4|webm)$/i.test(path)?'video':'audio',src:u.href};
+ }
+}
+function embeddedSource(link){
+ const u=mediaURL(link);
+ if(!u)return '';
+ const h=u.hostname,p=u.pathname;
+ if(['www.threads.com','www.threads.net','threads.com','threads.net'].includes(h)&&/^\/@[\w.]+\/post\/[\w-]+\/?$/.test(p))
+  return 'https://www.threads.com'+p.replace(/\/$/,'')+'/embed';
+ const id=p.match(/-activity-(\d+)-/)?.[1];
+ if(id&&/(^|\.)linkedin\.com$/.test(h))return 'https://www.linkedin.com/embed/feed/update/urn:li:activity:'+id;
+ const routes={'www.gvm.com.tw':/^\/article\/\d+$/,'www.ctee.com.tw':/^\/news\/[\d-]+$/,'www.managertoday.com.tw':/^\/books\/view\/\d+$/,'blog.104.com.tw':/^\/[\w-]+\/?$/};
+ return routes[h]?.test(p)?u.origin+p:'';
+}
+function siteText(x){
+ if(x.licensedText)return '<details class="mx-text"><summary>展開全文</summary>'+paras(x.licensedText)+'</details>';
+ const author=({'https://www.gvm.com.tw/article/135159':'黃冠華','https://www.ctee.com.tw/news/20261001700015-431002':'盛治仁'})[x.link];
+ const item=author&&window.V1_CONTENT?.recommendations?.find(r=>r.name===author);
+ if(!item?.bodyHtml)return '';
+ const doc=document.createElement('template');
+ doc.innerHTML=item.bodyHtml;
+ const paragraphs=$$('p,h2,h3',doc.content).map(n=>n.textContent).filter(Boolean);
+ return paragraphs.length?'<details class="mx-text"><summary>展開'+E(author)+'的本站推薦序全文</summary><h3>'+E(item.title)+'</h3>'+paras(paragraphs.join('\n'))+'</details>':'';
+}
+function mediaFrame(src,title,cls){
+ return '<iframe class="mx-frame '+cls+'" title="'+E(title)+'" loading="lazy" src="'+E(src)+'" sandbox="allow-scripts allow-same-origin allow-presentation" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+}
+// The official iframe remains usable even if an extension blocks the optional controller.
+const ytControllers=new Map();
+let ytLoading=false;
+function watchVideos(){
+ for(const [frame,record] of ytControllers){
+  if(!frame.isConnected){
+   clearTimeout(record.timer);
+   ytControllers.delete(frame);
+   record.api?.destroy?.();
+  }
+ }
+ const frames=$$('iframe.mx-youtube').filter(f=>!ytControllers.has(f));
+ if(!frames.length||!/^https?:$/.test(location.protocol)||location.pathname.startsWith('/preview/'))return;
+ if(!window.YT?.Player){
+  if(!ytLoading){
+   ytLoading=true;
+   const script=document.createElement('script');
+   const previous=window.onYouTubeIframeAPIReady;
+   window.onYouTubeIframeAPIReady=()=>{previous?.();watchVideos()};
+   script.src='https://www.youtube.com/iframe_api';
+   script.async=true;
+   script.onerror=()=>{ytLoading=false;window.onYouTubeIframeAPIReady=previous;script.remove()};
+   document.head.append(script);
+  }
+  return;
+ }
+ for(const frame of frames){
+  const box=frame.closest('.mx-player'),status=$('.mx-cue',box);
+  const rec={ready:false,timer:0,waiting:false};
+  ytControllers.set(frame,rec);
+  function message(text){
+   clearTimeout(rec.timer);
+   rec.waiting=false;
+   status.textContent=text;
+  }
+  rec.api=new YT.Player(frame,{events:{
+   onReady(){rec.ready=true},
+   onStateChange({data}){
+    if(!frame.isConnected)return;
+    if(data===3){
+     if(rec.waiting)return;
+     message('影片載入中…');
+     rec.waiting=true;
+     rec.timer=setTimeout(()=>{
+      if(frame.isConnected&&rec.waiting)message('影片仍在緩衝。您可以重新載入播放器，或先閱讀本站導讀。');
+     },12000);
+    }else if(data===1){
+     message('');
+     stopListening();
+     for(const other of ytControllers.values()){
+      if(other!==rec&&other.ready&&[1,3].includes(other.api.getPlayerState()))other.api.pauseVideo();
+     }
+    }else if(data===0||data===2)message('');
+   },
+   onAutoplayBlocked(){message('請按影片上的播放鍵。')},
+   onError({data}){
+    const reason={2:'影片識別碼有誤',5:'瀏覽器無法播放這段影片',100:'影片已移除或設為私人',101:'影片擁有者未開放嵌入',150:'影片擁有者未開放嵌入',153:'YouTube 無法確認播放頁面來源'};
+    message((reason[data]||'暫時無法載入影片')+'（YouTube '+data+'）。下方仍可閱讀導讀。');
+   }
+  }});
+ }
+}
+function reloadVideo(box,start){
+ const old=$('.mx-youtube',box),url=new URL(old.src);
+ const record=ytControllers.get(old);
+ if(start==null){
+  const seconds=record?.ready?Math.floor(record.api.getCurrentTime()):0;
+  if(seconds>0)start=seconds;
+  else if($('[data-seek][aria-pressed="true"]',box))start=$('[data-seek][aria-pressed="true"]',box).dataset.seek;
+ }
+ if(start!=null)url.searchParams.set('start',String(start));
+ const frame=old.cloneNode(false);
+ frame.removeAttribute('id');
+ frame.src=url.href;
+ old.replaceWith(frame);
+ watchVideos();
+ return frame;
+}
+function playerBlock(x,play){
+ if(!play)return '';
+ const {type,src,id}=play;
+ if(type==='audio'||type==='video')return '<'+type+' class="mx-native" controls playsinline preload="none" src="'+E(src)+'"></'+type+'>';
+ const times=id==='TlR6baziBr8'?'<div class="mx-times">'+[[424,'07:04','銷量與利潤'],[794,'13:14','從幫忙到接手'],[1049,'17:29','平台專屬組合']].map(([s,t,name])=>'<button type="button" data-seek="'+s+'"><b>'+t+'</b> '+name+'</button>').join('')+'</div>':'';
+ if(type==='youtube'){
+  const url=new URL(src);
+  url.searchParams.set('playsinline','1');
+  url.searchParams.set('hl','zh-TW');
+  url.searchParams.set('rel','0');
+  if(/^https?:$/.test(location.protocol)&&!location.pathname.startsWith('/preview/')){
+   url.searchParams.set('enablejsapi','1');
+   url.searchParams.set('origin',location.origin);
+  }
+  return '<div class="mx-player"><iframe class="mx-frame mx-youtube" title="'+E(x.title)+'｜YouTube 影片播放器" src="'+E(url.href)+'" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; web-share" allowfullscreen></iframe>'+times+'<div class="mx-recovery"><div class="mx-cue" role="status"></div><button type="button" data-reload-video>重新載入播放器</button></div></div>';
+ }
+ return '<div class="mx-player">'+mediaFrame(src,x.title+'｜節目播放器','mx-'+type)+times+'</div>';
+}
+const mediaLabels={news:'新聞與雜誌',radio:'廣播',podcast:'Podcast',video:'影音',social:'社群',reading:'書評與閱讀平台'};
+function mediaCard(x,i,dialog=false){
+ const kind=mediaKind(x),play=episode(x),src=embeddedSource(x.link),full=siteText(x);
+ const stamp=[pressDate(x),x.duration].filter(Boolean).map(E).join('　·　');
+ const head='<div class="mx-stamp"><span>'+mediaLabels[kind]+'</span>'+E(x.tag)+(stamp?'　'+stamp:'')+'</div>';
+ const author='<div class="mx-source">'+E(x.source)+'</div>';
+ const title='<h2>'+(dialog?E(x.title):'<button type="button" data-detail="media/'+i+'">'+E(x.title)+'</button>')+'</h2>';
+ const listen=!play&&window.speechSynthesis&&window.SpeechSynthesisUtterance?'<button type="button" class="mx-speak" aria-pressed="false">朗讀導讀</button><small role="status"></small>':'';
+ const guide='<div class="mx-guide"><div class="mx-caption">本站導讀'+listen+'</div><div class="mx-body">'+paras(x.body).replace(/<p>【([^<>]+)】<\/p>/g,'<strong>$1</strong>')+'</div></div>';
+ const original=src&&!full?'<details class="mx-original"><summary>'+(kind==='social'?'展開原貼文':'站內閱讀原文')+'</summary><div data-original="'+E(src)+'"></div></details>':'';
+ const notes=x.scope?'<details class="mx-note"><summary>導讀說明</summary>'+lines(x.scope)+'</details>':'';
+ const links=out(x.link,x.link==='https://www.pbs.gov.tw/live/hls.html'?'原始網址 · 警廣直播（非本集）':'原始網址')+out(x.alt,'備用網址')+out(x.articleA,'延伸閱讀 1')+out(x.articleB,'延伸閱讀 2');
+ const foot=notes+'<div class="mx-links">'+links+'</div>';
+ const player=playerBlock(x,play),body=guide+full+original+foot;
+ let layout;
+ if(kind==='radio'){
+  layout='<div class="mx-station">'+head+author+'<span class="mx-wave" aria-hidden="true"></span><b>'+(play?'節目回放':'播出紀錄 · 暫無回放')+'</b></div><div>'+title+player+body+'</div>';
+ }else if(kind==='podcast'){
+  layout='<div>'+head+author+title+player+'</div><div>'+body+'</div>';
+ }else if(kind==='video'){
+  layout='<div class="mx-screen">'+head+author+title+player+'</div><div>'+body+'</div>';
+ }else if(kind==='social'){
+  layout='<div class="mx-account"><span aria-hidden="true">'+E(Array.from(x.source)[0])+'</span><div>'+author+head+'</div></div><div>'+title+player+body+'</div>';
+ }else if(kind==='reading'){
+  layout='<div class="mx-spine">'+head+author+title+'</div><div>'+player+body+'</div>';
+ }else{
+  layout='<div class="mx-column">'+head+author+title+'</div><div>'+player+body+'</div>';
+ }
+ return '<article class="mx-item mx-'+kind+'">'+layout+'</article>';
+}
+function mediaDialog(x,i){
+ return '<div class="dhead"><span>媒體推介　／　'+mediaLabels[mediaKind(x)]+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+mediaCard(x,i,true)+'</div>';
+}
+let speaking;
+function stopListening(){
+ if(!speaking)return;
+ const button=speaking;
+ speaking=null;
+ button.textContent='朗讀導讀';
+ button.setAttribute('aria-pressed','false');
+ window.speechSynthesis.cancel();
+}
+if(page==='media'||page==='home'){
+ const observer=new MutationObserver(watchVideos);
+ for(const node of [modal,$('#found')])if(node)observer.observe(node,{childList:true});
+ modal.addEventListener('close',()=>{
+  if(!modal.open&&$('.mx-item',modal)){stopListening();modal.replaceChildren()}
+ });
+ window.addEventListener('pagehide',stopListening);
+ document.addEventListener('toggle',event=>{
+  const el=event.target;
+  if(!el.matches?.('.mx-original'))return;
+  const box=$('[data-original]',el);
+  box.innerHTML=el.open?mediaFrame(box.dataset.original,$('h2',el.closest('.mx-item')).textContent+'｜原始內容','mx-page'):'';
+ },true);
+ document.addEventListener('click',event=>{
+  const control=event.target.closest('[data-seek],[data-reload-video]');
+  if(control){
+   const box=control.closest('.mx-player'),frame=$('.mx-youtube',box);
+   const rec=ytControllers.get(frame),status=$('.mx-cue',box);
+   if(control.hasAttribute('data-reload-video')){
+    status.textContent='已重新載入，請按影片播放鍵。';
+    reloadVideo(box).focus();
+   }else{
+    const seconds=Number(control.dataset.seek);
+    for(const b of $$('[data-seek]',box))b.setAttribute('aria-pressed',String(b===control));
+    if(rec?.ready){
+     if(!rec.waiting)status.textContent='已選擇 '+$('b',control).textContent;
+     rec.api.seekTo(seconds,true);
+     rec.api.playVideo();
+    }else{
+     reloadVideo(box,seconds);
+     status.textContent='已選擇 '+$('b',control).textContent+'，請按影片播放鍵。';
+    }
+    $('.mx-youtube',box).scrollIntoView({block:'nearest'});
+   }
+   return;
+  }
+  const open=event.target.closest('#found [data-detail^="media/"]');
+  if(open){
+   const card=open.closest('.mx-item');
+   const old=card&&$('.mx-player iframe',card);
+   if(old){
+    const rec=ytControllers.get(old);
+    if(rec?.ready)rec.api.pauseVideo();
+    else if(old.matches('.mx-youtube'))reloadVideo(old.parentElement);
+    else old.src=old.src;
+   }
+   $('.mx-native',card||document)?.pause();
+  }
+  const btn=event.target.closest('.mx-speak');
+  if(!btn)return;
+  const was=speaking===btn;
+  stopListening();if(was)return;
+  const voice=window.speechSynthesis;
+  const local=voice.getVoices().filter(v=>/^zh([-_]|$)/i.test(v.lang));
+  const preferred=local.find(v=>/TW|Hant/i.test(v.lang))||local[0];
+  const parts=$$('.mx-body p,.mx-body strong',btn.closest('.mx-guide')).flatMap(n=>n.textContent.match(/.{1,70}(?:[。，！？；]|$)|.{1,70}/gu)||[]);
+  speaking=btn;btn.textContent='停止朗讀';btn.setAttribute('aria-pressed','true');
+  btn.nextElementSibling.textContent='';
+  const next=()=>{
+   if(speaking!==btn)return;
+   if(!parts.length){stopListening();return}
+   const line=new SpeechSynthesisUtterance(parts.shift());line.lang='zh-TW';if(preferred)line.voice=preferred;
+   line.onend=next;
+   line.onerror=()=>{if(speaking===btn){stopListening();btn.nextElementSibling.textContent='此裝置無法朗讀，請閱讀下方導讀。'}};
+   voice.speak(line);
+  };
+  next();
+ });
+}
+
 function detail(k,i){
  let x=vis(k)[i];if(!x)return;
  if(k==='posts'){
@@ -260,7 +515,8 @@ function detail(k,i){
    location.assign('read.html?'+params);
    return;
  }
- modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?'延伸閱讀':'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
+ if(k==='media')stopListening();
+ modal.innerHTML=k==='media'?mediaDialog(x,Number(i)):'<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?'延伸閱讀':'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
 
  const subset=(page==='posts'||page==='media')&&k===page?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
@@ -269,9 +525,10 @@ function detail(k,i){
  if(!modal.open)modal.showModal();modal.scrollTop=0;$('#close').onclick=()=>modal.close();
 }
 function findItems(){
+ if(page==='media')stopListening();
  let q=$('#search').value.trim().toLowerCase(),tag=$('#postTopic')?.value ?? $('.pill.active')?.dataset.tag;
  const source=$('#outlet')?.value,year=$('#postYear')?.value,group=$('#postGroup')?.value;
- const html=vis(page).map((x,i)=>(page!=='media'||!mediaType.value||mediaKinds[i]===mediaType.value)&&(!source||outlet(x)===source)&&(!year||x.date?.startsWith(year))&&(!group||x.series===group)&&(!tag||x.tag===tag)?[x.title,x.byline,x.series,x.sub,x.body,x.source,x.tag,x.date,x.scope,x.clock,x.tag==='廣播專訪'?'已播出':'',x.articleA?'人物誌 2026-11-04':'',x.articleB?'張敏敏 JW 智緯':'',x.link?.includes('TlR6baziBr8')?'折讓 運費 利潤 平台專屬組合':''].join(' ').toLowerCase().replace(/\s+/g,'').includes(q.replace(/\s+/g,''))?(page==='books'?card(x,i):row(page,x,i)):'':'').join('');
+ const html=vis(page).map((x,i)=>(page!=='media'||!mediaType.value||mediaKinds[i]===mediaType.value)&&(!source||outlet(x)===source)&&(!year||x.date?.startsWith(year))&&(!group||x.series===group)&&(!tag||x.tag===tag)?[x.title,x.byline,x.series,x.sub,x.body,x.licensedText,x.source,x.tag,x.date,x.scope,x.clock,x.tag==='廣播專訪'?'已播出':'',x.articleA?'人物誌 2026-11-04':'',x.articleB?'張敏敏 JW 智緯':'',x.link?.includes('TlR6baziBr8')?'折讓 運費 利潤 平台專屬組合':''].join(' ').toLowerCase().replace(/\s+/g,'').includes(q.replace(/\s+/g,''))?(page==='books'?card(x,i):row(page,x,i)):'':'').join('');
  if(page==='posts'){
  let info=$('#postCount');
  if(!info){info=document.createElement('div');info.id='postCount';info.className='presscount';info.setAttribute('role','status');$('#found').before(info)}
