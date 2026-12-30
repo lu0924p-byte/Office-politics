@@ -36,7 +36,8 @@
   credit.insertAdjacentHTML('afterend',stats(row));getReads();
   const area=root.querySelector('.read-body');
   const discussion=document.getElementById('discussion');
-  const sharing={...row,title,permalink:url};
+  const revision=isPost?'':'&v=articles3';
+  const sharing={...row,title,permalink:url+revision};
   credit.parentElement.append(shareBar(sharing));
   readFull(row,area);
   const external=isNote?row.shortNoteLink:row.link;
@@ -55,7 +56,7 @@
   const trail=root.querySelector('.read-next');
   const subset=isPost&&topic&&row.tag===topic?group.filter(x=>x.tag===topic):group;
   const i=subset.indexOf(row);
-  const nav=x=>address(x)+(isPost&&topic?'&topic='+encodeURIComponent(topic):'');
+  const nav=x=>address(x)+revision+(isPost&&topic?'&topic='+encodeURIComponent(topic):'');
   if(i>0)trail.append(link(nav(subset[i-1]),'上一篇'));
   trail.append(link(back,'返回'+label));
   if(i+1<subset.length)trail.append(link(nav(subset[i+1]),'下一篇'));

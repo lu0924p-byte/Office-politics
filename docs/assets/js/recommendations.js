@@ -1,6 +1,7 @@
 // Map historical essays and notes to the same article fields as new stories.
 (() => {
   const data=window.V1_CONTENT;
+  const revision='&v=articles3';
   const text=html=>{
     const t=document.createElement('template');
     t.innerHTML=html||'';
@@ -28,7 +29,7 @@
     function article(x,i){
       const a=document.createElement('a');
       a.className='story recommendation-story';
-      a.href='read.html?'+x.type+'='+encodeURIComponent(x.threadId);
+      a.href='read.html?'+x.type+'='+encodeURIComponent(x.threadId)+revision;
       const first=document.createElement(x.photo?'img':'span');
       if(x.photo){
         first.className='insightCover';first.src=x.photo;first.loading='lazy';first.alt='';
@@ -88,7 +89,7 @@
         const link=document.createElement('a');
         link.textContent=x.editorial||x.truncated?'閱讀摘要':'閱讀全文';
         link.className='phrase-link';
-        link.href='read.html?note='+encodeURIComponent(x.threadId);
+        link.href='read.html?note='+encodeURIComponent(x.threadId)+revision;
         link.setAttribute('aria-label',link.textContent+'，'+x.name+'的聯名推薦');
         head.append(link);
       }
