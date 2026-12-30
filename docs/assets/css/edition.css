@@ -275,7 +275,7 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
 .hero .wrap,.hero.with-av .wrap{width:min(86%,1200px);grid-template-columns:52% 48%;gap:0;min-height:0;padding:0}
 .hero .htext{padding:clamp(36px,3.7vw,60px) 0}
 .hero .htext h1{font-size:clamp(40px,5.6vw,82px);line-height:1.22;letter-spacing:.045em;margin:18px 0 20px}
-.hero .htext p{font-size:clamp(16px,1.4vw,20px);line-height:1.8}
+.hero .htext p{font-size:clamp(18px,1.4vw + 2px,22px);line-height:1.8}
 .hero .by{font-size:16px;margin-top:17px;color:#384e44}
 .hero .by strong{font-weight:700}
 .hero .portrait{width:44px;height:44px;flex:none;border-radius:50%;box-shadow:0 0 0 1px #b59a64;overflow:hidden;background:#f5f4ee}
@@ -294,7 +294,7 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
 @media(max-width:1000px){
  .hero .wrap,.hero.with-av .wrap{width:91%}
  .hero .htext .label{font-size:12px;letter-spacing:.06em}
- .hero .htext p{font-size:15px}
+ .hero .htext p{font-size:17px}
  .hero .book{width:67%}
 }
 @media(max-width:760px){
@@ -315,7 +315,7 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
  .hero .book{width:min(58%,227px);transform:translate(-1%,-1%) rotateY(-14deg) rotateZ(6deg)}
 }
 @media(max-width:365px){
- .hero .htext p{font-size:13px}
+ .hero .htext p{font-size:15px;margin-inline:-4px}
  .hero .htext .label:before,.hero .htext .label:after{width:12px}
  .hero .by{font-size:14px}
 }
