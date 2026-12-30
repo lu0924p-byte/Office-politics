@@ -1,7 +1,7 @@
 // Map historical essays and notes to the same article fields as new stories.
 (() => {
   const data=window.V1_CONTENT;
-  const revision='&v=articles3';
+  const revision='&v=articles5';
   const text=html=>{
     const t=document.createElement('template');
     t.innerHTML=html||'';
@@ -17,7 +17,6 @@
     const type=note?'note':'essay';
     return {...x,threadId,name,role,title,type,body,editorial:summary,
       byline:[name,role].filter(Boolean).join('｜'),
-      tag:x.tag||'職場政治學',series:x.series||'',
       excerpt:x.summary||(note?body?.slice(0,130):text(x.quote)),
       readId:type+'-'+threadId,words,minutes:Math.max(1,Math.ceil(words/300)),initialViews:0};
   });
@@ -38,7 +37,7 @@
       }
       const info=document.createElement('span');
       info.innerHTML='<small></small><strong></strong><span class="excerpt"></span>'+stats(x);
-      info.querySelector('small').textContent=[x.date?.replaceAll('-','.'),x.tag,x.series,x.byline,x.editorial?'編輯摘要':''].filter(Boolean).join('　·　');
+      info.querySelector('small').textContent=[x.date?.replaceAll('-','.'),x.byline,x.editorial?'編輯摘要':''].filter(Boolean).join('　·　');
       info.querySelector('strong').textContent=x.title;
       info.querySelector('.excerpt').textContent=x.excerpt||'';
       const mark=document.createElement('b');mark.textContent='↗';mark.setAttribute('aria-hidden','true');
@@ -50,23 +49,21 @@
       const filters=document.createElement('div');
       filters.className='filters insight-filters';
       const results=document.createElement('div');
-      const selects=['tag','date'].map((key,i)=>{
-        const select=document.createElement('select');
-        select.setAttribute('aria-label',label+(i?'年份':'分類'));
-        select.add(new Option(i?'全部年份':'全部分類',''));
-        const choices=new Set(items.map(x=>i?x.date?.slice(0,4):x.tag).filter(Boolean));
-        for(const option of choices)select.add(new Option(option,option));
-        if(choices.size)filters.append(select);
-        return select;
-      });
+      const years=document.createElement('select');
+      years.setAttribute('aria-label',label+'年份');
+      years.add(new Option('全部年份',''));
+      for(const year of new Set(items.map(x=>x.date?.slice(0,4)).filter(Boolean))){
+        years.add(new Option(year,year));
+      }
+      if(years.options.length>1)filters.append(years);
       const search=document.createElement('input');
       search.type='search';search.placeholder='搜尋篇名、作者或關鍵字';search.setAttribute('aria-label','搜尋'+label);
       filters.append(search);root.append(filters,results);
       const render=()=>{
-        const [tag,year]=selects.map(el=>el.value);
+        const year=years.value;
         const q=search.value.trim().toLowerCase();
-        const found=items.filter(x=>(!tag||tag===x.tag)&&(!year||x.date?.startsWith(year))&&
-          [x.title,x.byline,x.excerpt,x.series,x.body].join(' ').toLowerCase().includes(q));
+        const found=items.filter(x=>(!year||x.date?.startsWith(year))&&
+          [x.title,x.byline,x.excerpt,x.body].join(' ').toLowerCase().includes(q));
         results.replaceChildren(...found.map(article));
         if(!found.length)results.textContent='目前沒有符合的文章。';
       };

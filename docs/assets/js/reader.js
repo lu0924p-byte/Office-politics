@@ -12,7 +12,7 @@
   const address=x=>'read.html?'+type+'='+encodeURIComponent(id(x));
   const row=group.find(x=>id(x)&&id(x)===query.get(type));
   const topic=query.get('topic');
-  const back=isPost?'posts.html'+(topic?'?topic='+encodeURIComponent(topic):''):'recommendations.html#'+(isNote?'endorsers':'articles-title');
+  const back=isPost?'posts.html'+(topic?'?topic='+encodeURIComponent(topic):''):'recommendations.html?v=articles5#'+(isNote?'endorsers':'articles-title');
   const link=(href,text)=>{const a=document.createElement('a');a.href=href;a.textContent=text;return a};
   const heading=root.querySelector('h1');
   const category=root.querySelector('.read-kicker');
@@ -24,7 +24,7 @@
     return;
   }
   const title=row.title;
-  const by=[row.byline,row.series||(!isPost?label:''),row.editorial?'編輯摘要':'',row.date];
+  const by=[row.byline,isPost?row.series:'',row.editorial?'編輯摘要':'',row.date];
   document.title=title+'｜'+label+'｜職場政治學';
   heading.textContent=title;
   const url='https://officepolitics.com.tw/'+address(row);
@@ -36,7 +36,7 @@
   credit.insertAdjacentHTML('afterend',stats(row));getReads();
   const area=root.querySelector('.read-body');
   const discussion=document.getElementById('discussion');
-  const revision=isPost?'':'&v=articles3';
+  const revision=isPost?'':'&v=articles5';
   const sharing={...row,title,permalink:url+revision};
   credit.parentElement.append(shareBar(sharing));
   readFull(row,area);
