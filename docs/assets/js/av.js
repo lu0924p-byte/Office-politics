@@ -24,7 +24,14 @@
    const query=field.value.trim().toLowerCase();
    for(const row of rows){
      row.hidden=!!((kind&&row.dataset.kind!==kind)||!row.textContent.toLowerCase().includes(query));
-     if(row.hidden)row.querySelector('audio,video')?.pause();else n++;
+     const frame=row.querySelector('iframe.av-apple');
+     if(row.hidden){
+       row.querySelector('audio,video')?.pause();
+       if(frame?.hasAttribute('src'))frame.removeAttribute('src');
+     }else{
+       n++;
+       if(frame&&!frame.hasAttribute('src'))frame.src=frame.dataset.src;
+     }
    }
    document.querySelector('#av-count').textContent='共 '+n+' 則';
    const empty=document.querySelector('#av-empty');
