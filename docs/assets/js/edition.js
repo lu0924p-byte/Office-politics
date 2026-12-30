@@ -262,7 +262,7 @@ function detail(k,i){
  }
  modal.innerHTML='<div class="dhead"><span>'+E([tabs[k]||'活動',x.tag].filter(Boolean).join('　／　'))+'</span><button id="close" aria-label="關閉">×</button></div><div class="dtext">'+(x.label?'<span class="proof">'+E(x.label)+'</span>':'')+'<h2>'+E(x.title)+'</h2><p class="meta">'+[x.source,x.byline,x.series,x.sub,k==='media'?pressDate(x):x.date].filter(Boolean).map(E).join('　')+'</p>'+(k==='posts'&&x.photo&&!x.story?'<a class="insightFull" href="'+E(x.photo)+'" target="_blank" rel="noopener" aria-label="開啟完整配圖"><img src="'+E(x.photo)+'" alt="'+E(x.title)+'"></a>':'')+(k==='books'&&x.cover?'<img class="product-cover" src="'+E(x.cover)+'" alt="'+E(x.title)+' 封面" width="1672" height="941">':'')+(x.story?'':paras(x.body)).replace(/<p>【([^<>]+)】<\/p>/g,'<strong class="roleline">$1</strong>')+(k==='media'?pressNotes(x):safeURL(x.link)?out(x.link,k==='books'?(x.cover?'前往資點研習平台':'開啟電子書'):k==='events'?'前往報名':k==='posts'?'延伸閱讀':'查看原始來源','cta'):k==='books'||k==='events'?(k==='events'&&page==='plan'?out(D.plan.link,'年度計畫報名','cta'):go('plan','查看年度研習計畫　→','cta')):'')+'</div>';
 
- const subset=page==='posts'&&k==='posts'?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
+ const subset=(page==='posts'||page==='media')&&k===page?$$('#found [data-detail]').map(el=>Number(el.dataset.detail.split('/')[1])):null;
  const track=subset&&subset.includes(Number(i))?subset:vis(k).map((_,idx)=>idx);
  const total=track.length,j=track.indexOf(Number(i));
  if(total>1) $('.dtext',modal).insertAdjacentHTML('beforeend','<div class="dfoot"><button data-detail="'+k+'/'+track[(j+total-1)%total]+'">← 上一則</button><small>'+num(j+1)+' / '+num(total)+'</small><button data-detail="'+k+'/'+track[(j+1)%total]+'">下一則 →</button></div>');
@@ -271,7 +271,7 @@ function detail(k,i){
 function findItems(){
  let q=$('#search').value.trim().toLowerCase(),tag=$('#postTopic')?.value ?? $('.pill.active')?.dataset.tag;
  const source=$('#outlet')?.value,year=$('#postYear')?.value,group=$('#postGroup')?.value;
- const html=vis(page).map((x,i)=>(!source||outlet(x)===source)&&(!year||x.date?.startsWith(year))&&(!group||x.series===group)&&(!tag||x.tag===tag)?[x.title,x.byline,x.series,x.sub,x.body,x.source,x.tag,x.date,x.scope,x.clock,x.tag==='廣播專訪'?'已播出':'',x.articleA?'人物誌 2026-11-04':'',x.articleB?'張敏敏 JW 智緯':'',x.link?.includes('TlR6baziBr8')?'折讓 運費 利潤 平台專屬組合':''].join(' ').toLowerCase().replace(/\s+/g,'').includes(q.replace(/\s+/g,''))?(page==='books'?card(x,i):row(page,x,i)):'':'').join('');
+ const html=vis(page).map((x,i)=>(page!=='media'||!mediaType.value||mediaKinds[i]===mediaType.value)&&(!source||outlet(x)===source)&&(!year||x.date?.startsWith(year))&&(!group||x.series===group)&&(!tag||x.tag===tag)?[x.title,x.byline,x.series,x.sub,x.body,x.source,x.tag,x.date,x.scope,x.clock,x.tag==='廣播專訪'?'已播出':'',x.articleA?'人物誌 2026-11-04':'',x.articleB?'張敏敏 JW 智緯':'',x.link?.includes('TlR6baziBr8')?'折讓 運費 利潤 平台專屬組合':''].join(' ').toLowerCase().replace(/\s+/g,'').includes(q.replace(/\s+/g,''))?(page==='books'?card(x,i):row(page,x,i)):'':'').join('');
  if(page==='posts'){
  let info=$('#postCount');
  if(!info){info=document.createElement('div');info.id='postCount';info.className='presscount';info.setAttribute('role','status');$('#found').before(info)}
@@ -297,6 +297,64 @@ function answerCase(n){
 const D=window.OP_CATALOG;
 const PICS={'gold-king-transparent.png':'assets/images/gold-king-transparent.png'};
  $('#menu').onclick=()=>$('#menu').setAttribute('aria-expanded',$('#nav').classList.toggle('open'));
+// Classify the original outlet before considering the replay platform or content tag.
+function mediaKind(row){
+ const source=row.source||'',tag=row.tag||'';
+ let host='';
+ try{host=new URL(row.link).hostname.toLowerCase()}catch{}
+ if(/廣播|電台|電臺|警廣|\b(?:hit\s*fm|fm|radio)\b/i.test(source)||tag==='廣播專訪')return 'radio';
+ if(/(^|\.)(threads\.(net|com)|facebook\.com|fb\.com|instagram\.com|linkedin\.com|x\.com|twitter\.com|tiktok\.com)$/.test(host)||/Threads|Facebook|Instagram|LinkedIn|社群/i.test(source))return 'social';
+ if(/podcast/i.test(source+' '+tag)||/(^|\.)(podcasts\.apple\.com|soundon\.fm|spotify\.com|firstory\.me|podcast\.kkbox\.com|podbean\.com|buzzsprout\.com)$/.test(host))return 'podcast';
+ if(/(^|\.)(youtube\.com|youtu\.be|vimeo\.com)$/.test(host)||/YouTube|電視|影音|視頻/i.test(source+' '+tag))return 'video';
+ if(/(^|\.)(pubu\.com\.tw|readmoo\.com|goodreads\.com|books\.com\.tw|kobo\.com|vocus\.cc|medium\.com|douban\.com|taaze\.tw|eslite\.com)$/.test(host)||/書評平台|閱讀平台|讀書會|讀冊|書店|說書|書城|讀墨|Pubu/i.test(source))return 'reading';
+ if(/新聞|日報|時報|週刊|月刊|雜誌|遠見|聯合報|天下|104 職場力/.test(source))return 'news';
+ if(tag==='社群評論')return 'social';
+ if(/書評|讀書筆記|編輯導讀/.test(tag))return 'reading';
+ return 'news';
+}
+const mediaType=$('#mediaType');
+const mediaKinds=mediaType?vis('media').map(mediaKind):[];
+if(mediaType){
+ const rows=vis('media'),sources=$('#outlet'),pills=$$('.filters [data-tag]');
+ const labels=Array.from(mediaType.options,option=>option.textContent);
+ const updateType=()=>{
+   const type=mediaType.value;
+   const subset=rows.filter((_,i)=>!type||mediaKinds[i]===type);
+   const tags=new Set(subset.map(x=>x.tag));
+   const previous=sources.value;
+   const counts=new Map();
+   for(const row of subset)counts.set(outlet(row),(counts.get(outlet(row))||0)+1);
+   sources.replaceChildren(new Option('所有媒體來源',''));
+   for(const [name,n] of counts)if(name)sources.add(new Option(name+'（'+n+'）',name));
+   if(counts.has(previous))sources.value=previous;
+   for(const b of pills)b.disabled=!!b.dataset.tag&&!tags.has(b.dataset.tag);
+   if(!pills.some(b=>!b.disabled&&b.classList.contains('active'))){
+     for(const b of pills)b.classList.toggle('active',!b.dataset.tag);
+   }
+   for(const a of $$('#nav .media-menu a')){
+     const current=(new URL(a.href).searchParams.get('type')||'')===type;
+     a.classList.toggle('here',current);
+     if(current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
+   }
+   const label=labels[mediaType.selectedIndex];
+   document.title='媒體推介'+(type?' · '+label:'')+'｜職場政治學';
+   $('.intro h1').textContent=type?'媒體推介 · '+label:'媒體推介';
+ };
+ const readType=()=>{
+   const t=new URLSearchParams(location.search).get('type');
+   mediaType.value=Array.from(mediaType.options).some(o=>o.value===t)?t:'';
+   updateType();
+ };
+ readType();
+ mediaType.addEventListener('change',()=>{
+   const url=new URL(location.href);
+   if(mediaType.value)url.searchParams.set('type',mediaType.value);else url.searchParams.delete('type');
+   history.pushState(null,'',url);
+   updateType();
+ });
+ window.addEventListener('popstate',()=>{readType();findItems()});
+}
+
  const topic=$('#postTopic');
  if(topic){
    const readTopic=()=>{
