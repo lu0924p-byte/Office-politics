@@ -315,6 +315,7 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
  .hero .book{width:min(58%,227px);transform:translate(-1%,-1%) rotateY(-14deg) rotateZ(6deg)}
 }
 @media(max-width:365px){
+ .hero .actions .cta{padding-inline:clamp(4px,calc(22vw - 66px),15px)}
  .hero .htext p{font-size:15px;margin-inline:-4px}
  .hero .htext .label:before,.hero .htext .label:after{width:12px}
  .hero .by{font-size:14px}
