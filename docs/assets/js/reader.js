@@ -18,14 +18,15 @@
   const category=root.querySelector('.read-kicker');
   category.prepend(link(back,'返回'+label));
   if(!row){
-    document.title=heading.textContent='這篇文章目前無法開啟';
+    heading.textContent='這篇文章目前無法開啟';
+    document.title=heading.textContent+'｜世安哥的 職場政治學';
     category.lastElementChild.remove();
     root.querySelector('#reading').replaceChildren();
     return;
   }
   const title=row.title;
   const by=[row.byline,isPost?row.series:'',row.editorial?'編輯摘要':'',row.date];
-  document.title=title+'｜'+label+'｜職場政治學';
+  document.title=title+'｜'+label+'｜世安哥的 職場政治學';
   heading.textContent=title;
   const url='https://officepolitics.com.tw/'+address(row);
   const canonical=document.createElement('link');canonical.rel='canonical';canonical.href=url;document.head.append(canonical);

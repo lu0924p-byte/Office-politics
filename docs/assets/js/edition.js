@@ -138,7 +138,7 @@ function shareBar(x){
  };
  if(navigator.share){
    const other=document.createElement('button');other.type='button';other.textContent='更多';
-   other.onclick=async()=>{try{await navigator.share({title:x.title,text:x.title,url})}catch(e){if(e.name!=='AbortError')manual()}};
+   other.onclick=async()=>{try{await navigator.share({title:x.title+'｜世安哥的 職場政治學',text:x.title,url})}catch(e){if(e.name!=='AbortError')manual()}};
    copy.before(other);
  }
  return bar;
@@ -594,7 +594,7 @@ if(mediaType){
      if(current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');
    }
    const label=labels[mediaType.selectedIndex];
-   document.title='媒體推介'+(type?' · '+label:'')+'｜職場政治學';
+   document.title='媒體推介'+(type?' · '+label:'')+'｜世安哥的 職場政治學';
    $('.intro h1').textContent=type?'媒體推介 · '+label:'媒體推介';
  };
  const readType=()=>{

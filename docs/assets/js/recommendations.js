@@ -37,7 +37,7 @@
       document.querySelector('section[aria-labelledby="articles-title"]').hidden=type==='note';
       document.querySelector('#endorsers').hidden=type==='essay';
       if(type==='note'){
-        document.title='聯名推薦｜職場政治學';
+        document.title='聯名推薦｜世安哥的 職場政治學';
         document.querySelector('.page-hero .eyebrow').textContent='聯名推薦　ENDORSEMENTS';
       }
     }
