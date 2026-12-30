@@ -24,13 +24,20 @@
    const query=field.value.trim().toLowerCase();
    for(const row of rows){
      row.hidden=!!((kind&&row.dataset.kind!==kind)||!row.textContent.toLowerCase().includes(query));
-     const frame=row.querySelector('iframe.av-apple');
+     const frame=row.querySelector('iframe[data-src]');
      if(row.hidden){
        row.querySelector('audio,video')?.pause();
        if(frame?.hasAttribute('src'))frame.removeAttribute('src');
      }else{
        n++;
-       if(frame&&!frame.hasAttribute('src'))frame.src=frame.dataset.src;
+       if(frame&&!frame.hasAttribute('src')){
+         const url=new URL(frame.dataset.src);
+         if(frame.classList.contains('av-youtube')&&/^https?:$/.test(location.protocol)&&!location.pathname.startsWith('/preview/')){
+           url.searchParams.set('enablejsapi','1');
+           url.searchParams.set('origin',location.origin);
+         }
+         frame.src=url.href;
+       }
      }
    }
    document.querySelector('#av-count').textContent='共 '+n+' 則';
