@@ -245,7 +245,7 @@ function readFull(x,area){
      if(el.tagName==='A'){el.target='_blank';el.rel='noopener noreferrer'}
      if(el.tagName==='IMG')el.loading='lazy';
    }
-   article.replaceChildren(template.content);recordReading(x,article);
+   article.replaceChildren(template.content);recordReading(x,article);addArticleReading(toolbar,article,x);
    if(x.photo&&!Array.from(article.querySelectorAll('img')).some(el=>el.getAttribute('src')===x.photo)){
      const img=document.createElement('img');img.src=x.photo;img.alt=x.title;article.prepend(img);
    }
@@ -430,19 +430,67 @@ function mediaDialog(x,i){
 let speaking;
 function stopListening(){
  if(!speaking)return;
- const button=speaking;
+ const {button,label}=speaking;
  speaking=null;
- button.textContent='朗讀導讀';
+ button.textContent=label;
  button.setAttribute('aria-pressed','false');
  window.speechSynthesis.cancel();
 }
+function toggleReading(button,content,status){
+ const was=speaking?.button===button;
+ stopListening();
+ if(was)return;
+ const voice=window.speechSynthesis;
+ const parts=content.innerText.trim().split(/\n+/u).flatMap(p=>p.trim().match(/.{1,70}(?:[。，！？；：、!?]|$)|.{1,70}/gu)||[]);
+ if(!parts.length)return;
+ const session={button,label:button.textContent};
+ speaking=session;
+ button.textContent='停止朗讀';
+ button.setAttribute('aria-pressed','true');
+ status.textContent='';
+ const fail=()=>{
+  if(speaking!==session)return;
+  stopListening();
+  status.textContent='目前無法朗讀，請確認裝置已安裝中文語音。';
+ };
+ let index=0;
+ const next=()=>{
+  if(speaking!==session)return;
+  if(index===parts.length||!button.isConnected){stopListening();return}
+  try{
+   const local=voice.getVoices().filter(v=>/^zh([-_]|$)/i.test(v.lang));
+   const preferred=local.find(v=>/TW|Hant/i.test(v.lang))||local[0];
+   const line=new SpeechSynthesisUtterance(parts[index++]);
+   line.lang='zh-TW';
+   line.rate=1.3;
+   if(preferred)line.voice=preferred;
+   line.onend=next;
+   line.onerror=fail;
+   voice.speak(line);
+  }catch{fail()}
+ };
+ next();
+}
+function addArticleReading(toolbar,article,x){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance||!article.textContent.trim())return;
+ const button=document.createElement('button'),status=document.createElement('small');
+ button.type='button';
+ button.className='read-speak';
+ button.textContent=x.editorial||x.truncated?'朗讀摘要':'朗讀全文';
+ button.title='以 1.3 倍速朗讀';
+ button.setAttribute('aria-pressed','false');
+ status.className='read-speech-status';
+ status.setAttribute('role','status');
+ button.onclick=()=>toggleReading(button,article,status);
+ toolbar.append(button,status);
+}
+if(page==='read'||page==='media'||page==='home')window.addEventListener('pagehide',stopListening);
 if(page==='media'||page==='home'){
  const observer=new MutationObserver(watchVideos);
  for(const node of [modal,$('#found')])if(node)observer.observe(node,{childList:true});
  modal.addEventListener('close',()=>{
   if(!modal.open&&$('.mx-item',modal)){stopListening();modal.replaceChildren()}
  });
- window.addEventListener('pagehide',stopListening);
  document.addEventListener('toggle',event=>{
   const el=event.target;
   if(!el.matches?.('.mx-original'))return;
@@ -486,23 +534,7 @@ if(page==='media'||page==='home'){
   }
   const btn=event.target.closest('.mx-speak');
   if(!btn)return;
-  const was=speaking===btn;
-  stopListening();if(was)return;
-  const voice=window.speechSynthesis;
-  const local=voice.getVoices().filter(v=>/^zh([-_]|$)/i.test(v.lang));
-  const preferred=local.find(v=>/TW|Hant/i.test(v.lang))||local[0];
-  const parts=$$('.mx-body p,.mx-body strong',btn.closest('.mx-guide')).flatMap(n=>n.textContent.match(/.{1,70}(?:[。，！？；]|$)|.{1,70}/gu)||[]);
-  speaking=btn;btn.textContent='停止朗讀';btn.setAttribute('aria-pressed','true');
-  btn.nextElementSibling.textContent='';
-  const next=()=>{
-   if(speaking!==btn)return;
-   if(!parts.length){stopListening();return}
-   const line=new SpeechSynthesisUtterance(parts.shift());line.lang='zh-TW';if(preferred)line.voice=preferred;
-   line.onend=next;
-   line.onerror=()=>{if(speaking===btn){stopListening();btn.nextElementSibling.textContent='此裝置無法朗讀，請閱讀下方導讀。'}};
-   voice.speak(line);
-  };
-  next();
+  toggleReading(btn,$('.mx-body',btn.closest('.mx-guide')),btn.nextElementSibling);
  });
 }
 
