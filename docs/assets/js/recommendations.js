@@ -1,7 +1,7 @@
 // Map historical essays and notes to the same article fields as new stories.
 (() => {
   const data=window.V1_CONTENT;
-  const revision='&v=articles5';
+  const revision='&v=recnav1';
   const text=html=>{
     const t=document.createElement('template');
     t.innerHTML=html||'';
@@ -22,7 +22,27 @@
   });
   const essays=rows('recommendations',false),people=rows('endorsers',true);
   window.OPRecommendations={essay:essays,note:people.filter(x=>x.shortNote)};
-  if(document.body.dataset.page!=='recommendations')return;
+  const params=new URLSearchParams(location.search);
+  const listing=document.body.dataset.page==='recommendations';
+  const type=listing?params.get('type'):params.has('essay')?'essay':params.has('note')?'note':null;
+  if(type==='essay'||type==='note'){
+    const menu=document.querySelector('#nav .rec-menu');
+    const selected=menu?.querySelector('a[href$="type='+type+'"]');
+    if(selected){
+      menu.querySelector('summary').classList.add('here');
+      selected.classList.add('here');
+      selected.setAttribute('aria-current','page');
+    }
+    if(listing){
+      document.querySelector('section[aria-labelledby="articles-title"]').hidden=type==='note';
+      document.querySelector('#endorsers').hidden=type==='essay';
+      if(type==='note'){
+        document.title='聯名推薦｜職場政治學';
+        document.querySelector('.page-hero .eyebrow').textContent='聯名推薦　ENDORSEMENTS';
+      }
+    }
+  }
+  if(!listing)return;
   document.addEventListener('DOMContentLoaded',()=>{
     const {stats,getReads}=window.OPReading;
     function article(x,i){

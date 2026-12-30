@@ -12,7 +12,7 @@
   const address=x=>'read.html?'+type+'='+encodeURIComponent(id(x));
   const row=group.find(x=>id(x)&&id(x)===query.get(type));
   const topic=query.get('topic');
-  const back=isPost?'posts.html'+(topic?'?topic='+encodeURIComponent(topic):''):'recommendations.html?v=articles5#'+(isNote?'endorsers':'articles-title');
+  const back=isPost?'posts.html'+(topic?'?topic='+encodeURIComponent(topic):''):'recommendations.html?type='+type;
   const link=(href,text)=>{const a=document.createElement('a');a.href=href;a.textContent=text;return a};
   const heading=root.querySelector('h1');
   const category=root.querySelector('.read-kicker');
