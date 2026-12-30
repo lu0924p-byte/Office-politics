@@ -267,9 +267,10 @@ body[data-page=media] .filters :is(input,select){flex:1 1 200px;max-width:100%;m
  .mx-apple{height:186px}
 }
 
-.mast .op-name{white-space:nowrap;line-height:1.15}
-.mast .op-sig{display:flex;align-items:center;gap:.65em;color:#86632f;font:700 max(12px,.55em)/1.2 var(--sans);letter-spacing:.23em;margin-bottom:.23em}
-.mast .op-sig:after{content:"";flex:1;height:1px;background:#af9159}
+.wordmark .op-name{white-space:nowrap;line-height:1.15}
+.wordmark .op-sig{display:flex;align-items:center;gap:.65em;color:#86632f;font:700 max(12px,.55em)/1.2 var(--sans);letter-spacing:.23em;margin-bottom:.23em}
+.wordmark .op-sig:after{content:"";flex:1;height:1px;background:#af9159}
+.end .op-sig{color:#dfc38f}
 .hero{background:linear-gradient(110deg,#fdfbf5 8%,#f1eddf)}
 .hero .wrap,.hero.with-av .wrap{width:min(86%,1200px);grid-template-columns:52% 48%;gap:0;min-height:0;padding:0}
 .hero .htext{padding:clamp(36px,3.7vw,60px) 0}
