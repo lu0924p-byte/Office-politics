@@ -90,7 +90,7 @@
  const current=()=>slides[index].querySelector('video,audio');
  function start(){
    clearTimeout(timer);
-   if(!tools||!enabled||hover||focused||document.hidden||!onscreen||current()?.paused===false)return;
+   if(rail.querySelector("dialog[open]")||!tools||!enabled||hover||focused||document.hidden||!onscreen||current()?.paused===false)return;
    timer=setTimeout(()=>move(1),8000);
  }
  function move(step){
@@ -112,22 +112,30 @@
    if(!player)continue;
    const button=slide.querySelector('button.hv-play');
    if(button){
-     player.controls=false;
+     const box=document.createElement('dialog'),close=document.createElement('button');
+     box.className='hv-dialog';
+     box.setAttribute('aria-label',player.getAttribute('aria-label'));
+     close.type='button';
+     close.textContent='關閉 ×';
+     close.onclick=()=>box.close();
+     player.before(box);
+     box.append(close,player);
+     box.onclose=()=>{player.pause();start()};
      button.hidden=false;
      button.onclick=()=>{
-       player.controls=true;
-       button.hidden=true;
-       player.focus({preventScroll:true});
-       player.play().catch(()=>{player.controls=true});
+       clearTimeout(timer);
+       box.showModal();
+       player.play().catch(()=>{});
      };
-     player.addEventListener('ended',()=>{button.hidden=false;player.controls=false});
    }
    const fallback=()=>{
      const link=document.createElement('a');
      link.href=player.src;
      link.textContent='開啟影音檔 ↗';
      link.className='hv-open';
-     player.replaceWith(link);
+     const box=player.closest('dialog');
+     if(box?.open)box.close();
+     (box||player).replaceWith(link);
      if(button)button.hidden=true;
    };
    if(player.error)fallback();
