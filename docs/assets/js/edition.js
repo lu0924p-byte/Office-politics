@@ -245,7 +245,7 @@ function readFull(x,area){
      if(el.tagName==='A'){el.target='_blank';el.rel='noopener noreferrer'}
      if(el.tagName==='IMG')el.loading='lazy';
    }
-   article.replaceChildren(template.content);recordReading(x,article);addArticleReading(toolbar,article,x);
+   article.replaceChildren(template.content);recordReading(x,article);addArticleReading(toolbar,article,x,data.html);
    if(x.photo&&!Array.from(article.querySelectorAll('img')).some(el=>el.getAttribute('src')===x.photo)){
      const img=document.createElement('img');img.src=x.photo;img.alt=x.title;article.prepend(img);
    }
@@ -430,6 +430,36 @@ function mediaDialog(x,i){
 }
 // Match both the source and the exact published copy. Edits use device speech.
 const voiceKeys=new Set([
+ "vu2vcb-1bw9frb",
+ "cenhl-1doo7t",
+ "767u0m-s7rhfi",
+ "1oblcsh-v42ce7",
+ "1kwo44l-q5i4bx",
+ "1j4uz55-puyv5b",
+ "1p490rs-z2bewo",
+ "11ea4p9-wsojrt",
+ "aqwn7q-t7up2g",
+ "192c82d-1bes4mx",
+ "60sr46-1i4it4s",
+ "1mvpxyl-d82ghj",
+ "1rv0nwy-bzg712",
+ "1dcn1fw-arugz2",
+ "1gwfa1r-ec4fwr",
+ "1l7pskg-ok0vxm",
+ "1mnnoa8-1iyhgiu",
+ "t1jllc-jt3j5m",
+ "fgahb-1m29t6t",
+ "10bx2wy-oode2m",
+ "uow8o0-14oqe2c",
+ "ogd90m-op1gn6",
+ "1r35rx7-28405h",
+ "9wrjdo-y7fvcg",
+ "5fs443-xj7qcv",
+ "1j2jokp-ffmj65",
+ "a5urfl-incnq9",
+ "1edrd1l-to6mmh",
+ "1u5u7va-1xd9w7u",
+ "3d9g1g-ryezr0",
  "j8w8hz-5oy4q1",
  "eunn8k-l49kna",
  "erzhso-pdm9pc",
@@ -543,8 +573,8 @@ function toggleReading(button,content,status){
   audio.play().catch(fallback);
  }catch{fallback()}
 }
-function addArticleReading(toolbar,article,x){
- const clip=!x.story&&readingClip(x.readId,x.bodyHtml||x.body);
+function addArticleReading(toolbar,article,x,html){
+ const clip=readingClip(x.readId,x.story?html:x.bodyHtml||x.body);
  if((!clip&&(!window.speechSynthesis||!window.SpeechSynthesisUtterance))||!article.textContent.trim())return;
  const button=document.createElement('button'),status=document.createElement('small');
  button.type='button';
