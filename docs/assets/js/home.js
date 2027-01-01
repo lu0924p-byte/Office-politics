@@ -5,45 +5,29 @@
        return photo+link;
      }
   const setupRecommendationCarousel = () => {
-    const carousel = document.querySelector('[data-home-carousel]');
-    const recommendations = window.V1_CONTENT?.featuredRecommendations?.slice(0, 3) || [];
-    if (!carousel || !recommendations.length) return;
-
-    const stage = carousel.querySelector('[data-carousel-stage]');
-    const dots = carousel.querySelector('[data-carousel-dots]');
-    const previous = carousel.querySelector('[data-carousel-prev]');
-    const next = carousel.querySelector('[data-carousel-next]');
-    let current = 0;
-
-    dots.innerHTML = recommendations.map((item, index) => `<button class="home-carousel__dot" type="button" data-carousel-dot="${index}" aria-label="查看第 ${index + 1} 則推薦：${item.name}"></button>`).join('');
-
-    const render = () => {
-      const item = recommendations[current];
-      stage.innerHTML = `<article class="home-rec-slide" aria-label="第 ${current + 1} 則，共 ${recommendations.length} 則"><blockquote>${item.quote}</blockquote><div class="home-rec-slide__credit"><strong>${item.name}</strong><span>${item.role}</span><small>〈${item.title}〉</small></div></article>`;
-      dots.querySelectorAll('[data-carousel-dot]').forEach((dot, index) => {
-        dot.classList.toggle('is-active', index === current);
-        dot.setAttribute('aria-current', index === current ? 'true' : 'false');
-      });
-    };
-
-    const move = (offset) => {
-      current = (current + offset + recommendations.length) % recommendations.length;
-      render();
-    };
-
-    previous.addEventListener('click', () => move(-1));
-    next.addEventListener('click', () => move(1));
-    dots.addEventListener('click', (event) => {
-      const dot = event.target.closest('[data-carousel-dot]');
-      if (!dot) return;
-      current = Number(dot.dataset.carouselDot);
-      render();
-    });
-    carousel.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft') move(-1);
-      if (event.key === 'ArrowRight') move(1);
-    });
-    render();
+    const rail = document.getElementById('rec-list');
+    if (!rail || rail.children.length < 2) return;
+    const controls = rail.nextElementSibling;
+    const [prev, label, next] = controls.children;
+    const stride = () => rail.children[1].getBoundingClientRect().left - rail.children[0].getBoundingClientRect().left;
+    function update() {
+      const step = stride();
+      if (!step) return;
+      const n = rail.children.length;
+      const visible = Math.round((rail.clientWidth - rail.children[0].getBoundingClientRect().width) / step) + 1;
+      const first = Math.max(0, Math.min(n-visible, Math.round(rail.scrollLeft / step)));
+      controls.hidden = n <= visible;
+      prev.disabled = first === 0;
+      next.disabled = first + visible >= n;
+      const text = (visible > 1 ? (first + 1) + '–' + (first + visible) : first + 1) + ' / ' + n;
+      if (label.textContent !== text) label.textContent = text;
+    }
+    prev.addEventListener('click', () => rail.scrollBy({left:-stride()}));
+    next.addEventListener('click', () => rail.scrollBy({left:stride()}));
+    rail.addEventListener('scroll', update, {passive:true});
+    if (window.ResizeObserver) new ResizeObserver(update).observe(rail);
+    else window.addEventListener('resize', update);
+    update();
   };
 
   const setupReaderCarousel = () => {
