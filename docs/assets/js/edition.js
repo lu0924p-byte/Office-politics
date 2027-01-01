@@ -98,7 +98,12 @@ function recordReading(x,el){
  else visible();
 }
 
-const articleHref=x=>x.permalink||'https://officepolitics.com.tw/read.html?article='+encodeURIComponent(x.readId);
+const opVersion=function version(title,photo){
+ let v=0;
+ for(const c of title+'|'+(photo||''))v=(Math.imul(v,31)+c.codePointAt(0))>>>0;
+ return v.toString(36);
+};
+const articleHref=x=>x.permalink||'https://officepolitics.com.tw/article-'+encodeURIComponent(x.readId)+'.html?v='+opVersion(x.title,x.photo);
 const totalReads=x=>x.initialViews+(articleCounts.get(x.readId)||0);
 function shareLinks(x){
  const url=articleHref(x),encoded=encodeURIComponent(url),title=encodeURIComponent(x.title),message=encodeURIComponent(x.title+'\n'+url);
@@ -196,7 +201,7 @@ function initTop(){
  setInterval(()=>{if(!document.hidden)getReads()},60000);
 }
 function initArticleRoutes(){
- if(page==='read'||page==='recommendations')window.OPReading={shareBar,readFull,stats,getReads,recordReading};
+ if(page==='read'||page==='recommendations')window.OPReading={opVersion,shareBar,readFull,stats,getReads,recordReading};
  if(page!=='posts')return;
  const search=new URLSearchParams(location.search);
  if(search.has('article'))location.replace('read.html?'+search.toString()+location.hash);

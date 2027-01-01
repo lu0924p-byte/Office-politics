@@ -2,6 +2,11 @@
 (() => {
   const {shareBar,readFull,stats,getReads}=window.OPReading;
   const query=new URLSearchParams(location.search);
+  const route=location.pathname.match(/\/(article|essay)-([a-zA-Z0-9_-]{1,96})\.html$/);
+  if(route){
+    for(const k of ['note','essay','article'])query.delete(k);
+    query.set(route[1],route[2]);
+  }
   const root=document.getElementById('main-content');
   const type=query.has('essay')?'essay':query.has('note')?'note':'article';
   const isPost=type==='article', isNote=type==='note';
@@ -28,8 +33,18 @@
   const by=[row.byline,isPost?row.series:'',row.editorial?'編輯摘要':'',row.date];
   document.title=title+'｜'+label+'｜世安哥的 職場政治學';
   heading.textContent=title;
-  const url='https://officepolitics.com.tw/'+address(row);
-  const canonical=document.createElement('link');canonical.rel='canonical';canonical.href=url;document.head.append(canonical);
+  const path=(isPost?'article-':'essay-')+encodeURIComponent(id(row))+'.html';
+  const direct='https://officepolitics.com.tw/'+path;
+  const permalink=direct+'?v='+window.OPReading.opVersion(title,row.photo);
+  const canonical=document.querySelector('link[rel="canonical"]')||document.createElement('link');
+  canonical.rel='canonical';canonical.href=direct;document.head.append(canonical);
+  if(location.origin==='https://officepolitics.com.tw'){
+    const current=new URL(permalink);
+    if(topic)current.searchParams.set('topic',topic);
+    if(query.has('_opv'))current.searchParams.set('_opv',query.get('_opv'));
+    current.hash=location.hash;
+    history.replaceState(history.state,'',current);
+  }
   const desc=document.querySelector('meta[name=description]');
   desc.content=(row.excerpt||row.body||title).slice(0,150);
   const credit=root.querySelector('.read-by');
@@ -38,7 +53,7 @@
   const area=root.querySelector('.read-body');
   const discussion=document.getElementById('discussion');
   const revision=isPost?'':'&v=articles5';
-  const sharing={...row,title,permalink:url+revision};
+  const sharing={...row,title,permalink};
   credit.parentElement.append(shareBar(sharing));
   readFull(row,area);
   const external=row.link;

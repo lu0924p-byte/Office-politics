@@ -124,7 +124,9 @@
       const url = new URL(location.href);
       url.searchParams.set('_opv', target);
       // During Pages propagation the version file can arrive before the HTML.
-      const next = await fetch(url, options);
+      const source = new URL(url);
+      if(page==='read.html')source.pathname='/read.html';
+      const next = await fetch(source, options);
       if (!next.ok || !(await next.text()).includes('data-release="' + target + '"') || !active()) return;
       if (holdsVideo() || (!manual && busy())) return remind();
       if (manual && busy() && !confirm('重新載入會中斷播放或清除尚未送出的內容。確定更新？')) return;

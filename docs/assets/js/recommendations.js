@@ -23,7 +23,7 @@
     function article(x,i){
       const a=document.createElement('a');
       a.className='story recommendation-story';
-      a.href='read.html?'+x.type+'='+encodeURIComponent(x.threadId)+revision;
+      a.href='essay-'+encodeURIComponent(x.threadId)+'.html?v='+window.OPReading.opVersion(x.title,x.photo);
       const first=document.createElement(x.photo?'img':'span');
       if(x.photo){
         first.className='insightCover';first.src=x.photo;first.loading='lazy';first.alt='';
