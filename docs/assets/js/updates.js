@@ -12,10 +12,11 @@
   }
   let pending = false, navigating = false, prompt, lastAttempt = 0;
   const active = () => document.visibilityState === 'visible' && navigator.onLine !== false;
+  // All topic and year filters use the empty value for "all", even if listed last.
   const busy = () => document.querySelector('dialog[open],input:checked,[contenteditable="true"]:focus') ||
     [...document.querySelectorAll('video,audio')].some(el => !el.paused && !el.ended) ||
     [...document.querySelectorAll('textarea,input:not([type=hidden]):not([type=radio]):not([type=checkbox]),select')]
-      .some(el => el.value !== (el.tagName === 'SELECT' ? el.options[0]?.value : el.defaultValue)) ||
+      .some(el => el.value !== (el.tagName === 'SELECT' ? '' : el.defaultValue)) ||
     [...document.querySelectorAll('[contenteditable="true"]')].some(el => el.textContent.trim()) ||
     (page === 'av.html' && document.querySelector('iframe')) ||
     (page === 'read.html' && scrollY > 100);
