@@ -1,48 +1,23 @@
 // Map historical essays and notes to the same article fields as new stories.
 (() => {
   const data=window.V1_CONTENT;
-  const revision='&v=recnav1';
+  const revision='&v=essays1';
   const text=html=>{
     const t=document.createElement('template');
     t.innerHTML=html||'';
     return t.content.textContent;
   };
-  const rows=(group,note)=>data[group].map((x,i)=>{
-    const threadId=data.articleKeys[group][i];
-    const summary=note&&x.shortNoteTitle==='LinkedIn 社群心得・編輯摘要';
-    const name=note?x.name:text(x.name),role=note?x.role:text(x.role);
-    const title=note?(!summary&&x.shortNoteTitle||name+'的聯名推薦'):text(x.title);
-    const body=note?x.shortNote:text(x.bodyHtml);
-    const words=x.words??[...(body||'').replace(/\s/gu,'')].length;
-    const type=note?'note':'essay';
-    return {...x,threadId,name,role,title,type,body,editorial:summary,
+  const essays=data.recommendations.map((x,i)=>{
+    const threadId=data.articleKeys.recommendations[i];
+    const name=text(x.name),role=text(x.role),title=text(x.title),body=text(x.bodyHtml);
+    const words=x.words??[...body.replace(/\s/gu,'')].length;
+    return {...x,threadId,name,role,title,type:'essay',body,
       byline:[name,role].filter(Boolean).join('｜'),
-      excerpt:x.summary||(note?body?.slice(0,130):text(x.quote)),
-      readId:type+'-'+threadId,words,minutes:Math.max(1,Math.ceil(words/300)),initialViews:0};
+      excerpt:x.summary||text(x.quote),readId:(x.legacyNote?'note-':'essay-')+threadId,
+      words,minutes:Math.max(1,Math.ceil(words/300)),initialViews:0};
   });
-  const essays=rows('recommendations',false),people=rows('endorsers',true);
-  window.OPRecommendations={essay:essays,note:people.filter(x=>x.shortNote)};
-  const params=new URLSearchParams(location.search);
-  const listing=document.body.dataset.page==='recommendations';
-  const type=listing?params.get('type'):params.has('essay')?'essay':params.has('note')?'note':null;
-  if(type==='essay'||type==='note'){
-    const menu=document.querySelector('#nav .rec-menu');
-    const selected=menu?.querySelector('a[href$="type='+type+'"]');
-    if(selected){
-      menu.querySelector('summary').classList.add('here');
-      selected.classList.add('here');
-      selected.setAttribute('aria-current','page');
-    }
-    if(listing){
-      document.querySelector('section[aria-labelledby="articles-title"]').hidden=type==='note';
-      document.querySelector('#endorsers').hidden=type==='essay';
-      if(type==='note'){
-        document.title='聯名推薦｜世安哥的 職場政治學';
-        document.querySelector('.page-hero .eyebrow').textContent='聯名推薦　ENDORSEMENTS';
-      }
-    }
-  }
-  if(!listing)return;
+  window.OPRecommendations={essay:essays};
+  if(document.body.dataset.page!=='recommendations')return;
   document.addEventListener('DOMContentLoaded',()=>{
     const {stats,getReads}=window.OPReading;
     function article(x,i){
@@ -90,28 +65,6 @@
       filters.oninput=render;filters.onchange=render;render();
     }
     list(document.querySelector('[data-recommendation-list]'),essays,'專文推薦');
-    const directory=document.querySelector('[data-endorser-list]');
-    const notes=document.createElement('div');
-    notes.className='recommendation-notes';
-    directory.before(notes);
-    list(notes,window.OPRecommendations.note,'聯名推薦');
-    for(const x of people){
-      const card=document.createElement('article');
-      card.className='endorser-entry';
-      const head=document.createElement('div');head.className='endorser-heading';
-      const name=document.createElement('strong');name.textContent=x.name;
-      const role=document.createElement('span');role.textContent=x.role;
-      head.append(name);
-      if(x.shortNote){
-        const link=document.createElement('a');
-        link.textContent=x.editorial||x.truncated?'閱讀摘要':'閱讀全文';
-        link.className='phrase-link';
-        link.href='read.html?note='+encodeURIComponent(x.threadId)+revision;
-        link.setAttribute('aria-label',link.textContent+'，'+x.name+'的聯名推薦');
-        head.append(link);
-      }
-      card.append(head,role);directory.append(card);
-    }
     getReads();
   });
 })();

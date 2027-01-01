@@ -5,14 +5,14 @@
   const root=document.getElementById('main-content');
   const type=query.has('essay')?'essay':query.has('note')?'note':'article';
   const isPost=type==='article', isNote=type==='note';
-  const label=isPost?'跨界洞見':isNote?'聯名推薦':'專文推薦';
+  const label=isPost?'跨界洞見':'專文推薦';
   const group=isPost?window.OP_CATALOG.posts.filter(x=>!x.hide):
-    window.OPRecommendations[type];
+    window.OPRecommendations.essay;
   const id=x=>isPost?x.readId:x.threadId;
-  const address=x=>'read.html?'+type+'='+encodeURIComponent(id(x));
-  const row=group.find(x=>id(x)&&id(x)===query.get(type));
+  const address=x=>'read.html?'+(isPost?'article':'essay')+'='+encodeURIComponent(id(x));
+  const row=group.find(x=>id(x)&&id(x)===query.get(type)&&(!isNote||x.legacyNote));
   const topic=query.get('topic');
-  const back=isPost?'posts.html'+(topic?'?topic='+encodeURIComponent(topic):''):'recommendations.html?type='+type;
+  const back=isPost?'posts.html'+(topic?'?topic='+encodeURIComponent(topic):''):'recommendations.html';
   const link=(href,text)=>{const a=document.createElement('a');a.href=href;a.textContent=text;return a};
   const heading=root.querySelector('h1');
   const category=root.querySelector('.read-kicker');
@@ -41,10 +41,10 @@
   const sharing={...row,title,permalink:url+revision};
   credit.parentElement.append(shareBar(sharing));
   readFull(row,area);
-  const external=isNote?row.shortNoteLink:row.link;
+  const external=row.link;
   if(/^https?:\/\//i.test(external||'')){
-    const a=link(external,isNote?'原始連結｜閱讀原文':'延伸閱讀');
-    if(isNote){
+    const a=link(external,row.legacyNote?'原始連結｜閱讀原文':'延伸閱讀');
+    if(row.legacyNote){
       const host=new URL(external).hostname.replace(/^www\./,'');
       const source=host==='vocus.cc'?'方格子':host;
       a.textContent='原始連結｜'+source;
@@ -61,5 +61,5 @@
   if(i>0)trail.append(link(nav(subset[i-1]),'上一篇'));
   trail.append(link(back,'返回'+label));
   if(i+1<subset.length)trail.append(link(nav(subset[i+1]),'下一篇'));
-  window.mountDiscussion(discussion,type+'-'+id(row));
+  window.mountDiscussion(discussion,isPost?'article-'+id(row):row.readId);
 })();
