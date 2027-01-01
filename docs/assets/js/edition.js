@@ -673,7 +673,7 @@ function findItems(){
  if(page==='media'){
  let count=$('.presscount');
  if(!count){count=document.createElement('div');count.className='presscount';count.setAttribute('role','status');$('#found').before(count)}
- count.textContent='顯示 '+(html.match(/data-detail=/g)||[]).length+' ／ '+vis('media').length+' 則　·　推估日期另標「約」，未提供日期的節目列於最後。同集延伸閱讀合併列示。'
+ count.textContent='顯示 '+(html.match(/data-detail=/g)||[]).length+' ／ '+vis('media').length+' 則　·　推估日期另標「約」。同集延伸閱讀合併列示。'
 }
  $('#found').innerHTML=html?'<div class="'+(page==='books'?'shelf':'')+'">'+html+'</div>':'<p>目前沒有符合的內容。請改用其他關鍵字或類別。</p>'
 }

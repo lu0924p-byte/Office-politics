@@ -1,6 +1,13 @@
 window.OP_CATALOG = {
   "media": [
     {
+      "title": "【官網維護測試】媒體清單更新確認",
+      "source": "官網維護",
+      "tag": "編輯導讀",
+      "body": "短暫測試，結束後即移除，讀者無需操作。",
+      "link": "https://officepolitics.com.tw/media.html#studio-check"
+    },
+    {
       "title": "《人資小週末》：從一群人的相聚，到一個專業社群的力量",
       "source": "有關係，就沒關係｜FEBC",
       "tag": "作者專訪",
