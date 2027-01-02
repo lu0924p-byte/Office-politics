@@ -295,3 +295,81 @@ body[data-page='home'] .container { width: min(calc(100% - 40px), 1120px); }
  .qg-copy{padding:8px 16px}
 }
 @media(prefers-reduced-motion:reduce){.qg-arm span{transition:none}}
+
+#quotes .qg-board{grid-template-columns:minmax(310px,1fr) minmax(0,1.1fr);column-gap:clamp(28px,4vw,64px)}
+#quotes .qg-intro p{font-size:clamp(14px,1.3vw,16px);letter-spacing:.06em;gap:10px}
+#quotes .qg-intro p span{width:26px}
+#quotes .qg-info{max-width:540px}
+#quotes #qg-result{min-height:0;padding-top:16px;margin:16px 0 0}
+#quotes #qg-result blockquote{font-size:clamp(21px,1.86vw,26px)}
+#quotes #qg-result p{margin:10px 0 14px}
+#quotes .qg-tools{margin:8px 0 12px}
+#quotes .dk-say{margin:0 auto 19px;padding:8px 16px;width:fit-content;max-width:93%;position:relative;background:#fff4d4;color:#423128;border-radius:18px;font:700 16px/1.5 system-ui,sans-serif;text-align:center;z-index:3}
+.dk-say::after{content:'';position:absolute;bottom:-9px;left:54%;border-top:11px solid #fff4d4;border-right:12px solid transparent}
+.dk-shell{position:relative;display:flow-root}
+#quotes .dk-level{background:transparent;color:#ffdf95;border:0;display:block;margin:10px auto 0;width:90%;padding:7px 0 0;font:600 15px/1.55 system-ui,sans-serif}
+.dk-level i{display:block;height:6px;margin:8px auto 0;background:#0c2925;border-radius:8px;max-width:310px;overflow:hidden}
+.dk-level i::before{content:'';display:block;width:var(--dk-progress);height:100%;background:#ffca55}
+.dk-links,.dk-reward,.dk-line{display:flex;flex-wrap:wrap;gap:8px}
+.dk-links{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.dk-links button,.dk-reward button{font:700 16px/1.35 system-ui,sans-serif;min-height:46px;border-radius:10px;border:1px solid #d4d5ad80;padding:8px 6px;color:#fff9df;background:#ffffff0c}
+.dk-links button:hover,.dk-links button:focus-visible{background:#346657;border-color:#ffd57e}
+.dk-links button:first-child{background:#ffdb82;border-color:#ffdb82;color:#563219}
+.dk-reward button{font-size:14px;border-radius:8px;padding:7px 9px;min-height:40px}
+.dk-reward .dk-gold{color:#ffdf93;background:#0a3028;border-color:#dfba71}
+.dk-reward button:hover{box-shadow:0 0 0 2px #ffd67a}
+.dk-pop{position:absolute;width:10%;left:45%;top:58%;z-index:5;pointer-events:none}
+.dk-hit .qg-lights{filter:brightness(1.5)}
+#dk-modal{width:min(640px,94%);margin:auto;max-height:86dvh;overscroll-behavior:contain;border-radius:20px;background:#fbf7e9;color:#183a32;padding:0;font:16px/1.65 system-ui,sans-serif;text-align:left}
+#dk-modal::backdrop{background:#052720c7}
+.dk-bar{position:sticky;top:0;z-index:3;background:#143f36;color:#fff0c5;display:flex;justify-content:space-between;align-items:center;padding:10px 18px 10px 24px;gap:8px;font-size:19px}
+#dk-modal .dk-bar button{background:transparent;font:32px/1 system-ui;color:inherit;min-width:44px;padding:0}
+.dk-sheet{padding:clamp(16px,4vw,28px)}
+.dk-sheet h3{color:inherit;margin:0 0 12px;font:900 clamp(23px,3vw,30px)/1.42 var(--serif)}
+.dk-sheet p{margin:12px 0 18px}
+.dk-sheet blockquote{margin:12px auto;text-align:left;font:700 20px/1.7 var(--serif)}
+#dk-modal button,#dk-modal a{border-radius:10px;display:inline-block;border:0;text-decoration:none;color:white;background:#195243;font:700 16px/1.5 system-ui,sans-serif;min-height:44px;padding:10px 15px;cursor:pointer}
+#dk-modal button:hover,#dk-modal a:hover{box-shadow:inset 0 0 0 2px #edaa49}
+#dk-modal button:focus-visible,#dk-modal a:focus-visible{outline:3px solid #e99b39;outline-offset:1px}
+#dk-modal .dk-plain{background:#e1e9dc;color:#173e32}
+.dk-sheet>button{margin:4px 7px 4px 0}
+.dk-sheet small,.dk-fine{font:14px/1.6 system-ui,sans-serif}
+.dk-paper{padding:22px;border-radius:14px;text-align:center;margin-bottom:18px;background:#fff0c7;color:#573414;border:1px solid #cda45a;outline:1px solid #ceaa64;outline-offset:-7px}
+.dk-paper h3{margin:9px 0}
+.dk-paper p{margin-bottom:6px;text-align:left}
+.dk-stars{color:#86431e;padding:12px 0;margin:16px 0;border-block:1px solid #debd78;font-weight:bold}
+.dk-answers{display:grid;gap:10px}
+#dk-modal .dk-answers button{text-align:left;padding:14px 16px}
+.dk-metrics{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
+.dk-metrics span{padding:6px 10px;border-radius:8px;background:#e1ebdf;color:#173e33}
+.dk-grid,.dk-eggs,.dk-ranks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.dk-eggs{grid-template-columns:repeat(auto-fit,minmax(100px,1fr));margin-bottom:18px}
+#dk-modal .dk-eggs button{font-size:14px;padding:6px;background:#ffe5ad;color:#553718}
+#dk-modal .dk-eggs button:disabled{background:#ebe7df;color:#656158;filter:grayscale(1);cursor:default}
+.dk-icon{width:92px;display:block;margin:auto}
+.dk-eggs svg{width:42px;display:block;margin:auto}
+#dk-modal .dk-grid button{display:grid;gap:6px;text-align:left;padding:13px}
+#quotes .dk-t0{background:#34664b;color:#fffde5}
+#quotes .dk-t1{background:#284d76;color:white}
+#quotes .dk-t2{background:#60417c;color:white}
+#quotes .dk-t3{background:linear-gradient(125deg,#df9f39,#ffeb9c,#efb255);color:#442405}
+#quotes .dk-t4{background:#231e1c;color:#ffda78;box-shadow:inset 0 0 0 2px #d9aa54}
+.dk-line,.dk-name{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.dk-name{align-items:end;flex-wrap:wrap}
+.dk-name input,.dk-line select,.dk-sheet textarea{font:inherit;color:inherit;display:block;background:white;border:1px solid #849b8e;border-radius:8px;max-width:100%;padding:8px}
+.dk-ranks div{padding:9px;border-radius:12px;text-align:center;background:#e8e8d9}
+.dk-ranks .dk-now{background:#ffdf90}
+.dk-ranks b,.dk-ranks svg{width:100%;display:block}
+.dk-ranks svg{max-height:100px}
+.dk-poster{width:min(100%,360px);margin:0 auto 16px}
+@media(max-width:760px){
+ #quotes .qg-board{grid-template-columns:1fr;gap:8px}
+ #quotes .qg-stage{width:min(86%,305px)}
+ #quotes .dk-say{font-size:14px;margin-bottom:14px;padding:5px 10px}
+ #quotes .dk-level{font-size:14px;width:100%;margin-top:5px}
+ #quotes #qg-result{margin-top:8px;padding-top:12px}
+ #quotes #qg-result blockquote{font-size:20px}
+ .dk-links button{font-size:15px}
+ .dk-grid,.dk-ranks{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dk-eggs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
