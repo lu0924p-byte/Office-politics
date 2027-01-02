@@ -159,7 +159,7 @@
  const board=document.querySelector('#quotes .qg-board');
  if(!board)return;
  const find=selector=>board.querySelector(selector);
- const items=[...board.querySelectorAll('.qg-list li')].map(li=>[li.firstElementChild.textContent,li.lastElementChild.textContent,Number(li.dataset.deck)]);
+ const items=[...board.querySelectorAll('.qg-list li')].map(li=>[li.firstElementChild.textContent,li.lastElementChild.textContent,...JSON.parse(li.dataset.book)]);
  const reels=[...board.querySelectorAll('.qg-strip')];
  const arm=find('.qg-arm'),handle=arm.firstElementChild,play=find('.qg-play'),copy=find('.qg-copy');
  const result=find('#qg-result'),progress=find('.qg-tools b');
@@ -171,16 +171,19 @@
  };
  let bag=[],last,busy=false,touch,copyTimer;
  function draw(){
-   if(!bag.length){
-     bag=items.slice();
-     for(let i=bag.length-1;i>0;i--){
-       const j=random(i+1);
-       [bag[i],bag[j]]=[bag[j],bag[i]];
-     }
-     if(bag.length>1&&bag.at(-1)===last)bag.reverse();
-   }
-   last=bag.pop();
-   return last;
+   if(!bag.length)bag=items.slice();
+   const available=bag.length>1?bag.filter(row=>row!==last):bag;
+   const wanted=pickEvent();
+   const match=wanted&&available.filter(row=>matches(row[2]-1,wanted));
+   const pool=match?.length?match:available;
+   const fresh=pool.filter(row=>!S.owned.includes(row[2]-1));
+   last=pick(fresh.length&&random(5)!==0?fresh:pool);
+   bag.splice(bag.indexOf(last),1);
+   S.deckLeft=bag.map(row=>row[2]);
+   S.lastNo=last[2];
+   const i=last[2]-1;
+   const event=i===105?events[4]:wanted&&matches(i,wanted)?wanted:null;
+   return [last[0],last[1],event];
  }
  async function roll(reel,i,final){
    const count=10+i*3;
@@ -202,8 +205,7 @@
    play.textContent='餃子出爐中…';
    for(const el of [arm,play,copy])el.setAttribute('aria-disabled','true');
    try{
-     const [text,source]=draw();
-     const event=pickEvent();
+     const [text,source,event]=draw();
      const finals=event?Array(3).fill(event[0]):[icons[1+random(7)],'gyoza',icons[1+random(7)]];
      say.textContent='虎爛哥開飯中…';
      animate(handle,[{transform:'rotate(9deg)'},{transform:'rotate(142deg)',offset:.4},{transform:'rotate(9deg)'}],580,'ease-in-out');
@@ -261,7 +263,7 @@
    clearTimeout(copyTimer);
    copyTimer=setTimeout(()=>copy.textContent='複製金句',2400);
  });
- const {tips,cases}={"tips":[["看懂局勢",[["會前五分鐘","開會前，誰已經拿著印好的結論？先問他還有哪些選項能談。"],["空白副本","同一封信，誰從收件人變成副本？問清楚他現在負責哪一段。"],["空椅子","關鍵人缺席，今天的決定還算數嗎？散會前約好誰去確認。"],["臨時加題","主管臨時把你的案子排到最後，先爭取今天能定案的一件事。"],["兩份簡報","同一筆預算出現兩個版本，先找記錄最後一次修改的人。"],["接電話的人","客戶跳過窗口打給誰？那條求救路線往往比組織圖更準。"],["代打主管","代理人能召集會議，也能核准費用嗎？送件前把兩件事分開問。"],["風向球","同事問你支不支持改組，先問這是討論還是要帶回去的表態。"],["預算斷點","大家都贊成卻沒人出錢，下一場會議請預算負責人到場。"],["最後一哩","決策者點頭之後，還有誰能讓案子停住？提早問他擔心什麼。"],["換座位","新主管換了例會座次，觀察誰開始接到第一個問題。"],["救火名單","把最近三次緊急狀況寫下來，圈出每次都有人去找的名字。"],["新官上任","先問新主管最想終止哪一項舊承諾，再推你擱了半年的提案。"],["會議翻譯","聽見「再評估」，追問下一次要看什麼資料、哪一天看。"],["借調風聲","聽到有人要借你的人，先找對方談期限與歸還條件。"],["報表失蹤","每週報表突然沒人要了，問問決策現在改看哪一組數字。"],["換個問法","把「誰不同意」換成「誰會多做一份工」，阻力就具體了。"],["棋盤之外","列出一位沒進會議室、卻要承擔結果的人，邀他看一次草案。"]]],["職涯主導權",[["接班人","教會別人獨立處理一件例行工作，才有空接住下一個機會。"],["升遷門票","問主管下一階職位最難的決定是什麼，試著替他準備一次。"],["離開劇本","把你這週做的事分成兩欄，看看哪些只對前一個職位有用。"],["隱形加班","連續兩週替人收尾，第三次前談清楚這項工作歸誰。"],["選擇成本","每次接新任務，順手說出你打算延後哪一件舊任務。"],["履歷盲點","拿掉公司名稱和職稱，你還能用哪一件成果證明自己的能力？"],["轉調窗口","想轉部門，先和原主管談交接計畫，降低他放人的代價。"],["導師地圖","找一位敢告訴你升遷卡在哪裡的人，約他聊二十分鐘。"],["獨門技術","試著把專長寫成一頁教學，再把你省下的時間拿去處理例外。"],["加薪伏筆","談薪前整理三個你改變了決策的例子，附上前後差異。"],["失敗履歷","挑一個失手的案子，寫下你現在會在哪個節點踩煞車。"],["談判備案","升職要等半年，今天可以先爭取哪一項決策權？"],["成果存摺","週五下班前，存下一則客戶肯定和它背後的工作紀錄。"],["外部行情","找三個理想職缺，看看哪項共同要求在目前工作練不到。"],["工作實驗","想當主管？先試帶兩週小專案，看看自己是否喜歡處理分歧。"],["時間股東","翻開行事曆，算算真正由你決定用途的時間還剩多少。"],["退場條件","接手問題專案前，談好什麼情況下可以停損。"],["第二條路","寫出兩個能運用相同專長的產業，選一個找人聊聊。"]]],["信任與授權",[["好人陷阱","同事都找你幫忙，重要任務卻輪不到你。主動承接一個有驗收標準的成果。"],["承諾刻度","把「我盡快」改成「週三中午前給第一版」，讓人知道怎麼配合。"],["壞消息","預估會晚三天，今天就帶著兩種補救方案去找主管。"],["放心交棒","向主管爭取獨立決策，先說清楚哪三種狀況會立刻回報。"],["關鍵一票","練習在團隊意見分裂時提出建議，並說出你願意承擔的代價。"],["交辦回聲","離開主管辦公室前，用一句話重述這次交付的成果。"],["信用額度","挑一件你已經答應卻還沒做的事，今天主動更新一次進度。"],["專業異議","先承認對方要解的問題，再用具體數字說明你為何不同意。"],["一頁摘要","主管只剩三分鐘，把需要他決定的事項移到第一行。"],["授權範圍","問清楚你能決定金額、時程和人選中的哪幾項。"],["幫忙有界","臨時請託撞上交期，明講你能幫的部分與最早完成時間。"],["工作留痕","把功勞和責任寫在同一份紀錄，散會後讓夥伴一起校對。"],["轉手之前","交接時附上一個常見例外，讓接手的人少打一通求救電話。"],["小額試辦","對方不肯全權交付，提議先用一個客戶驗證做法。"],["背書風險","有人請你掛名，先請他把你需要審過的內容送來。"],["會後信用","主管替你扛下一次風險，下一步是主動讓他知道處理結果。"],["改口成本","承諾需要改動時，先通知最依賴原本時程的人。"],["重要任務","試著問主管，哪個讓他睡不著的問題可以交給你試解一週？"]]],["讀懂沉默",[["會議靜音","全場沒人舉手時，請每人先寫下一個執行風險。"],["已讀不回","把三段長訊息縮成一個具體選項，再給對方合理的回覆時間。"],["新人的停頓","新人說「我不確定」，私下問問他看到哪些跟訓練不同的做法。"],["主管皺眉","別急著補十張投影片，停下來問他最想核對哪一項假設。"],["群組冷場","要大家認領工作時一片安靜，先公開每個人目前的負荷。"],["散會之後","留意散會後才開口的人，下一次提早請他看草案。"],["客戶沉默","報價後沒下文，問他內部還需要哪些資料才能比較。"],["被打斷的人","同事發言兩度中斷，主動把話題帶回他沒講完的那一段。"],["沉默的老手","平常愛挑毛病的人今天沒意見，確認他是否還負責執行。"],["笑而不答","聽到玩笑帶過承諾，另約時間把交期確認下來。"],["遲到的反對","有人最後一天才提出異議，回頭查他第一次拿到資料的日期。"],["匿名意見","收到尖銳留言，先把能驗證的事件和主觀評語分開。"],["點頭迷思","有人點頭，試著請他用自己的話說明接下來會做什麼。"],["遠端盲區","視訊會議結束前，留一分鐘讓不方便開麥的人打字。"],["沉默的代價","回想上次公開反對的人後來怎麼了，或許就懂今天的安靜。"],["空白問卷","問卷回收率低，先公開上次調查後真的改了哪件事。"],["表態順序","讓主管最後說，觀察年資最短的同事是否多講了兩句。"],["談判留白","提出條件後停三秒，別替對方先砍掉自己的要求。"]]],["職場潛規則",[["升遷名單","看看最近三位升遷者共同接過哪類案子。"],["晚走的人","大家都在等主管離開？試一次按時交付、準時下班，觀察真實反應。"],["例外通道","相同申請兩種結果，先查是哪個條件觸發了例外。"],["真正的考題","考核表寫團隊合作，獎金卻只看個人業績。把分工與分潤一起談。"],["請假文化","查一下休假時誰在接手。沒有代理人的制度，員工很難放心休息。"],["誰先知道","重要消息總在午餐傳開，替輪班同事爭取一份共同紀錄。"],["容錯範圍","有人說歡迎試錯，問他最近一次叫停實驗的標準。"],["看不見的家事","下次會議輪流做紀錄，看看誰因此多了發言時間。"],["獎勵訊號","主管公開稱讚誰、私下把資源給誰？兩份名單值得對照。"],["緊急標籤","每封信都寫急件，跟主管約定真正需要當天回覆的情況。"],["創新門檻","提案前先問清楚，試辦失敗的成本算在哪個部門。"],["報喜偏誤","週報連續全綠，要求補一行「本週最可能出錯的事」。"],["優先順序","預算縮水時最後保住的項目，往往最能說明公司在乎什麼。"],["隱形評審","績效面談前，先問哪些合作單位會提供回饋。"],["時間規矩","新公司說彈性上班，先了解團隊有哪些必須同步的時段。"],["潛台詞","聽見「照以前做」，請對方找出最近一次成功的範本。"],["新人的眼睛","問剛滿一個月的同事，哪條規定最難和現場對得起來。"],["改寫慣例","找一條大家都嫌麻煩的流程，提議停做兩週並追蹤影響。"]]],["聯盟與界線",[["選邊站","兩位主管意見相反，先把你支持的判準寫出來。"],["飯局邀請","只跟同一群人吃飯，容易只聽到同一個版本。今天換桌聊聊。"],["消息交換","別拿同事的私事換信任，試著分享一份有用的公開資料。"],["跨部門籌碼","請人支援之前，想好你能替他省下哪一份重工。"],["共同敵人","兩個部門互相抱怨，把共同流失的客戶列出來談。"],["人情帳","想回報同事，先問他下一個專案缺的是人、資訊或時間。"],["利益分配","聯合提案前，先談成果如何列入各自的績效。"],["代理發言","有人要你替整組表態，先確認同事同意你代表的範圍。"],["關係斷點","合作窗口要離職了，趁交接前多認識一位接手的人。"],["盟友的盲點","找一位平常與你意見不同的人，請他挑出提案最弱的一頁。"],["私交考驗","好朋友來請託插隊，讓他知道目前排程會影響哪些人。"],["共同署名","專案成功，記得寫出幕後同事解決的那個具體難題。"],["轉述風險","聽到「大家都這樣想」，先找一位受影響的人親自確認。"],["雙重主管","兩條指揮線同時催件，把衝突放上同一張排程表。"],["弱連結","聯絡一位半年沒合作的同事，交換各自正在解決的問題。"],["會前結盟","找一位可能反對你的人預演提案，看看哪些條件可以交換。"],["離開小圈圈","群組開始攻擊缺席者時，把話題帶回能查證的行為。"],["散場的藝術","合作結束前說清楚誰維護、誰收尾，替下一次合作留條路。"]]]],"cases":[["消失的署名","你熬了三週的提案，主管在董事會上隻字未提你的貢獻。",[["當場補充你負責的數據",0,"董事請你留下簡報。主管卻問，為什麼沒事先跟他說？","主動約主管對齊分工",4,"下次先談好誰報告哪一段。","直接接下董事的追問",0,"曝光增加了，也多了一條要維護的報告線。"],["會後私下問主管下次能否主講",1,"主管同意讓你試講，但資深同事也想上台。","邀同事合講",4,"舞台分成兩半，多了一位能證明你貢獻的人。","先爭取五分鐘試講",5,"先拿下一段可以量化的成果，下一次再談全場。"],["把各自貢獻寫進會議紀錄",2,"同事認領了你主導的分析，請你改署名。","拿版本紀錄核對",2,"紀錄解開誤會，也保留了彼此的面子。","先讓對方署名",3,"衝突暫時平息，下次分工最好在開工前寫清楚。"],["先等績效面談再決定",3,"面談時主管說，你缺少獨立帶案的經驗。","拿出交付紀錄談下一案",0,"你爭取到下一案的負責權，記得談好資源。","請主管定義獨立帶案",1,"你拿到明確標準，還差一次能證明的機會。"]]],["兩個老闆，一個下午","業務主管要你救客訴，直屬主管要你五點交報表。兩件都要三小時。",[["把兩人拉進同一場短會",4,"兩人都說自己的事比較急。","列出延誤的損失",2,"客戶違約成本讓順序清楚了。","先提一個拆工版本",5,"兩邊各退一步，記得把新時程發出來。"],["先救客戶，晚上補報表",0,"六點客戶才回覆，報表已經來不及。","主動說明延誤原因",0,"主管接受一次例外，要你補上預警機制。","借同事的模板先交摘要",4,"暫時補上缺口，別讓支援變成無限期義務。"],["請業務先說明客戶底線",2,"客戶只需要先知道何時能補貨。","直接回覆已確認的日期",5,"客戶願意等，報表也保住了。","請業務代為回覆",3,"守住單一窗口，記得確認訊息確實送到。"]]],["午餐的風聲","隔壁部門的好友問你，聽說公司要裁員，名單有誰？",[["把話題轉回公開消息",3,"好友說你換了部門就不夠朋友。","承認他的焦慮，陪他整理問題",4,"他終於說出真正擔心的是房貸。","重申資訊界線",0,"你守住保密承諾，關係需要一點時間。"],["先問他消息從哪裡來",1,"他說是看見大會議室連續借了三天。","列出其他可能原因",2,"大家發現還有年度預算會這個解釋。","建議向主管確認公開時程",5,"你把猜測導回能查證的管道。"],["陪他準備向主管提問",4,"好友想讓你代替整組同事出面。","請大家先確認提問內容",1,"你取得代表範圍，也避免替人表態。","改用匿名提問",3,"更多人願意問，但要另約回覆期限。"]]],["沉默的會議","總經理說週末全面上線，現場一片安靜。你知道測試還沒做完。",[["直接指出測試缺口",0,"總經理問你，延期的損失誰負責？","報告兩種成本",2,"公司願意用一天換完整驗收。","先上線一個區域",5,"試點保住進度，記得約定停機門檻。"],["請工程和客服一起列風險",4,"工程願意說，客服主管卻擔心挨罵。","由你整合匿名回饋",3,"問題浮上檯面，還要找到能接手的人。","邀他共同提出備案",4,"客服願意排班，工程補上回復機制。"],["問出不能延後的真正原因",1,"原來週末只需要向客戶展示。","改用展示環境",5,"展示照常，正式切換留到驗收後。","把展示和上線分開簽核",2,"兩個日期都有負責人，誤會到此為止。"]]],["升遷前的借將","主管答應讓你升遷，條件是再幫他帶半年新人。",[["談一個三個月的交接里程碑",5,"主管說要看新人是否能獨立。","訂一場交接驗收",2,"考題明確，交接終於有了終點。","找另一組同事一起帶",4,"交接風險降低，你也空出時間做新任務。"],["先接下來，保住信任",3,"半年後，第二位新人來報到。","要求確認升遷日期",0,"你把模糊承諾帶回正式流程。","改談加給和代理職稱",1,"多一種回報選項，仍要約定下次檢視。"],["先了解誰能批准升遷",2,"原來還缺事業群主管的認可。","請主管安排成果報告",1,"主管同意引介，你要先準備三個成果。","找跨部門夥伴提供回饋",4,"多方證詞補上了單一主管看不到的貢獻。"]]],["功勞怎麼分","行銷與業務聯合達標，獎金只能報一個主責團隊。",[["先拆解各組創造的價值",2,"兩邊的報表都把同一筆收入算進去了。","邀財務對帳",4,"先去除重複，再討論貢獻比例。","改看各階段轉換率",5,"曝光與成交各有證據，下一案要提早訂規則。"],["先爭取自己團隊掛名",0,"另一組表示下次不願支援。","交換下一案主導權",1,"短期成交，下一案要先確保大家都想接。","提議共同向上申請特例",4,"耗時多一些，卻留下可供後續參考的做法。"],["提議先拆成兩個成果獎",5,"人資回覆今年制度不能改。","保留佐證，列入年終評等",3,"先留下可追溯的認可，年終記得回看。","替下一季提制度修正案",0,"你把一次爭議轉成下一次可用的規則。"]]]]};
+ const {cases}={"cases":[["消失的署名","你熬了三週的提案，主管在董事會上隻字未提你的貢獻。",[["當場補充你負責的數據",0,"董事請你留下簡報。主管卻問，為什麼沒事先跟他說？","主動約主管對齊分工",4,"下次先談好誰報告哪一段。","直接接下董事的追問",0,"曝光增加了，也多了一條要維護的報告線。"],["會後私下問主管下次能否主講",1,"主管同意讓你試講，但資深同事也想上台。","邀同事合講",4,"舞台分成兩半，多了一位能證明你貢獻的人。","先爭取五分鐘試講",5,"先拿下一段可以量化的成果，下一次再談全場。"],["把各自貢獻寫進會議紀錄",2,"同事認領了你主導的分析，請你改署名。","拿版本紀錄核對",2,"紀錄解開誤會，也保留了彼此的面子。","先讓對方署名",3,"衝突暫時平息，下次分工最好在開工前寫清楚。"],["先等績效面談再決定",3,"面談時主管說，你缺少獨立帶案的經驗。","拿出交付紀錄談下一案",0,"你爭取到下一案的負責權，記得談好資源。","請主管定義獨立帶案",1,"你拿到明確標準，還差一次能證明的機會。"]]],["兩個老闆，一個下午","業務主管要你救客訴，直屬主管要你五點交報表。兩件都要三小時。",[["把兩人拉進同一場短會",4,"兩人都說自己的事比較急。","列出延誤的損失",2,"客戶違約成本讓順序清楚了。","先提一個拆工版本",5,"兩邊各退一步，記得把新時程發出來。"],["先救客戶，晚上補報表",0,"六點客戶才回覆，報表已經來不及。","主動說明延誤原因",0,"主管接受一次例外，要你補上預警機制。","借同事的模板先交摘要",4,"暫時補上缺口，別讓支援變成無限期義務。"],["請業務先說明客戶底線",2,"客戶只需要先知道何時能補貨。","直接回覆已確認的日期",5,"客戶願意等，報表也保住了。","請業務代為回覆",3,"守住單一窗口，記得確認訊息確實送到。"]]],["午餐的風聲","隔壁部門的好友問你，聽說公司要裁員，名單有誰？",[["把話題轉回公開消息",3,"好友說你換了部門就不夠朋友。","承認他的焦慮，陪他整理問題",4,"他終於說出真正擔心的是房貸。","重申資訊界線",0,"你守住保密承諾，關係需要一點時間。"],["先問他消息從哪裡來",1,"他說是看見大會議室連續借了三天。","列出其他可能原因",2,"大家發現還有年度預算會這個解釋。","建議向主管確認公開時程",5,"你把猜測導回能查證的管道。"],["陪他準備向主管提問",4,"好友想讓你代替整組同事出面。","請大家先確認提問內容",1,"你取得代表範圍，也避免替人表態。","改用匿名提問",3,"更多人願意問，但要另約回覆期限。"]]],["沉默的會議","總經理說週末全面上線，現場一片安靜。你知道測試還沒做完。",[["直接指出測試缺口",0,"總經理問你，延期的損失誰負責？","報告兩種成本",2,"公司願意用一天換完整驗收。","先上線一個區域",5,"試點保住進度，記得約定停機門檻。"],["請工程和客服一起列風險",4,"工程願意說，客服主管卻擔心挨罵。","由你整合匿名回饋",3,"問題浮上檯面，還要找到能接手的人。","邀他共同提出備案",4,"客服願意排班，工程補上回復機制。"],["問出不能延後的真正原因",1,"原來週末只需要向客戶展示。","改用展示環境",5,"展示照常，正式切換留到驗收後。","把展示和上線分開簽核",2,"兩個日期都有負責人，誤會到此為止。"]]],["升遷前的借將","主管答應讓你升遷，條件是再幫他帶半年新人。",[["談一個三個月的交接里程碑",5,"主管說要看新人是否能獨立。","訂一場交接驗收",2,"考題明確，交接終於有了終點。","找另一組同事一起帶",4,"交接風險降低，你也空出時間做新任務。"],["先接下來，保住信任",3,"半年後，第二位新人來報到。","要求確認升遷日期",0,"你把模糊承諾帶回正式流程。","改談加給和代理職稱",1,"多一種回報選項，仍要約定下次檢視。"],["先了解誰能批准升遷",2,"原來還缺事業群主管的認可。","請主管安排成果報告",1,"主管同意引介，你要先準備三個成果。","找跨部門夥伴提供回饋",4,"多方證詞補上了單一主管看不到的貢獻。"]]],["功勞怎麼分","行銷與業務聯合達標，獎金只能報一個主責團隊。",[["先拆解各組創造的價值",2,"兩邊的報表都把同一筆收入算進去了。","邀財務對帳",4,"先去除重複，再討論貢獻比例。","改看各階段轉換率",5,"曝光與成交各有證據，下一案要提早訂規則。"],["先爭取自己團隊掛名",0,"另一組表示下次不願支援。","交換下一案主導權",1,"短期成交，下一案要先確保大家都想接。","提議共同向上申請特例",4,"耗時多一些，卻留下可供後續參考的做法。"],["提議先拆成兩個成果獎",5,"人資回覆今年制度不能改。","保留佐證，列入年終評等",3,"先留下可追溯的認可，年終記得回看。","替下一季提制度修正案",0,"你把一次爭議轉成下一次可用的規則。"]]]]};
  const modal=document.getElementById('dk-modal'),sheet=modal.querySelector('.dk-sheet'),title=modal.querySelector('strong');
  const say=find('.dk-say'),reward=find('.dk-reward'),key='op.dumpling.2';
  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -300,10 +302,22 @@
    try{localStorage.setItem(key,JSON.stringify(S));local=true}catch{local=false}
    if(!local&&!find('.dk-warning'))find('.dk-links').insertAdjacentHTML('afterend','<small class="dk-warning">瀏覽器未開放儲存，進度僅保留到本頁關閉。</small>');
  }
- const cards=Array.from({length:108},(_,i)=>{
-   const k=i%6,n=Math.floor(i/6),[theme,entries]=tips[k],[name,note]=entries[n];
-   return {i,k,name,note,theme,tier:i<50?0:i<80?1:i<98?2:i<106?3:4,num:String(i+1).padStart(3,'0')};
+ const cards=items.map(([text,source,no,title,note,line,task])=>{
+   const i=no-1;
+   return {i,text,source,name:title||text.slice(0,10),note,line,task,tier:i<50||i>=108?0:i<80?1:i<98?2:i<106?3:4,num:String(no).padStart(3,'0')};
  });
+ const byId=new Map(cards.map(c=>[c.i,c]));
+ const matches=(i,event)=>event[0]==='cat'?i===105:i!==105&&byId.get(i).tier===event[3];
+ const total=()=>cards.filter(c=>S.owned.includes(c.i)).length+' / '+cards.length;
+ // Store only card numbers. A later hide or edit takes effect without rewriting player data.
+ const version=items.map(row=>row[2]).sort((a,b)=>a-b).join(',');
+ if(S.deckVersion===version&&Array.isArray(S.deckLeft)){
+   bag=items.filter(row=>S.deckLeft.includes(row[2]));
+   last=items.find(row=>row[2]===S.lastNo);
+   progress.textContent=items.length-bag.length;
+   if(last)play.textContent=bag.length?'再抽一句':'再玩一輪';
+ }
+ S.deckVersion=version;
  const level=()=>floors.filter(n=>n<=S.xp).length-1;
  const outfits=[
  '<path d="M81 141V116Q81 102 99 107L108 140M319 141V116Q319 102 301 107L292 140" fill="#71ad9a"/>',
@@ -319,7 +333,7 @@
    find('.dk-dress').innerHTML=outfits[l];
    find('.dk-level span').textContent=S.name+' · Lv.'+(l+1)+' '+ranks[l]+'　'+S.xp+(next?' / '+next:'')+' XP';
    find('.dk-level i').style.setProperty('--dk-progress',(next?100*(S.xp-floors[l])/(next-floors[l]):100)+'%');
-   find('[data-dk="album"]').textContent='收藏冊 '+S.owned.length+' / 108';
+   find('[data-dk="album"]').textContent='收藏冊 '+total();
    find('[data-dk="profile"]').textContent=S.games>=3?'我的動物人格':'動物人格 '+S.games+' / 3';
    find('.dk-links [data-dk="daily"]').textContent=S.daily?.date===nowTW()?'查看今日籤':'今日職場籤';
  }
@@ -383,21 +397,12 @@
    const old=level(),day=dealDay();
    S.round++;S.xp++;
    if(event&&!S.seen.includes(event[0]))S.seen.push(event[0]);
-   const deck=last[2]>=0?last[2]:random(6);
-   const candidates=cards.filter(c=>c.k===deck&&c.tier<3);
-   const special=event&&cards.filter(c=>c.tier===event[3]&&(event[0]==='cat'?c.i===105:event[0]==='gyoza'?c.i!==105:true));
-   const matched=special?.filter(c=>c.k===deck);
-   const bonus=special&&!matched.length?pick(special):null;
-   const pool=matched?.length?matched:candidates;
-   const fresh=pool.filter(c=>!S.owned.includes(c.i));
-   const c=pick(fresh.length&&(event||random(5)!==0||S.round<8)?fresh:pool);
-   const repeated=give(c),duplicateBonus=bonus&&give(bonus);
+   const c=byId.get(last[2]-1),repeated=give(c);
    save();refresh();
    const hour=Number(new Date().toLocaleString('en-GB',{hour:'2-digit',timeZone:'Asia/Taipei'}));
-   say.textContent=level()>old?'升級啦！我現在是'+ranks[level()]+'！':S.round===10?'我都吃飽了，你還沒想通嗎？':S.round===3?'你是不是正在偷偷摸魚？':event?event[2]:(hour<6||hour>=23)?'都幾點了？你主管還沒下班？':pick(jokes);
+   say.textContent=level()>old?'升級啦！我現在是'+ranks[level()]+'！':S.round===10?'我都吃飽了，你還沒想通嗎？':S.round===3?'你是不是正在偷偷摸魚？':event?event[2]:c.line?c.line:(hour<6||hour>=23)?'都幾點了？你主管還沒下班？':pick(jokes);
    reward.innerHTML=(event?button('egg-'+event[0],event[1]+' · 看彩蛋','dk-gold'):'')+
-     button('card-'+c.i,(repeated?'重複 +1 點':'新卡 '+rarity[c.tier])+' · '+c.name,'dk-t'+c.tier)+
-     (bonus?button('card-'+bonus.i,(duplicateBonus?'加贈 +1 點':'加贈 '+rarity[bonus.tier])+' · '+bonus.name,'dk-t'+bonus.tier):'')+
+     button('card-'+c.i,(repeated?'重複 +1 點':'讀卡 '+c.num)+' · '+c.name,'dk-t'+c.tier)+
      (day?button('daily','今日籤 · '+dailyTips[S.daily.i][0],'dk-gold'):'');
    board.classList.remove('dk-hit');
    if(event&&!reduce.matches){
@@ -417,7 +422,7 @@
  ['消失的第七人','六個人參加會議，紀錄上卻寫著「全體七人同意」。第七個人是誰？隔天，休假中的你收到信，專案負責人那一欄寫著你的名字。'],
  ['向上管理的三杯茶','第一杯問成果：「您希望最後看到什麼？」第二杯談界線：「哪些事我能直接決定？」第三杯約時間：「週三帶第一版來，您方便嗎？」'],
  ['黑金密令','真正能讓會議延期的人，有時是那位負責排會議、知道所有人行程的助理。留心誰能調動別人的時間。'],
- ['虎王限定','連虎王都需要盟友。第 106 號限定卡「談判留白」已送入收藏冊。'],
+ ['虎王限定','連虎王都需要盟友。虎王限定卡已送入收藏冊。'],
  ['潛規則偵查','想知道誰有否決權？回頭找一個全員舉手贊成、最後卻沒有執行的案子。問問它停在哪一道程序。'],
  ['限時救火？先別急。','面對主管、同事和自己的三方利益，選兩次，看看你的決定會把故事帶到哪裡。']
  ];
@@ -425,20 +430,24 @@
    const i=events.findIndex(e=>e[0]===id);
    if(i<0||!S.seen.includes(id))return;
    const [name,text]=eggContent[i];
-   show(events[i][1],'<div class="dk-paper"><svg class="dk-icon" viewBox="0 0 100 100"><use href="#qg-'+id+'"/></svg><h3>'+name+'</h3><p>'+text+'</p></div>'+button(i===6?'case':i===4?'card-105':'album',i===6?'挑戰政治地雷':i===4?'查看限定卡':'查看收藏冊'));
+   show(events[i][1],'<div class="dk-paper"><svg class="dk-icon" viewBox="0 0 100 100"><use href="#qg-'+id+'"/></svg><h3>'+name+'</h3><p>'+text+'</p></div>'+button(i===6?'case':i===4&&byId.has(105)?'card-105':'album',i===6?'挑戰政治地雷':i===4&&byId.has(105)?'查看限定卡':'查看收藏冊'));
  }
  let filter='all';
  const costs=[2,3,4,6,8];
  function album(){
    const filtered=cards.filter(c=>filter==='all'||(filter==='owned'?S.owned.includes(c.i):filter==='missing'?!S.owned.includes(c.i):c.tier===Number(filter)));
-   show('我的收藏冊 · '+S.owned.length+' / 108','<div class="dk-line"><b>餃子點數 '+S.points+' 點</b><select aria-label="篩選收藏卡">'+['all','owned','missing','0','1','2','3','4'].map((val,i)=>'<option value="'+val+'" '+(filter===val?'selected':'')+'>'+['全部卡片','已收藏','尚未收藏',...rarity][i]+'</option>').join('')+'</select></div><p class="dk-fine">重複卡換 1 點。點選未收藏的卡，用 2 至 8 點兌換。虎王限定卡需轉出三隻老虎。</p><b>三連彩蛋 · '+S.seen.length+' / 7</b><div class="dk-eggs">'+events.map(([id,label])=>'<button type="button" data-dk="egg-'+id+'" '+(S.seen.includes(id)?'':'disabled')+'><svg viewBox="0 0 100 100"><use href="#qg-'+id+'"/></svg>'+label+'</button>').join('')+'</div><div class="dk-grid">'+(filtered.map(c=>'<button type="button" class="dk-t'+c.tier+'" data-dk="card-'+c.i+'"><small>'+c.num+' · '+rarity[c.tier]+'</small><b>'+(S.owned.includes(c.i)?c.name:c.i===105?'虎王限定':'未收藏')+'</b></button>').join('')||'<p>目前沒有符合的卡片。</p>')+'</div>');
+   show('我的收藏冊 · '+total(),'<div class="dk-line"><b>餃子點數 '+S.points+' 點</b><select aria-label="篩選收藏卡">'+['all','owned','missing','0','1','2','3','4'].map((val,i)=>'<option value="'+val+'" '+(filter===val?'selected':'')+'>'+['全部卡片','已收藏','尚未收藏',...rarity][i]+'</option>').join('')+'</select></div><p class="dk-fine">重複卡換 1 點。點選未收藏的卡，用 2 至 8 點兌換。虎王限定卡需轉出三隻老虎。</p><b>三連彩蛋 · '+S.seen.length+' / 7</b><div class="dk-eggs">'+events.map(([id,label])=>'<button type="button" data-dk="egg-'+id+'" '+(S.seen.includes(id)?'':'disabled')+'><svg viewBox="0 0 100 100"><use href="#qg-'+id+'"/></svg>'+label+'</button>').join('')+'</div><div class="dk-grid">'+(filtered.map(c=>'<button type="button" class="dk-t'+c.tier+'" data-dk="card-'+c.i+'"><small>'+c.num+' · '+rarity[c.tier]+'</small><b>'+(S.owned.includes(c.i)?esc(c.name):c.i===105?'虎王限定':'未收藏')+'</b></button>').join('')||'<p>目前沒有符合的卡片。</p>')+'</div>');
    sheet.querySelector('select').onchange=e=>{filter=e.target.value;album()};
  }
  function card(i){
-   const c=cards[i],have=S.owned.includes(i),price=costs[c.tier];
-   const ref=items.find(row=>row[2]===c.k);
-   show('職場卡 · '+c.num+' / 108','<div class="dk-paper dk-t'+c.tier+'"><b>'+rarity[c.tier]+'卡　／　'+c.theme+'</b>'+
-     (have?'<h3>'+c.name+'</h3>'+(ref?'<blockquote>「'+esc(ref[0])+'」</blockquote><small>《職場政治學》 '+esc(ref[1])+'</small>':'')+'<p><b>遊戲解讀</b><br>'+c.note+'</p>':'<h3>尚未收藏</h3><p>'+(i===105?'轉出三隻老虎即可獲得。':'兌換需要 '+price+' 點，目前有 '+S.points+' 點。')+'</p>')+'</div>'+
+   const c=byId.get(i);
+   if(!c)return album();
+   const have=S.owned.includes(i),price=costs[c.tier];
+   const notes=[['世安哥的職場解讀',c.note],['虎爛哥吐槽',c.line],['今日行動',c.task]].filter(([,value])=>value)
+     .map(([label,value])=>'<p><b>'+label+'</b>'+esc(value)+'</p>').join('');
+   const face='<div class="dk-paper dk-t'+c.tier+'"><b>'+rarity[c.tier]+'卡　／　原著金句</b>'+
+     (have?'<h3>'+esc(c.name)+'</h3><blockquote>「'+esc(c.text)+'」</blockquote><small>《職場政治學》 '+esc(c.source)+'</small>':'<h3>尚未收藏</h3><p>'+(i===105?'轉出三隻老虎即可獲得。':'兌換需要 '+price+' 點，目前有 '+S.points+' 點。')+'</p>')+'</div>';
+   show('職場卡 · '+c.num,face+(have&&notes?'<div class="dk-reading">'+notes+'</div>':'')+
      (!have&&i!==105&&S.points>=price?button('redeem-'+i,'用 '+price+' 點兌換這張卡'):'')+button('album','回收藏冊','dk-plain'));
  }
  function challenge(){
@@ -559,7 +568,7 @@
      case 'album':album();break;
      case 'card':card(+x);break;
      case 'redeem':{
-       const c=cards[+x],cost=costs[c.tier];
+       const c=byId.get(+x),cost=costs[c.tier];
        if(c.i!==105&&!S.owned.includes(c.i)&&S.points>=cost){S.points-=cost;give(c);save();refresh()}
        card(c.i);break;
      }
