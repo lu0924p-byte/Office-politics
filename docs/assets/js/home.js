@@ -321,7 +321,7 @@
    find('.dk-level i').style.setProperty('--dk-progress',(next?100*(S.xp-floors[l])/(next-floors[l]):100)+'%');
    find('[data-dk="album"]').textContent='收藏冊 '+S.owned.length+' / 108';
    find('[data-dk="profile"]').textContent=S.games>=3?'我的動物人格':'動物人格 '+S.games+' / 3';
-   find('[data-dk="daily"]').textContent=S.daily?.date===nowTW()?'查看今日籤':'今日職場籤';
+   find('.dk-links [data-dk="daily"]').textContent=S.daily?.date===nowTW()?'查看今日籤':'今日職場籤';
  }
  const show=(heading,body)=>{
    title.textContent=heading;
@@ -519,18 +519,31 @@
    paint('趣味遊戲  ·  來抽你的職場金句',540,1206,39,'#fff4d9');
    paint('officepolitics.com.tw/#quotes',540,1271,33,'#ffda8f');
    if(!modal.open)return;
-   const data=cv.toDataURL('image/png');
-   show('分享圖卡','<img class="dk-poster" src="'+data+'" alt="'+esc(linesFor(type).join('，'))+'"><div class="dk-line"><a href="'+data+'" download="職場餃滑王-'+(type==='daily'?'今日籤':'動物人格')+'.png">下載 PNG</a>'+button('link-'+type,'複製分享文字','dk-plain')+'</div><p class="dk-fine">若手機沒有下載選項，可長按圖片儲存。分享至社群時貼上文字與遊戲連結。</p>');
+   const blob=await new Promise(resolve=>cv.toBlob(resolve,'image/png'));
+   if(!modal.open||!blob)return;
+   const data=cv.toDataURL('image/png'),href=URL.createObjectURL(blob);
+   modal.addEventListener('close',()=>URL.revokeObjectURL(href),{once:true});
+   show('分享圖卡','<img class="dk-poster" src="'+data+'" alt="'+esc(linesFor(type).join('，'))+'"><div class="dk-line"><a href="'+href+'" download="職場餃滑王-'+(type==='daily'?'今日籤':'動物人格')+'.png">下載 PNG</a>'+button('link-'+type,'複製分享文字','dk-plain')+'</div><p class="dk-fine" role="status">也可以長按或右鍵儲存圖片。分享至社群時貼上文字與遊戲連結。</p>');
+   const bar=sheet.querySelector('.dk-line');
+   if(window.ClipboardItem&&navigator.clipboard?.write){
+     const imageCopy=document.createElement('button');imageCopy.type='button';imageCopy.textContent='複製圖片';
+     imageCopy.onclick=async()=>{
+       try{
+         await navigator.clipboard.write([new ClipboardItem({'image/png':blob})]);
+         imageCopy.textContent='已複製圖片';
+       }catch{
+         sheet.querySelector('[role=status]').textContent='瀏覽器沒有開放圖片剪貼簿。請長按或右鍵儲存圖片。';
+       }
+     };
+     bar.append(imageCopy);
+   }
    if(navigator.canShare&&navigator.share){
-     cv.toBlob(blob=>{
-       if(!blob||!sheet.querySelector('.dk-poster'))return;
-       const file=new File([blob],'職場餃滑王.png',{type:'image/png'});
-       const payload={files:[file],text:shareText(type)};
-       if(!navigator.canShare(payload))return;
-       const native=document.createElement('button');native.type='button';native.textContent='分享圖卡';
-       native.onclick=()=>navigator.share(payload).catch(()=>{});
-       sheet.querySelector('.dk-line').prepend(native);
-     });
+     const file=new File([blob],'職場餃滑王.png',{type:'image/png'});
+     const payload={files:[file],text:shareText(type)};
+     if(!navigator.canShare(payload))return;
+     const native=document.createElement('button');native.type='button';native.textContent='分享圖卡';
+     native.onclick=()=>navigator.share(payload).catch(()=>{});
+     bar.prepend(native);
    }
  }
  function action(e){
